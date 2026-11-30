@@ -297,7 +297,7 @@ export default function HorseRacesPage() {
   type RecOddsRow = { betType: string; selection: number; odds: number; oddsMax: number | null; fetchedAt: number; status: string };
   type RecLine = { type: string; combo: string; oddsText: string | null; why: string };
   type RecDark = { num: number; name: string; rank: number; prob: number; odds: number; popularity: number | null };
-  function recBetsCompute(horses: RecHorse[], oddsRows: RecOddsRow[]): { lines: RecLine[]; dark: RecDark | null } | null {
+  function recBetsCompute(horses: RecHorse[], oddsRows: RecOddsRow[]): { lines: RecLine[]; dark: RecDark | null; noBasis?: boolean } | null {
     const pct = (x: number) => `${(x * 100).toFixed(1)}%`;
     const ranked = horses
       .map(h => ({ num: h.num, name: h.name, prob: Number(h.prob), popularity: h.popularity ?? null }))
@@ -305,6 +305,13 @@ export default function HorseRacesPage() {
       .sort((a, b) => (b.prob - a.prob) || (a.num - b.num));
     const top = ranked[0] ?? null;
     if (top === null) return null;
+    // No-basis guard (2026-11-30 Tokyo 5R incident): when AI win
+    // probabilities are near-uniform (e.g. a first-starter field where
+    // the model has no measured basis), mechanical bets must not be
+    // fabricated from the ranking. Callers render a no-bet state.
+    if (ranked.length >= 5 && top.prob <= (1 / ranked.length) * 1.15) {
+      return { lines: [], dark: null, noBasis: true };
+    }
     const second = ranked[1] ?? null;
     const partners = ranked.slice(1, 4);
     const partners5 = ranked.slice(1, 5);
@@ -406,7 +413,8 @@ export default function HorseRacesPage() {
     status: o.odds_status,
   }));
   const recResult = recBetsCompute(recInput, recOddsRows);
-  const darkHorse = recResult?.dark ?? null;
+  const recNoBasis = recResult?.noBasis === true;
+  const darkHorse = recNoBasis ? null : (recResult?.dark ?? null);
   const markDefs = [
     { key: "primary", symbol: "◎" },
     { key: "secondary", symbol: "○" },
@@ -426,7 +434,7 @@ export default function HorseRacesPage() {
     race: `${detail.race_date} ${detail.venue} ${detail.race_number}R${detail.race_name ? ` ${detail.race_name}` : ""}`,
     entries: activeEntries.filter(h => h.horse_number !== null).map(h => ({ num: h.horse_number as number, name: h.horse_name, jockey: h.jockey_name ?? "" })),
     top: [...recInput].sort((a, b) => (b.prob - a.prob) || (a.num - b.num)).slice(0, 8).map(h => ({ num: h.num, name: h.name, probPct: Math.round(h.prob * 1000) / 10 })),
-    recSummary: recResult.lines.map(l => `${l.type}：${l.combo}${l.oddsText ? `（${l.oddsText}）` : ""} ${l.why}`).join("\n") + (darkHorse ? `\n穴馬：${darkHorse.num}番 ${darkHorse.name}` : ""),
+    recSummary: recNoBasis ? "機械式の予備買い目は根拠不足のため表示なし（AI予測確率が均等に近い）。生成済み判定がある場合はそちらが正。" : recResult.lines.map(l => `${l.type}：${l.combo}${l.oddsText ? `（${l.oddsText}）` : ""} ${l.why}`).join("\n") + (darkHorse ? `\n穴馬：${darkHorse.num}番 ${darkHorse.name}` : ""),
     ...(marksText ? { marks: marksText } : {}),
   } : null;
   const nav = [
@@ -596,8 +604,8 @@ export default function HorseRacesPage() {
                   {((h.horse_id && /^\d{10}$/.test(h.horse_id)) || pred) && <div className="celllinks">{h.horse_id && /^\d{10}$/.test(h.horse_id) && <a href={`/horses?analysis=${h.horse_id}`}>条件別成績 ↗</a>}{pred && <button className="detailbtn" onClick={() => setExpandedHorse(h.horse_number)}>AI分析を見る</button>}</div>}</td>{formCols > 0 && Array.from({ length: formCols }, (_, i) => { const item = h.horse_id ? formByHorse[h.horse_id]?.[i] : undefined; return (<td key={i} className="formcell">{item ? <><div className="formdate">{item.date.slice(5).replace("-", "/")} {item.venue}{item.race_number}R</div>{item.race_name && <div className="formname">{item.race_name}</div>}<div><span className={`formfinish ${item.finish !== null && item.finish <= 3 ? "f" + item.finish : ""}`}>{item.finish ?? "―"}</span><span className="muted"> 着 / {item.starters ?? "?"}頭 {item.horse_number ?? "?"}番</span></div><div className="muted">{item.surface ?? ""}{item.distance ?? ""} {item.going ?? ""} {item.time ?? ""}</div><div className="muted">{item.jockey ?? ""}{item.carried_weight ? ` ${item.carried_weight.toFixed(1)}` : ""}{item.popularity ? ` / ${item.popularity}番人気` : ""}</div>{(item.passing || item.last3f || item.margin) && <div className="muted">{item.passing ?? ""}{item.last3f ? ` 上${item.last3f}` : ""}{item.margin ? ` / 着差${item.margin}` : ""}</div>}</> : <span className="muted">{i === 0 && h.horse_id ? "初出走" : "―"}</span>}</td>); })}</tr>;
               })}
             </tbody></table>{detail.horse_entries.length === 0 && <div className="empty">出走馬はまだ登録されていません。</div>}</div>
-            {recResult && (
-              <YacchoBets raceId={detail.id} fallback={<>
+            {(
+              <YacchoBets raceId={detail.id} fallback={recResult && !recNoBasis ? <>
                 <div className="sectionhead"><b>05</b> AIお勧め買い目</div>
                 <section className="panel">
                   {recResult.lines.map((ln, i) => (
@@ -607,6 +615,17 @@ export default function HorseRacesPage() {
                     </div>
                   ))}
                   <p className="recnote">AI予測確率に基づく参考買い目です。回収率を保証するものではありません。</p>
+                </section>
+              </> : <>
+                <div className="sectionhead"><b>05</b> AIお勧め買い目</div>
+                <section className="panel">
+                  <div className="recbet">
+                    <div className="recbethead">
+                      <span className="recbettype">{recNoBasis ? "見送り（根拠不足）" : "未生成"}</span>
+                      <span className="reccombo">このレースは買い目なし</span>
+                    </div>
+                    <div className="recwhy">{recNoBasis ? "AI予測確率が均等に近く、脚質・上り等の根拠データも不足しているため、機械式の予備買い目は表示しません。生成済み判定がある場合はそちらが正です。" : "生成済みの買い目判定がまだありません。機械式の予備買い目は表示しません。"}</div>
+                  </div>
                 </section>
               </>} />
             )}

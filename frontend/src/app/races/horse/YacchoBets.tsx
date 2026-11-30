@@ -85,10 +85,12 @@ class YacchoBetsBoundary extends Component<
 
 function YacchoBetsInner({ raceId, fallback }: { raceId: string; fallback: ReactNode }) {
   const [data, setData] = useState<YacchoBetsData | null>(null);
+  const [loaded, setLoaded] = useState(false);
 
   useEffect(() => {
     let cancelled = false;
     setData(null);
+    setLoaded(false);
     const load = async () => {
       try {
         const res = await fetch(`/api/yaccho-bets?race_id=${encodeURIComponent(raceId)}`, {
@@ -98,7 +100,11 @@ function YacchoBetsInner({ raceId, fallback }: { raceId: string; fallback: React
         const body: unknown = await res.json();
         if (!cancelled && isYacchoBetsData(body)) setData(body);
       } catch {
-        // Not generated yet or DC unreachable: keep the legacy section.
+        // Not generated yet or DC unreachable: the fallback state is
+        // shown only after the load settles (never mechanical bets
+        // while the generated judgment is still unconfirmed).
+      } finally {
+        if (!cancelled) setLoaded(true);
       }
     };
     void load();
@@ -106,6 +112,19 @@ function YacchoBetsInner({ raceId, fallback }: { raceId: string; fallback: React
       cancelled = true;
     };
   }, [raceId]);
+
+  if (!data && !loaded) {
+    return (
+      <>
+        <div className="sectionhead">
+          <b>05</b> AIお勧め買い目
+        </div>
+        <section className="panel">
+          <div className="recwhy">AIお勧め買い目を確認しています…</div>
+        </section>
+      </>
+    );
+  }
 
   if (!data) return <>{fallback}</>;
 
