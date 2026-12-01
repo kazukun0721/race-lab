@@ -18,6 +18,12 @@ export async function GET(request: Request) {
   const decade = ["1980", "1990", "2000", "2010", "2020"].includes(rawDecade)
     ? rawDecade
     : null;
+  const rawYear = searchParams.get("year") ?? "";
+  const yearNum = Number(rawYear);
+  const year =
+    Number.isInteger(yearNum) && yearNum >= 2020 && yearNum <= new Date().getFullYear()
+      ? rawYear
+      : null;
 
   const base = process.env.RACE_LAB_DATA_CENTER_URL;
   if (!base) {
@@ -25,7 +31,8 @@ export async function GET(request: Request) {
   }
   const url = new URL("/quiz", base);
   const params: Record<string, string> = { count: String(count) };
-  if (decade) params.decade = decade;
+  if (year) params.year = year;
+  else if (decade) params.decade = decade;
   url.search = new URLSearchParams(params).toString();
   try {
     const response = await fetch(url, {

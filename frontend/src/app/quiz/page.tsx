@@ -43,9 +43,17 @@ const DECADES = [
 
 type DecadeValue = (typeof DECADES)[number]["value"];
 
+const FIRST_YEAR = 2020;
+const CURRENT_YEAR = new Date().getFullYear();
+const YEARS = Array.from({ length: CURRENT_YEAR - FIRST_YEAR + 1 }, (_, i) => String(FIRST_YEAR + i));
+
+type EraMode = "decade" | "year";
+
 export default function QuizPage() {
   const [phase, setPhase] = useState<Phase>("intro");
   const [decade, setDecade] = useState<DecadeValue>("all");
+  const [eraMode, setEraMode] = useState<EraMode>("decade");
+  const [year, setYear] = useState<string>(String(CURRENT_YEAR));
   const [shortNote, setShortNote] = useState("");
   const [introNote, setIntroNote] = useState("");
   const [questions, setQuestions] = useState<QuizQuestion[]>([]);
@@ -61,6 +69,7 @@ export default function QuizPage() {
   const [statsLoading, setStatsLoading] = useState(false);
 
   const decadeLabel = DECADES.find(d => d.value === decade)?.label ?? "全年代";
+  const eraLabel = eraMode === "year" ? `${year}年` : decadeLabel;
 
   const start = useCallback(async () => {
     setPhase("loading");
@@ -68,7 +77,12 @@ export default function QuizPage() {
     setShortNote("");
     setIntroNote("");
     try {
-      const query = decade === "all" ? `count=${SET_SIZE}` : `count=${SET_SIZE}&decade=${decade}`;
+      const query =
+        eraMode === "year"
+          ? `count=${SET_SIZE}&year=${year}`
+          : decade === "all"
+            ? `count=${SET_SIZE}`
+            : `count=${SET_SIZE}&decade=${decade}`;
       const res = await fetch(`/api/quiz?${query}`, { cache: "no-store" });
       const body = await res.json();
       if (!res.ok || !Array.isArray(body.questions)) {
@@ -76,15 +90,15 @@ export default function QuizPage() {
       }
       if (body.questions.length === 0) {
         setIntroNote(
-          decade === "all"
+          eraMode === "decade" && decade === "all"
             ? "問題を作れませんでした。時間をおいてもう一度試してください。"
-            : `${decadeLabel}では出題できる問題がありませんでした。別の年代を選んでください。`
+            : `${eraLabel}では出題できる問題がありませんでした。別の年代・年を選んでください。`
         );
         setPhase("intro");
         return;
       }
       if (body.questions.length < SET_SIZE) {
-        setShortNote(`${decadeLabel}は出題できる問題が${body.questions.length}問だったため、${body.questions.length}問で出題します。`);
+        setShortNote(`${eraLabel}は出題できる問題が${body.questions.length}問だったため、${body.questions.length}問で出題します。`);
       }
       setQuestions(body.questions);
       setIdx(0);
@@ -97,7 +111,7 @@ export default function QuizPage() {
       setError(e instanceof Error ? e.message : "クイズを取得できませんでした。");
       setPhase("error");
     }
-  }, [decade, decadeLabel]);
+  }, [decade, eraLabel, eraMode, year]);
 
   const q = questions[idx];
   const score = results.filter(Boolean).length;
@@ -238,20 +252,55 @@ export default function QuizPage() {
       {phase === "intro" && (
         <div className="panel center">
           <p className="lead">出題はすべて本物のデータから。問題は毎回ランダムに変わります。</p>
-          <p className="decadeTitle">出題する年代</p>
+          <p className="decadeTitle">出題する時代</p>
           <div className="decadeRow">
-            {DECADES.map(d => (
-              <button
-                key={d.value}
-                type="button"
-                className={`decadeChip${decade === d.value ? " on" : ""}`}
-                onClick={() => setDecade(d.value)}
-              >
-                {d.label}
-              </button>
-            ))}
+            <button
+              type="button"
+              className={`decadeChip${eraMode === "decade" ? " on" : ""}`}
+              onClick={() => setEraMode("decade")}
+            >
+              年代別
+            </button>
+            <button
+              type="button"
+              className={`decadeChip${eraMode === "year" ? " on" : ""}`}
+              onClick={() => setEraMode("year")}
+            >
+              年別
+            </button>
           </div>
-          <p className="note">年代を選ぶと、その年代に生まれた馬と、その年代に開催されたG1だけで出題します。</p>
+          {eraMode === "decade" ? (
+            <div className="decadeRow">
+              {DECADES.map(d => (
+                <button
+                  key={d.value}
+                  type="button"
+                  className={`decadeChip${decade === d.value ? " on" : ""}`}
+                  onClick={() => setDecade(d.value)}
+                >
+                  {d.label}
+                </button>
+              ))}
+            </div>
+          ) : (
+            <div className="decadeRow">
+              {YEARS.map(y => (
+                <button
+                  key={y}
+                  type="button"
+                  className={`decadeChip${year === y ? " on" : ""}`}
+                  onClick={() => setYear(y)}
+                >
+                  {y}年
+                </button>
+              ))}
+            </div>
+          )}
+          <p className="note">
+            {eraMode === "decade"
+              ? "年代を選ぶと、その年代に生まれた馬と、その年代に開催されたG1だけで出題します。"
+              : "年を選ぶと、その年に生まれた馬と、その年に開催されたG1だけで出題します。最近の年は出題できる名馬が少ないため、G1の勝ち馬当てが中心になります。"}
+          </p>
           <p className="note">分からない問題は、回答前に「ヒントを見る」を1問につき1回だけ押せます。使った回数は成績に記録されます。</p>
           {introNote && <p className="note warn">{introNote}</p>}
           <button type="button" className="primary" onClick={() => void start()}>クイズをはじめる</button>
@@ -273,7 +322,7 @@ export default function QuizPage() {
           <div className="meta">
             <span className="chips">
               <span className="chip">{q.label}</span>
-              {decade !== "all" && <span className="chip era">{decadeLabel}</span>}
+              {(eraMode === "year" || decade !== "all") && <span className="chip era">{eraLabel}</span>}
             </span>
             <span className="progress">{idx + 1} / {questions.length} 問目　・　正解 {score}　・　ヒント {hintCount}回</span>
           </div>
@@ -341,7 +390,7 @@ export default function QuizPage() {
             ))}
           </div>
           <button type="button" className="primary" onClick={() => void start()}>もう1セットやる</button>
-          <button type="button" className="ghostBtn" onClick={() => setPhase("intro")}>年代を変えてやる</button>
+          <button type="button" className="ghostBtn" onClick={() => setPhase("intro")}>年代・年を変えてやる</button>
         </div>
       )}
 
