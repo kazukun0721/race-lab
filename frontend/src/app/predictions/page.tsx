@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { createClient } from "@/lib/supabase/client";
-import { FIXED_MODEL_VERSION } from "@/lib/fixed-model";
+import { DISPLAY_MODEL_VERSION, FIXED_MODEL_VERSION } from "@/lib/fixed-model";
 
 type RaceSummary = {
   id: string;
@@ -264,7 +264,7 @@ export default function PredictionsPage() {
         const body: { predictions?: AiPrediction[]; error?: string } = await res.json();
         if (!active) return;
         if (!res.ok) { setAiMessage(body.error ?? "AI予測を取得できませんでした。"); return; }
-        const rows = (body.predictions ?? []).filter(row => row.model_version === FIXED_MODEL_VERSION);
+        const rows = (body.predictions ?? []).filter(row => row.model_version === DISPLAY_MODEL_VERSION);
         const latest = [...rows].sort((a, b) => b.created_at.localeCompare(a.created_at))[0];
         const group = latest ? rows.filter(x => x.model_version === latest.model_version
           && x.prediction_mode === latest.prediction_mode && x.created_at === latest.created_at) : [];

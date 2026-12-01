@@ -1,5 +1,5 @@
 
-import { FIXED_MODEL_VERSION } from "@/lib/fixed-model";
+import { DISPLAY_MODEL_VERSION } from "@/lib/fixed-model";
 import { NextResponse } from "next/server";
 import { createClient } from "@/lib/supabase/server";
 
@@ -62,7 +62,7 @@ export async function GET(request: Request) {
     .from("ai_predictions")
     .select("id,race_id,horse_number,prediction_mode,win_probability,odds_at_prediction,expected_return,recommendation,reason,model_version,created_at")
     .eq("race_id", raceId)
-    .eq("model_version", FIXED_MODEL_VERSION)
+    .eq("model_version", DISPLAY_MODEL_VERSION)
     .order("created_at", { ascending: false })
     .order("horse_number", { ascending: true });
 

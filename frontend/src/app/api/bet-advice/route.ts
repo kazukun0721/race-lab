@@ -1,4 +1,4 @@
-import { FIXED_MODEL_VERSION } from "@/lib/fixed-model";
+import { DISPLAY_MODEL_VERSION } from "@/lib/fixed-model";
 import { NextResponse } from "next/server";
 import { createClient } from "@/lib/supabase/server";
 
@@ -44,7 +44,7 @@ export async function POST(request: Request) {
     const { data: aiRows, error: aiError } = await supabase.from("ai_predictions")
       .select("win_probability,model_version,created_at,prediction_mode")
       .eq("race_id", race.id).eq("horse_number", horseNumber)
-      .eq("model_version", FIXED_MODEL_VERSION)
+      .eq("model_version", DISPLAY_MODEL_VERSION)
       .order("created_at", { ascending: false }).limit(1);
     if (aiError) return NextResponse.json({ error: "AI予測の取得に失敗しました" }, { status: 500 });
     if (!aiRows || aiRows.length === 0 || aiRows[0].win_probability === null)
@@ -58,7 +58,7 @@ export async function POST(request: Request) {
     if (enteredOdds !== null && (!Number.isFinite(enteredOdds) || enteredOdds <= 0))
       return NextResponse.json({ error: "登録オッズが不正です" }, { status: 422 });
     const roi = enteredOdds === null ? null : p * enteredOdds * 100;
-    adviceText = `【固定モデルによる推定】単勝 ${horseNumber}番：AI推定勝率 ${percent}%（モデル ${modelVersion}）。` +
+    adviceText = `【AIモデルによる推定】単勝 ${horseNumber}番：AI推定勝率 ${percent}%（モデル ${modelVersion}）。` +
       (roi === null
         ? `オッズ未登録のため期待回収率は計算できません。損益分岐オッズは${p > 0 ? (1 / p).toFixed(2) : "算出不可"}倍です。`
         : `登録オッズ ${enteredOdds}倍、理論上の期待回収率 ${roi.toFixed(1)}%（期待収支 ${Math.round(Number(bet.stake) * (roi / 100 - 1))}円）。`)
