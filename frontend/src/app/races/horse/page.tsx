@@ -309,7 +309,13 @@ export default function HorseRacesPage() {
     // probabilities are near-uniform (e.g. a first-starter field where
     // the model has no measured basis), mechanical bets must not be
     // fabricated from the ranking. Callers render a no-bet state.
-    if (ranked.length >= 5 && top.prob <= (1 / ranked.length) * 1.15) {
+    // Threshold (top prob vs uniform 1/N) validated 2026-12-01 on
+    // all production predictions for 2026-11-21..30, both model
+    // versions: at 1.5 it catches every perfectly uniform
+    // first-starter field (fixed ratio 1.00, S6 up to 1.48) and
+    // no race with experienced horses; at 1.15 it caught nothing
+    // under the S6 display model (its min ratio was 1.22).
+    if (ranked.length >= 5 && top.prob <= (1 / ranked.length) * 1.5) {
       return { lines: [], dark: null, noBasis: true };
     }
     const second = ranked[1] ?? null;
