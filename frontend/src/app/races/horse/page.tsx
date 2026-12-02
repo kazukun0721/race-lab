@@ -297,7 +297,13 @@ export default function HorseRacesPage() {
   type RecOddsRow = { betType: string; selection: number; odds: number; oddsMax: number | null; fetchedAt: number; status: string };
   type RecLine = { type: string; combo: string; oddsText: string | null; why: string };
   type RecDark = { num: number; name: string; rank: number; prob: number; odds: number; popularity: number | null };
-  function recBetsCompute(horses: RecHorse[], oddsRows: RecOddsRow[]): { lines: RecLine[]; dark: RecDark | null; noBasis?: boolean } | null {
+  // Stage-1 safety unification (phase 12): the mechanical fallback may
+  // only emit a win bet line, and only when the model-implied EV
+  // (win probability x win odds) meets the same threshold the bet
+  // engine uses (ev_threshold = 1.00). Place / quinella / wide /
+  // trifecta lines are no longer fabricated from the ranking alone.
+  const REC_FALLBACK_EV_THRESHOLD = 1.0;
+  function recBetsCompute(horses: RecHorse[], oddsRows: RecOddsRow[], startsAtMs: number | null): { lines: RecLine[]; dark: RecDark | null; noBasis?: boolean; pastPost?: boolean } | null {
     const pct = (x: number) => `${(x * 100).toFixed(1)}%`;
     const ranked = horses
       .map(h => ({ num: h.num, name: h.name, prob: Number(h.prob), popularity: h.popularity ?? null }))
@@ -318,10 +324,13 @@ export default function HorseRacesPage() {
     if (ranked.length >= 5 && top.prob <= (1 / ranked.length) * 1.5) {
       return { lines: [], dark: null, noBasis: true };
     }
+    // Post-time guard: never fabricate fallback bets for a race that
+    // has already started. startsAtMs is null when the post time is
+    // not registered; the caller then falls back to a race-date check.
+    if (startsAtMs !== null && Number.isFinite(startsAtMs) && Date.now() >= startsAtMs) {
+      return { lines: [], dark: null, pastPost: true };
+    }
     const second = ranked[1] ?? null;
-    const partners = ranked.slice(1, 4);
-    const partners5 = ranked.slice(1, 5);
-    const sumProbs = (xs: RecHorse[]) => xs.reduce((s, x) => s + x.prob, 0);
     const pickOdds = (betType: string, num: number): RecOddsRow | null => {
       let best: RecOddsRow | null = null;
       let bestFa = 0;
@@ -336,59 +345,19 @@ export default function HorseRacesPage() {
     };
     const lines: RecLine[] = [];
     const winRow = pickOdds("単勝", top.num);
-    let winOddsText = "オッズ —";
-    let winEvText = "";
     if (winRow) {
       const wv = Number(winRow.odds);
-      if (Number.isFinite(wv)) {
-        winOddsText = `オッズ ${wv.toFixed(1)}倍`;
-        winEvText = `予測勝率×オッズの目安は${(top.prob * wv).toFixed(2)}。`;
+      // EV gate: emit the win line only when prob x odds clears the
+      // shared threshold; otherwise the fallback stays silent and
+      // the caller renders the no-bet state.
+      if (Number.isFinite(wv) && top.prob * wv >= REC_FALLBACK_EV_THRESHOLD) {
+        lines.push({
+          type: "単勝",
+          combo: `${top.num}番 ${top.name}`,
+          oddsText: `オッズ ${wv.toFixed(1)}倍`,
+          why: `根拠：AI予測1位・予測勝率${pct(top.prob)}。${second ? `2位の${second.num}番とは予測勝率で${((top.prob - second.prob) * 100).toFixed(1)}pt差。` : ""}予測勝率×オッズの目安は${(top.prob * wv).toFixed(2)}で、予備買い目のEV基準（${REC_FALLBACK_EV_THRESHOLD.toFixed(2)}以上）を満たしています。`,
+        });
       }
-    }
-    lines.push({
-      type: "単勝",
-      combo: `${top.num}番 ${top.name}`,
-      oddsText: winOddsText,
-      why: `根拠：AI予測1位・予測勝率${pct(top.prob)}。${second ? `2位の${second.num}番とは予測勝率で${((top.prob - second.prob) * 100).toFixed(1)}pt差。` : ""}${winEvText}`,
-    });
-    const placeRow = pickOdds("複勝", top.num);
-    let placeOddsText = "オッズ —";
-    if (placeRow) {
-      const lo = Number(placeRow.odds);
-      const hi = placeRow.oddsMax === null ? null : Number(placeRow.oddsMax);
-      if (Number.isFinite(lo)) {
-        placeOddsText = hi !== null && Number.isFinite(hi) ? `オッズ ${lo.toFixed(1)}〜${hi.toFixed(1)}倍` : `オッズ ${lo.toFixed(1)}倍`;
-      }
-    }
-    lines.push({
-      type: "複勝",
-      combo: `${top.num}番 ${top.name}`,
-      oddsText: placeOddsText,
-      why: `根拠：AI予測1位（予測勝率${pct(top.prob)}）で、出走馬の中で予測勝率が最も高い1頭。`,
-    });
-    if (partners.length > 0) {
-      const combos = partners.map(p => `${top.num}－${p.num}`).join("、");
-      lines.push({
-        type: "馬連・流し",
-        combo: `軸：${top.num}番 ${top.name}`,
-        oddsText: null,
-        why: `買い目：${combos}（${partners.length}点）。根拠：AI予測1位を軸に、予測2〜${partners.length + 1}位へ流し。相手${partners.length}頭の予測勝率合計は${pct(sumProbs(partners))}。オッズは予想登録画面で確認できます。`,
-      });
-      lines.push({
-        type: "ワイド・流し",
-        combo: `軸：${top.num}番 ${top.name}`,
-        oddsText: null,
-        why: `買い目：${combos}（${partners.length}点）。根拠：AI予測1位を軸に、予測2〜${partners.length + 1}位との組み合わせ。オッズは予想登録画面で確認できます。`,
-      });
-    }
-    if (partners5.length >= 2) {
-      const triples = partners5.flatMap((p, i) => partners5.slice(i + 1).map(q => [top.num, p.num, q.num].sort((a, b) => a - b).join("－")));
-      lines.push({
-        type: partners5.length >= 3 ? "3連複・フォーメーション" : "3連複",
-        combo: `軸：${top.num}番 ${top.name}／相手：予測2〜${partners5.length + 1}位`,
-        oddsText: null,
-        why: `買い目：${triples.join("、")}（${triples.length}点）。根拠：AI予測1位を軸に、予測2〜${partners5.length + 1}位から2頭を選ぶ組み合わせ。AI上位3頭の予測勝率合計は${pct(sumProbs(ranked.slice(0, 3)))}。オッズは予想登録画面で確認できます。`,
-      });
     }
     let dark: RecDark | null = null;
     for (let i = 0; i < ranked.length && i < 5; i++) {
@@ -418,9 +387,15 @@ export default function HorseRacesPage() {
     fetchedAt: Date.parse(o.fetched_at),
     status: o.odds_status,
   }));
-  const recResult = recBetsCompute(recInput, recOddsRows);
+  const recStartsAtMs = detail?.starts_at ? Date.parse(detail.starts_at) : null;
+  // Fallback date guard for races whose post time is not registered:
+  // a race date before today (Asia/Tokyo) is definitely already run.
+  const recPastDate = detail ? detail.race_date < new Date().toLocaleDateString("sv-SE", { timeZone: "Asia/Tokyo" }) : false;
+  const recResult = recBetsCompute(recInput, recOddsRows, recStartsAtMs);
   const recNoBasis = recResult?.noBasis === true;
-  const darkHorse = recNoBasis ? null : (recResult?.dark ?? null);
+  const recPastPost = recResult?.pastPost === true || recPastDate;
+  const recHasLines = (recResult?.lines.length ?? 0) > 0;
+  const darkHorse = recNoBasis || recPastPost ? null : (recResult?.dark ?? null);
   const markDefs = [
     { key: "primary", symbol: "◎" },
     { key: "secondary", symbol: "○" },
@@ -440,7 +415,7 @@ export default function HorseRacesPage() {
     race: `${detail.race_date} ${detail.venue} ${detail.race_number}R${detail.race_name ? ` ${detail.race_name}` : ""}`,
     entries: activeEntries.filter(h => h.horse_number !== null).map(h => ({ num: h.horse_number as number, name: h.horse_name, jockey: h.jockey_name ?? "" })),
     top: [...recInput].sort((a, b) => (b.prob - a.prob) || (a.num - b.num)).slice(0, 8).map(h => ({ num: h.num, name: h.name, probPct: Math.round(h.prob * 1000) / 10 })),
-    recSummary: recNoBasis ? "機械式の予備買い目は根拠不足のため表示なし（AI予測確率が均等に近い）。生成済み判定がある場合はそちらが正。" : recResult.lines.map(l => `${l.type}：${l.combo}${l.oddsText ? `（${l.oddsText}）` : ""} ${l.why}`).join("\n") + (darkHorse ? `\n穴馬：${darkHorse.num}番 ${darkHorse.name}` : ""),
+    recSummary: recPastPost ? "機械式の予備買い目は発走済みのため表示なし。生成済み判定がある場合はそちらが正。" : recNoBasis ? "機械式の予備買い目は根拠不足のため表示なし（AI予測確率が均等に近い）。生成済み判定がある場合はそちらが正。" : recResult.lines.map(l => `${l.type}：${l.combo}${l.oddsText ? `（${l.oddsText}）` : ""} ${l.why}`).join("\n") + (darkHorse ? `\n穴馬：${darkHorse.num}番 ${darkHorse.name}` : ""),
     ...(marksText ? { marks: marksText } : {}),
   } : null;
   const nav = [
@@ -611,7 +586,7 @@ export default function HorseRacesPage() {
               })}
             </tbody></table>{detail.horse_entries.length === 0 && <div className="empty">出走馬はまだ登録されていません。</div>}</div>
             {(
-              <YacchoBets raceId={detail.id} fallback={recResult && !recNoBasis ? <>
+              <YacchoBets raceId={detail.id} fallback={recResult && !recNoBasis && !recPastPost && recHasLines ? <>
                 <div className="sectionhead"><b>05</b> AIお勧め買い目</div>
                 <section className="panel">
                   {recResult.lines.map((ln, i) => (
@@ -627,10 +602,10 @@ export default function HorseRacesPage() {
                 <section className="panel">
                   <div className="recbet">
                     <div className="recbethead">
-                      <span className="recbettype">{recNoBasis ? "見送り（根拠不足）" : "未生成"}</span>
+                      <span className="recbettype">{recNoBasis ? "見送り（根拠不足）" : recPastPost ? "見送り（発走済み）" : recResult ? "見送り（EV条件なし）" : "未生成"}</span>
                       <span className="reccombo">このレースは買い目なし</span>
                     </div>
-                    <div className="recwhy">{recNoBasis ? "AI予測確率が均等に近く、脚質・上り等の根拠データも不足しているため、機械式の予備買い目は表示しません。生成済み判定がある場合はそちらが正です。" : "生成済みの買い目判定がまだありません。機械式の予備買い目は表示しません。"}</div>
+                    <div className="recwhy">{recNoBasis ? "AI予測確率が均等に近く、脚質・上り等の根拠データも不足しているため、機械式の予備買い目は表示しません。生成済み判定がある場合はそちらが正です。" : recPastPost ? "発走時刻を過ぎているため、機械式の予備買い目は表示しません。生成済み判定がある場合はそちらが正です。" : recResult ? "予測勝率×単勝オッズが基準（1.00）に満たないため、機械式の予備買い目（単勝のみ）は表示しません。生成済み判定がある場合はそちらが正です。" : "生成済みの買い目判定がまだありません。機械式の予備買い目は表示しません。"}</div>
                   </div>
                 </section>
               </>} />
