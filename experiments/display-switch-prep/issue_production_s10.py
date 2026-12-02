@@ -54,10 +54,12 @@ Output conventions mirror issue_production.py exactly:
     every issue (there is no single model file), so the
     configuration is its identity.
   * reason = reason_s9.build_reason_s9 (five layers; grounds are
-    the seed-42 rank model's TreeSHAP top-3 -- with the ensemble
-    the explained model is the seed-42 member, per the phase-10
-    switch instructions) + the same trailing note the fixed
-    issuer appends.
+    the TreeSHAP top-3 of the 5-model ensemble: pred_contrib is
+    averaged over all five ensemble members, phase-12 stage 4;
+    before that the seed-42 member alone was explained) + the
+    same trailing note the fixed issuer appends. This change is
+    additive only: probabilities, SQL ids and model_version are
+    computed exactly as before (parity-verified).
   * Jump races are skipped, exactly as shadow_issue10 skips them
     (the model has no jump-race predictions, same as config B,
     B-period and phase 9).
@@ -240,8 +242,6 @@ def main():
     Xte = S6.build_X(target_rows, fcols)
     acc = np.zeros(len(target_rows), dtype=np.float64)
     models = {}
-    model42 = None
-    raw42 = None
     for sd in fseeds:
         p = dict(fparams)
         p["seed"] = sd
@@ -249,19 +249,21 @@ def main():
         models[sd] = m
         raw = m.predict(Xte)
         acc += raw
-        if sd == 42:
-            model42 = m
-            raw42 = raw
         S6.log(f"trained seed {sd}")
     acc = acc / len(fseeds)
     probs = S6.softmax_from_scores(acc, target_rows)
-    # Reasons explain the seed-42 ensemble member (phase-10
-    # switch instructions); its TreeSHAP contributions sum to
-    # that model's own raw scores, not to the ensemble mean.
-    contrib = model42.predict(Xte, pred_contrib=True)
-    if not np.allclose(contrib.sum(axis=1), raw42, atol=1e-6):
-        S6.log("WARNING: TreeSHAP sums differ from seed-42 raw scores "
-               f"(max diff {np.abs(contrib.sum(axis=1) - raw42).max():.2e})")
+    # Reasons explain the 5-model ensemble (phase-12 stage 4):
+    # TreeSHAP contributions are averaged over all five ensemble
+    # members, so the averaged contributions sum to the ensemble
+    # mean raw score (acc). Probabilities are unaffected.
+    contrib = None
+    for sd in fseeds:
+        c = models[sd].predict(Xte, pred_contrib=True)
+        contrib = c if contrib is None else contrib + c
+    contrib = contrib / len(fseeds)
+    if not np.allclose(contrib.sum(axis=1), acc, atol=1e-6):
+        S6.log("WARNING: TreeSHAP sums differ from ensemble-mean raw scores "
+               f"(max diff {np.abs(contrib.sum(axis=1) - acc).max():.2e})")
 
     idx_of = {(x["race"], x["num"]): i for i, x in enumerate(target_rows)}
 
