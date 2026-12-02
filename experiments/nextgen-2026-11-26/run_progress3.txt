@@ -1,0 +1,50 @@
+[     0.0s] loading pedigree + DC grade map ...
+[     0.3s] pedigree rows: 215986, DC races: 140469
+[     0.3s] loading archive races/entries 2014..2026-11-23 (flat only) ...
+[     0.5s] flat races 2014..2026-11-23: 42971
+[     9.0s] entries loaded: 605689
+[     9.6s] entries with last-3F rank: 601619
+[     9.6s] race days: 1403
+[     9.6s] building features day by day ...
+[     9.6s] day 0/1403 rows=0
+[    10.0s] day 100/1403 rows=0
+[    10.5s] day 200/1403 rows=0
+[    11.0s] day 300/1403 rows=0
+[    11.4s] day 400/1403 rows=0
+[    14.5s] day 500/1403 rows=27566
+[    18.9s] day 600/1403 rows=69251
+[    23.6s] day 700/1403 rows=111028
+[    27.8s] day 800/1403 rows=154309
+[    31.6s] day 900/1403 rows=196758
+[    35.8s] day 1000/1403 rows=239114
+[    40.3s] day 1100/1403 rows=281980
+[    44.0s] day 1200/1403 rows=324160
+[    48.3s] day 1300/1403 rows=367137
+[    51.9s] day 1400/1403 rows=408825
+[    51.9s] feature rows total: 409500
+[    52.3s] train_full 276221, test 91597, train_cal 230318, cal 45903, nov_train 408508, nov_test 992 (nov races 69)
+[    52.3s] MAIN ablation (train 2018-2023, test 2024-2025) ...
+[    54.8s] B done: {"races": 6662, "entries": 91597, "top1_win_rate": 0.22605824076853798, "top1_top3_rate": 0.5133593515460823, "top1_win_return_rate": 0.7410387271089753, "logloss": 0.25502443272472647, "brier": 0.06666974736594886}
+[    60.7s] (a) C-clf done: {"races": 6662, "entries": 91597, "top1_win_rate": 0.2691383968778145, "top1_top3_rate": 0.5708495947163014, "top1_win_return_rate": 0.8023566496547586, "logloss": 0.2534911815901593, "brier": 0.0664087413224227}
+[    67.3s] (b) C-rank done: {"races": 6662, "entries": 91597, "top1_win_rate": 0.2706394476133293, "top1_top3_rate": 0.5737015911137796, "top1_win_return_rate": 0.7850345241669174, "logloss": 0.2217259386854611, "brier": 0.06126619408681347}
+[    74.8s] (c) D-clf done: {"races": 6662, "entries": 91597, "top1_win_rate": 0.273941759231462, "top1_top3_rate": 0.5789552686880817, "top1_win_return_rate": 0.7870009006304413, "logloss": 0.25318205105554104, "brier": 0.06635974010295824}
+[    83.0s] (d) D-rank done: {"races": 6662, "entries": 91597, "top1_win_rate": 0.2779945962173521, "top1_top3_rate": 0.5845091564094866, "top1_win_return_rate": 0.7869258480936652, "logloss": 0.2199441902303862, "brier": 0.060842427379354434}
+[    91.4s] (e) D-place done: {"races": 6662, "entries": 91597, "top1_win_rate": 0.2752927048934254, "top1_top3_rate": 0.5888622035424798, "top1_win_return_rate": 0.7732062443710596, "place_logloss": 0.44218868606675926, "place_brier": 0.14275100948031436}
+[    91.7s] B_clf: overall {"races": 6662, "entries": 91597, "top1_win_rate": 0.22605824076853798, "top1_top3_rate": 0.5133593515460823, "top1_win_return_rate": 0.7410387271089753, "logloss": 0.25502443272472647, "brier": 0.06666974736594886}
+[    91.9s] a_C_clf: overall {"races": 6662, "entries": 91597, "top1_win_rate": 0.2691383968778145, "top1_top3_rate": 0.5708495947163014, "top1_win_return_rate": 0.8023566496547586, "logloss": 0.2534911815901593, "brier": 0.0664087413224227}
+[    92.1s] b_C_rank: overall {"races": 6662, "entries": 91597, "top1_win_rate": 0.2706394476133293, "top1_top3_rate": 0.5737015911137796, "top1_win_return_rate": 0.7850345241669174, "logloss": 0.2217259386854611, "brier": 0.06126619408681347}
+[    92.3s] c_D_clf: overall {"races": 6662, "entries": 91597, "top1_win_rate": 0.273941759231462, "top1_top3_rate": 0.5789552686880817, "top1_win_return_rate": 0.7870009006304413, "logloss": 0.25318205105554104, "brier": 0.06635974010295824}
+[    92.5s] d_D_rank: overall {"races": 6662, "entries": 91597, "top1_win_rate": 0.2779945962173521, "top1_top3_rate": 0.5845091564094866, "top1_win_return_rate": 0.7869258480936652, "logloss": 0.2199441902303862, "brier": 0.060842427379354434}
+[    92.7s] e_D_place: overall {"races": 6662, "entries": 91597, "top1_win_rate": 0.2752927048934254, "top1_top3_rate": 0.5888622035424798, "top1_win_return_rate": 0.7732062443710596, "place_logloss": 0.44218868606675926, "place_brier": 0.14275100948031436}
+[    92.7s] NOV 2026 unseen check (train ..2026-11-20, test 11-21..23) ...
+[   121.5s] NOV A_favorite: {"races": 69, "entries": 992, "top1_win_rate": 0.36231884057971014, "top1_top3_rate": 0.7681159420289855, "top1_win_return_rate": 0.8768115942028986, "logloss": null, "brier": null}
+[   121.5s] NOV C_clf: {"races": 69, "entries": 992, "top1_win_rate": 0.2463768115942029, "top1_top3_rate": 0.6956521739130435, "top1_win_return_rate": 0.9797101449275364, "logloss": 0.2463209505959279, "brier": 0.06382573833725623}
+[   121.5s] NOV c_D_clf: {"races": 69, "entries": 992, "top1_win_rate": 0.2898550724637681, "top1_top3_rate": 0.6811594202898551, "top1_win_return_rate": 1.0318840579710147, "logloss": 0.24579799727579282, "brier": 0.06375217187748419}
+[   121.5s] NOV d_D_rank: {"races": 69, "entries": 992, "top1_win_rate": 0.2898550724637681, "top1_top3_rate": 0.6666666666666666, "top1_win_return_rate": 0.9072463768115943, "logloss": 0.217746144411633, "brier": 0.059085781419684846}
+[   121.5s] CALIBRATION (stage-2 protocol) for best win model ...
+[   121.5s] best win variant by test logloss: d_D_rank (0.21994)
+[   129.4s] CAL uncal: {"races": 6662, "entries": 91597, "top1_win_rate": 0.27514259981987393, "top1_top3_rate": 0.5804563194235965, "top1_win_return_rate": 0.7971029720804562, "logloss": 0.22062513506807194, "brier": 0.060987714871353085}
+[   129.4s] CAL isotonic: {"races": 6662, "entries": 91597, "top1_win_rate": 0.2737916541579105, "top1_top3_rate": 0.5770039027319124, "top1_win_return_rate": 0.785199639747823, "logloss": 0.22192720935033705, "brier": 0.06128688113941404}
+[   129.4s] EV retest skipped: calibrated logloss did not beat stage-2 reference by >= 0.002
+[   130.1s] new-feature coverage on test: {"nige_count": 1.0, "solo_front": 0.8920379488411192, "front_ratio": 1.0, "closer_pace": 0.8920379488411192, "last_l3_pct": 0.8920270314529952, "l3_pct_last5": 0.8920270314529952, "last_pos_gain": 0.8920379488411192, "last_unlucky": 0.8920379488411192, "today_wet": 1.0, "h_wet_win": 0.6571830955162287, "h_wet_top3": 0.6571830955162287, "h_switch_win": 0.630282651178532, "h_switch_top3": 0.630282651178532, "sire_cond_win": 0.9970850573708746, "sire_cond_top3": 0.9970850573708746, "sire_cond_n": 1.0, "jh_starts": 1.0, "jh_win_rate": 0.46243872615915366, "jh_top3_rate": 0.46243872615915366, "jh_won_before": 1.0, "back_win_jockey": 0.8920379488411192, "cls_today": 0.26619867462908176, "cls_last": 0.24628535869078683, "cls_delta": 0.1986637116936144}
+[   130.1s] WROTE results3.json

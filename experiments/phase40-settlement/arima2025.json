@@ -1,0 +1,133 @@
+{
+ "rows": 16,
+ "entries": [
+  {
+   "race_id": "202512280605081104",
+   "num": "4",
+   "name": "ミュージアムマイル",
+   "finish": "１",
+   "win_payout": "380",
+   "place_payout": "170"
+  },
+  {
+   "race_id": "202512280605081110",
+   "num": "10",
+   "name": "コスモキュランダ",
+   "finish": "２",
+   "win_payout": "",
+   "place_payout": "1070"
+  },
+  {
+   "race_id": "202512280605081109",
+   "num": "9",
+   "name": "ダノンデサイル",
+   "finish": "３",
+   "win_payout": "",
+   "place_payout": "150"
+  },
+  {
+   "race_id": "202512280605081105",
+   "num": "5",
+   "name": "レガレイラ",
+   "finish": "４",
+   "win_payout": "",
+   "place_payout": ""
+  },
+  {
+   "race_id": "202512280605081107",
+   "num": "7",
+   "name": "サンライズジパング",
+   "finish": "５",
+   "win_payout": "",
+   "place_payout": ""
+  },
+  {
+   "race_id": "202512280605081116",
+   "num": "16",
+   "name": "タスティエーラ",
+   "finish": "６",
+   "win_payout": "",
+   "place_payout": ""
+  },
+  {
+   "race_id": "202512280605081103",
+   "num": "3",
+   "name": "ジャスティンパレス",
+   "finish": "７",
+   "win_payout": "",
+   "place_payout": ""
+  },
+  {
+   "race_id": "202512280605081101",
+   "num": "1",
+   "name": "エキサイトバイオ",
+   "finish": "８",
+   "win_payout": "",
+   "place_payout": ""
+  },
+  {
+   "race_id": "202512280605081112",
+   "num": "12",
+   "name": "マイネルエンペラー",
+   "finish": "９",
+   "win_payout": "",
+   "place_payout": ""
+  },
+  {
+   "race_id": "202512280605081108",
+   "num": "8",
+   "name": "シュヴァリエローズ",
+   "finish": "10",
+   "win_payout": "",
+   "place_payout": ""
+  },
+  {
+   "race_id": "202512280605081113",
+   "num": "13",
+   "name": "アドマイヤテラ",
+   "finish": "11",
+   "win_payout": "",
+   "place_payout": ""
+  },
+  {
+   "race_id": "202512280605081115",
+   "num": "15",
+   "name": "エルトンバローズ",
+   "finish": "12",
+   "win_payout": "",
+   "place_payout": ""
+  },
+  {
+   "race_id": "202512280605081106",
+   "num": "6",
+   "name": "メイショウタバル",
+   "finish": "13",
+   "win_payout": "",
+   "place_payout": ""
+  },
+  {
+   "race_id": "202512280605081102",
+   "num": "2",
+   "name": "シンエンペラー",
+   "finish": "14",
+   "win_payout": "",
+   "place_payout": ""
+  },
+  {
+   "race_id": "202512280605081114",
+   "num": "14",
+   "name": "アラタ",
+   "finish": "15",
+   "win_payout": "",
+   "place_payout": ""
+  },
+  {
+   "race_id": "202512280605081111",
+   "num": "11",
+   "name": "ミステリーウェイ",
+   "finish": "16",
+   "win_payout": "",
+   "place_payout": ""
+  }
+ ]
+}

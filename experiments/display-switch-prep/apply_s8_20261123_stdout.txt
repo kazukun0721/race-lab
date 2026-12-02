@@ -1,0 +1,6 @@
+parsed ai_predictions: 345 versions=['lightgbm-s8-bperiod-lambdarank-sha256:48d7607aca2133d8684af95e3cf43da6e817d144ce323cc1502b658767604afe']
+races in file: 23
+connected (credentials not shown)
+before: rows with this version for these races = 0
+after: 345 (file rows: 345)
+APPLY_OK

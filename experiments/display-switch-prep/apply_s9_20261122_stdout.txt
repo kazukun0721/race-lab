@@ -1,0 +1,6 @@
+parsed ai_predictions: 334 versions=['lightgbm-s9-chokyo-lambdarank-sha256:e8acf1f5569c3599b960d01ec746b5a5fd6717c4d455a765cfb98ad8cd9c7f75']
+races in file: 24
+connected (credentials not shown)
+before: rows with this version for these races = 0
+after: 334 (file rows: 334)
+APPLY_OK

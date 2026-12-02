@@ -1,0 +1,329 @@
+{
+  "n_horses": 8363,
+  "n_races": 600,
+  "method": "LightGBM pred_contrib=True (built-in TreeSHAP), shap pkg absent",
+  "top3_set_overlap": {
+    "3of3": 6785,
+    "2of3": 1559,
+    "1of3": 19,
+    "0of3": 0,
+    "pct_3of3": 0.8113117302403444,
+    "pct_ge2": 0.9977280880066962
+  },
+  "ordered_top3_with_rounded_values_changed_pct": 1.0,
+  "spearman_mean": 0.9591899392312453,
+  "spearman_median": 0.9649320206282233,
+  "spearman_p10": 0.9315986872948899,
+  "kendall_mean": 0.8680034267879765,
+  "pearson_signed_mean": 0.9936265033290714,
+  "frac_spearman_lt_0.8": 0.0,
+  "frac_spearman_lt_0.5": 0.0,
+  "n_disjoint_or_1overlap_examples": 19,
+  "examples_low_overlap": [
+    {
+      "i": 235,
+      "race": "66502",
+      "year": 2024,
+      "top42": [
+        "bby_n_last",
+        "b_last3_pct",
+        "ck_best_1f_pct_60"
+      ],
+      "top_mean": [
+        "bby_n_last",
+        "b_top3_rate",
+        "b_last5_pct"
+      ],
+      "spearman": 0.9688701359587436
+    },
+    {
+      "i": 267,
+      "race": "66504",
+      "year": 2024,
+      "top42": [
+        "opp_win_mean3",
+        "b_last3_pct",
+        "sire_top3_sb"
+      ],
+      "top_mean": [
+        "opp_win_mean3",
+        "b_top3_rate",
+        "cls6_delta"
+      ],
+      "spearman": 0.9559071729957807
+    },
+    {
+      "i": 352,
+      "race": "66509",
+      "year": 2024,
+      "top42": [
+        "bby_n_last",
+        "dist_change",
+        "j_top3_1y"
+      ],
+      "top_mean": [
+        "bby_n_last",
+        "b_last3_pct",
+        "b_last5_pct"
+      ],
+      "spearman": 0.9767932489451476
+    },
+    {
+      "i": 781,
+      "race": "66539",
+      "year": 2024,
+      "top42": [
+        "j_top3_1y",
+        "ck_best_1f_pct_60",
+        "b_top3_rate"
+      ],
+      "top_mean": [
+        "j_top3_1y",
+        "cls6_today",
+        "dam_top3_sb"
+      ],
+      "spearman": 0.9380918893577121
+    },
+    {
+      "i": 1026,
+      "race": "66555",
+      "year": 2024,
+      "top42": [
+        "style_early_pct",
+        "ck_best_1f_pct_60",
+        "dist_change"
+      ],
+      "top_mean": [
+        "style_early_pct",
+        "j_top3_1y",
+        "bby_n_last"
+      ],
+      "spearman": 0.9721518987341772
+    },
+    {
+      "i": 1943,
+      "race": "66617",
+      "year": 2024,
+      "top42": [
+        "b_last5_pct",
+        "b_avg_pct",
+        "b_days_since"
+      ],
+      "top_mean": [
+        "b_last5_pct",
+        "b_last3_pct",
+        "j_top3_1y"
+      ],
+      "spearman": 0.9678621659634318
+    },
+    {
+      "i": 2799,
+      "race": "66680",
+      "year": 2024,
+      "top42": [
+        "bby_n_last",
+        "ck_best_1f_pct_60",
+        "sire_top3_sb"
+      ],
+      "top_mean": [
+        "bby_n_last",
+        "ck_last_1f",
+        "style_early_pct"
+      ],
+      "spearman": 0.9883028598218472
+    },
+    {
+      "i": 2987,
+      "race": "66693",
+      "year": 2024,
+      "top42": [
+        "b_last5_pct",
+        "last_l3_pct",
+        "t_win_1y"
+      ],
+      "top_mean": [
+        "b_last3_pct",
+        "b_last5_pct",
+        "t_top3_1y"
+      ],
+      "spearman": 0.9437412095639944
+    },
+    {
+      "i": 3097,
+      "race": "66701",
+      "year": 2024,
+      "top42": [
+        "cls6_today",
+        "b_top3_rate",
+        "ck_best_1f_pct_60"
+      ],
+      "top_mean": [
+        "cls6_today",
+        "ck_last_1f",
+        "j_top3_1y"
+      ],
+      "spearman": 0.9332395686826067
+    },
+    {
+      "i": 3650,
+      "race": "66742",
+      "year": 2024,
+      "top42": [
+        "age",
+        "b_starts",
+        "carried_delta"
+      ],
+      "top_mean": [
+        "age",
+        "b_last3_pct",
+        "bby_n_last"
+      ],
+      "spearman": 0.9842006563525549
+    },
+    {
+      "i": 4026,
+      "race": "66770",
+      "year": 2024,
+      "top42": [
+        "ck_best_1f_pct_60",
+        "b_top3_rate",
+        "cls6_today"
+      ],
+      "top_mean": [
+        "ck_best_1f_pct_60",
+        "j_top3_1y",
+        "sire_top3_sb"
+      ],
+      "spearman": 0.9396390060947024
+    },
+    {
+      "i": 4269,
+      "race": "66789",
+      "year": 2024,
+      "top42": [
+        "bby_n_last",
+        "last_pos_gain",
+        "style_early_pct"
+      ],
+      "top_mean": [
+        "bby_n_last",
+        "j_top3_1y",
+        "weight_change"
+      ],
+      "spearman": 0.9761603375527428
+    },
+    {
+      "i": 4797,
+      "race": "66829",
+      "year": 2024,
+      "top42": [
+        "bby_n_last",
+        "b_last5_pct",
+        "j_top3_1y"
+      ],
+      "top_mean": [
+        "bby_n_last",
+        "t_top3_1y",
+        "b_last3_pct"
+      ],
+      "spearman": 0.9669714017815285
+    },
+    {
+      "i": 6346,
+      "race": "66942",
+      "year": 2024,
+      "top42": [
+        "cls6_delta",
+        "bby_n_last",
+        "opp_win_mean3"
+      ],
+      "top_mean": [
+        "b_last5_pct",
+        "bby_n_last",
+        "b_top3_rate"
+      ],
+      "spearman": 0.9644631973745899
+    },
+    {
+      "i": 6613,
+      "race": "66961",
+      "year": 2024,
+      "top42": [
+        "bby_n_last",
+        "ck_best_1f_pct_60",
+        "j_top3_1y"
+      ],
+      "top_mean": [
+        "bby_n_last",
+        "age",
+        "b_last5_pct"
+      ],
+      "spearman": 0.9746835443037974
+    },
+    {
+      "i": 6723,
+      "race": "66969",
+      "year": 2024,
+      "top42": [
+        "j_top3_1y",
+        "j_course_win_1y",
+        "sire_top3_sb"
+      ],
+      "top_mean": [
+        "j_top3_1y",
+        "ck_last_1f",
+        "ck_best_1f_pct_60"
+      ],
+      "spearman": 0.956375996249414
+    },
+    {
+      "i": 7105,
+      "race": "66996",
+      "year": 2024,
+      "top42": [
+        "bby_n_last",
+        "b_last3_pct",
+        "style_early_pct"
+      ],
+      "top_mean": [
+        "bby_n_last",
+        "b_top3_rate",
+        "opp_top3_last"
+      ],
+      "spearman": 0.9604781997187061
+    },
+    {
+      "i": 7567,
+      "race": "67030",
+      "year": 2024,
+      "top42": [
+        "bby_n_last",
+        "b_last3_pct",
+        "ck_best_1f_pct_60"
+      ],
+      "top_mean": [
+        "bby_n_last",
+        "b_top3_rate",
+        "j_top3_1y"
+      ],
+      "spearman": 0.946530707923113
+    },
+    {
+      "i": 7913,
+      "race": "67053",
+      "year": 2024,
+      "top42": [
+        "bby_n_last",
+        "b_last3_pct",
+        "opp_win_mean3"
+      ],
+      "top_mean": [
+        "bby_n_last",
+        "b_last5_pct",
+        "age"
+      ],
+      "spearman": 0.9707923112986405
+    }
+  ],
+  "elapsed_sec": 15.86523723602295
+}

@@ -1,0 +1,4000 @@
+[
+ {
+  "race_key": "2026112303030601",
+  "race_id": "99ec169a-1ce9-5c21-a6bb-814202705e44",
+  "race_date": "2026-11-23",
+  "distance_m": 1150,
+  "surface": "dirt",
+  "venue_code": "03",
+  "venue": "福島",
+  "race_number": 1,
+  "race_name": "未勝利",
+  "track_condition": "稍重",
+  "starts_at": "09:45",
+  "data_kubun": "7",
+  "data_created": "20261124",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2024100209",
+    "bracket_number": 1,
+    "horse_name": "レーヴデリオン",
+    "jockey_name": "荻野極",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2024104106",
+    "bracket_number": 1,
+    "horse_name": "ブレイズリー",
+    "jockey_name": "和田陽希",
+    "carried_weight": 53.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2024100402",
+    "bracket_number": 2,
+    "horse_name": "サザンマキシム",
+    "jockey_name": "斎藤新",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2024108316",
+    "bracket_number": 2,
+    "horse_name": "アイビーカイロス",
+    "jockey_name": "富田暁",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2024101608",
+    "bracket_number": 3,
+    "horse_name": "サノノソルジャー",
+    "jockey_name": "丹内祐次",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2024109106",
+    "bracket_number": 3,
+    "horse_name": "ルーストカール",
+    "jockey_name": "古川奈穂",
+    "carried_weight": 54.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2024100736",
+    "bracket_number": 4,
+    "horse_name": "スウィートライト",
+    "jockey_name": "田山旺佑",
+    "carried_weight": 54.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2024104146",
+    "bracket_number": 4,
+    "horse_name": "リオビーチ",
+    "jockey_name": "武藤雅",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2024105250",
+    "bracket_number": 5,
+    "horse_name": "ジンクピリチオン",
+    "jockey_name": "菊沢一樹",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2024100733",
+    "bracket_number": 5,
+    "horse_name": "アースグリッパー",
+    "jockey_name": "吉田隼人",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2024108319",
+    "bracket_number": 6,
+    "horse_name": "ヴァーヴイレヴン",
+    "jockey_name": "小崎綾也",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2024101054",
+    "bracket_number": 6,
+    "horse_name": "イリスロッソ",
+    "jockey_name": "西村淳也",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 13,
+    "horse_id": "2024105970",
+    "bracket_number": 7,
+    "horse_name": "アルビオンライズ",
+    "jockey_name": "小林美駒",
+    "carried_weight": 54.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 14,
+    "horse_id": "2024109052",
+    "bracket_number": 7,
+    "horse_name": "アフォーダビリティ",
+    "jockey_name": "河原田菜",
+    "carried_weight": 52.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 15,
+    "horse_id": "2024102190",
+    "bracket_number": 8,
+    "horse_name": "ソウラスフロス",
+    "jockey_name": "石神深道",
+    "carried_weight": 54.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 16,
+    "horse_id": "2024105553",
+    "bracket_number": 8,
+    "horse_name": "リキサンステラ",
+    "jockey_name": "小沢大仁",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   }
+  ]
+ },
+ {
+  "race_key": "2026112303030602",
+  "race_id": "a3d1f9d7-1c23-5af4-a8b8-baf057bbb387",
+  "race_date": "2026-11-23",
+  "distance_m": 1700,
+  "surface": "dirt",
+  "venue_code": "03",
+  "venue": "福島",
+  "race_number": 2,
+  "race_name": "1勝クラス",
+  "track_condition": "稍重",
+  "starts_at": "10:15",
+  "data_kubun": "7",
+  "data_created": "20261124",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2022104089",
+    "bracket_number": 1,
+    "horse_name": "サクラパステル",
+    "jockey_name": "石神深道",
+    "carried_weight": 54.0,
+    "horse_sex": "牝",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2022101599",
+    "bracket_number": 2,
+    "horse_name": "ピラニアキッス",
+    "jockey_name": "吉田隼人",
+    "carried_weight": 56.0,
+    "horse_sex": "牝",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2022105516",
+    "bracket_number": 2,
+    "horse_name": "メリーサウンド",
+    "jockey_name": "小沢大仁",
+    "carried_weight": 56.0,
+    "horse_sex": "牝",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2021102531",
+    "bracket_number": 3,
+    "horse_name": "ミヤジテン",
+    "jockey_name": "江田照男",
+    "carried_weight": 56.0,
+    "horse_sex": "牝",
+    "horse_age": 5
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2023106623",
+    "bracket_number": 3,
+    "horse_name": "ルージュボニート",
+    "jockey_name": "荻野極",
+    "carried_weight": 54.0,
+    "horse_sex": "牝",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2023102641",
+    "bracket_number": 4,
+    "horse_name": "ベルソテイラ",
+    "jockey_name": "小林美駒",
+    "carried_weight": 52.0,
+    "horse_sex": "牝",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2023107211",
+    "bracket_number": 4,
+    "horse_name": "ジョアン",
+    "jockey_name": "石川裕紀",
+    "carried_weight": 54.0,
+    "horse_sex": "牝",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2023107064",
+    "bracket_number": 5,
+    "horse_name": "フィデリス",
+    "jockey_name": "亀田温心",
+    "carried_weight": 54.0,
+    "horse_sex": "牝",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2022101404",
+    "bracket_number": 5,
+    "horse_name": "クラリティー",
+    "jockey_name": "丸田恭介",
+    "carried_weight": 56.0,
+    "horse_sex": "牝",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2022105267",
+    "bracket_number": 6,
+    "horse_name": "サウンドルーチェ",
+    "jockey_name": "河原田菜",
+    "carried_weight": 53.0,
+    "horse_sex": "牝",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2023103815",
+    "bracket_number": 6,
+    "horse_name": "フレットローソ",
+    "jockey_name": "小崎綾也",
+    "carried_weight": 54.0,
+    "horse_sex": "牝",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2020101341",
+    "bracket_number": 7,
+    "horse_name": "ムーランブルー",
+    "jockey_name": "今村聖奈",
+    "carried_weight": 54.0,
+    "horse_sex": "牝",
+    "horse_age": 6
+   },
+   {
+    "horse_number": 13,
+    "horse_id": "2021103512",
+    "bracket_number": 7,
+    "horse_name": "ツインクルステージ",
+    "jockey_name": "菅原明良",
+    "carried_weight": 56.0,
+    "horse_sex": "牝",
+    "horse_age": 5
+   },
+   {
+    "horse_number": 14,
+    "horse_id": "2023103191",
+    "bracket_number": 8,
+    "horse_name": "ワンダーアスク",
+    "jockey_name": "川又賢治",
+    "carried_weight": 54.0,
+    "horse_sex": "牝",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 15,
+    "horse_id": "2023105126",
+    "bracket_number": 8,
+    "horse_name": "ステライヴ",
+    "jockey_name": "田山旺佑",
+    "carried_weight": 53.0,
+    "horse_sex": "牝",
+    "horse_age": 3
+   }
+  ]
+ },
+ {
+  "race_key": "2026112303030603",
+  "race_id": "fc4b851f-35ac-5dc4-be0c-2e30190d2c26",
+  "race_date": "2026-11-23",
+  "distance_m": 1700,
+  "surface": "dirt",
+  "venue_code": "03",
+  "venue": "福島",
+  "race_number": 3,
+  "race_name": "1勝クラス",
+  "track_condition": "稍重",
+  "starts_at": "10:45",
+  "data_kubun": "7",
+  "data_created": "20261124",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2023103032",
+    "bracket_number": 1,
+    "horse_name": "ロンドンオービタル",
+    "jockey_name": "小林脩斗",
+    "carried_weight": 54.0,
+    "horse_sex": "牝",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2022105241",
+    "bracket_number": 2,
+    "horse_name": "ソナタン",
+    "jockey_name": "松本大輝",
+    "carried_weight": 58.0,
+    "horse_sex": "牡",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2022103336",
+    "bracket_number": 2,
+    "horse_name": "ニコ",
+    "jockey_name": "古川奈穂",
+    "carried_weight": 54.0,
+    "horse_sex": "牝",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2020103673",
+    "bracket_number": 3,
+    "horse_name": "ケイエイト",
+    "jockey_name": "柴田裕一",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 6
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2023102364",
+    "bracket_number": 3,
+    "horse_name": "サムシングニュー",
+    "jockey_name": "石神深道",
+    "carried_weight": 54.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2023100741",
+    "bracket_number": 4,
+    "horse_name": "ムーランオランジュ",
+    "jockey_name": "河原田菜",
+    "carried_weight": 53.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2022105011",
+    "bracket_number": 4,
+    "horse_name": "リンゲルブルーメ",
+    "jockey_name": "川端海翼",
+    "carried_weight": 53.0,
+    "horse_sex": "牝",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2023103232",
+    "bracket_number": 5,
+    "horse_name": "ゼルダ",
+    "jockey_name": "今村聖奈",
+    "carried_weight": 52.0,
+    "horse_sex": "牝",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2023103168",
+    "bracket_number": 5,
+    "horse_name": "ベルアズーロ",
+    "jockey_name": "小林美駒",
+    "carried_weight": 54.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2023104674",
+    "bracket_number": 6,
+    "horse_name": "タイセイサーブル",
+    "jockey_name": "角田大和",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2023103163",
+    "bracket_number": 6,
+    "horse_name": "キープシャイニング",
+    "jockey_name": "田山旺佑",
+    "carried_weight": 55.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2023102398",
+    "bracket_number": 7,
+    "horse_name": "アラビアンドリーム",
+    "jockey_name": "小沢大仁",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 13,
+    "horse_id": "2023105342",
+    "bracket_number": 7,
+    "horse_name": "ゲタリア",
+    "jockey_name": "和田陽希",
+    "carried_weight": 53.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 14,
+    "horse_id": "2023103016",
+    "bracket_number": 8,
+    "horse_name": "ボールドタワー",
+    "jockey_name": "横山琉人",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 15,
+    "horse_id": "2023102400",
+    "bracket_number": 8,
+    "horse_name": "ホウオウライセンス",
+    "jockey_name": "西塚洸二",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   }
+  ]
+ },
+ {
+  "race_key": "2026112303030604",
+  "race_id": "26c1899b-8630-5653-ba7b-825f5295893e",
+  "race_date": "2026-11-23",
+  "distance_m": 2770,
+  "surface": "jump",
+  "venue_code": "03",
+  "venue": "福島",
+  "race_number": 4,
+  "race_name": "未勝利",
+  "track_condition": "芝良",
+  "starts_at": "11:15",
+  "data_kubun": "7",
+  "data_created": "20261124",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2022103143",
+    "bracket_number": 1,
+    "horse_name": "ロックウイズユー",
+    "jockey_name": "難波剛健",
+    "carried_weight": 60.0,
+    "horse_sex": "セ",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2021101216",
+    "bracket_number": 2,
+    "horse_name": "ストラクチャー",
+    "jockey_name": "水沼元輝",
+    "carried_weight": 57.0,
+    "horse_sex": "セ",
+    "horse_age": 5
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2020103119",
+    "bracket_number": 3,
+    "horse_name": "ディズレーリ",
+    "jockey_name": "上野翔",
+    "carried_weight": 60.0,
+    "horse_sex": "セ",
+    "horse_age": 6
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2018101010",
+    "bracket_number": 3,
+    "horse_name": "アウスヴァール",
+    "jockey_name": "森一馬",
+    "carried_weight": 60.0,
+    "horse_sex": "セ",
+    "horse_age": 8
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2021106574",
+    "bracket_number": 4,
+    "horse_name": "マグナレガリア",
+    "jockey_name": "五十嵐雄",
+    "carried_weight": 60.0,
+    "horse_sex": "牡",
+    "horse_age": 5
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2022101614",
+    "bracket_number": 4,
+    "horse_name": "ノブダブルホワイト",
+    "jockey_name": "江田勇亮",
+    "carried_weight": 60.0,
+    "horse_sex": "牡",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2022103651",
+    "bracket_number": 5,
+    "horse_name": "ツーエムクロノス",
+    "jockey_name": "中村将之",
+    "carried_weight": 60.0,
+    "horse_sex": "牡",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2021103506",
+    "bracket_number": 5,
+    "horse_name": "ジュリアスローズ",
+    "jockey_name": "小林凌大",
+    "carried_weight": 57.0,
+    "horse_sex": "牝",
+    "horse_age": 5
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2020105603",
+    "bracket_number": 6,
+    "horse_name": "ヤマニンエンディマ",
+    "jockey_name": "大江原圭",
+    "carried_weight": 60.0,
+    "horse_sex": "牡",
+    "horse_age": 6
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2022104971",
+    "bracket_number": 6,
+    "horse_name": "トータルクラリティ",
+    "jockey_name": "高田潤",
+    "carried_weight": 60.0,
+    "horse_sex": "セ",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2019102654",
+    "bracket_number": 7,
+    "horse_name": "コブラ",
+    "jockey_name": "坂口智康",
+    "carried_weight": 58.0,
+    "horse_sex": "牡",
+    "horse_age": 7
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2020103931",
+    "bracket_number": 7,
+    "horse_name": "ヴィクトリーロード",
+    "jockey_name": "金子光希",
+    "carried_weight": 60.0,
+    "horse_sex": "牡",
+    "horse_age": 6
+   },
+   {
+    "horse_number": 13,
+    "horse_id": "2023103461",
+    "bracket_number": 8,
+    "horse_name": "ジングアップ",
+    "jockey_name": "草野太郎",
+    "carried_weight": 58.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 14,
+    "horse_id": "2020101031",
+    "bracket_number": 8,
+    "horse_name": "アスクエピソード",
+    "jockey_name": "小野寺祐",
+    "carried_weight": 60.0,
+    "horse_sex": "牡",
+    "horse_age": 6
+   }
+  ]
+ },
+ {
+  "race_key": "2026112303030605",
+  "race_id": "6afa0405-0af6-5c20-b261-5dc6b0dfa296",
+  "race_date": "2026-11-23",
+  "distance_m": 1800,
+  "surface": "turf",
+  "venue_code": "03",
+  "venue": "福島",
+  "race_number": 5,
+  "race_name": "新馬",
+  "track_condition": "良",
+  "starts_at": "12:05",
+  "data_kubun": "7",
+  "data_created": "20261124",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2024103073",
+    "bracket_number": 1,
+    "horse_name": "ウインエテラデュー",
+    "jockey_name": "松岡正海",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2024104970",
+    "bracket_number": 1,
+    "horse_name": "ジェットソン",
+    "jockey_name": "小林美駒",
+    "carried_weight": 54.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2024103821",
+    "bracket_number": 2,
+    "horse_name": "ニシノミヤダシ",
+    "jockey_name": "今村聖奈",
+    "carried_weight": 54.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2024104726",
+    "bracket_number": 2,
+    "horse_name": "エンポリアム",
+    "jockey_name": "丸山元気",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2024101969",
+    "bracket_number": 3,
+    "horse_name": "ピコプラウド",
+    "jockey_name": "石川裕紀",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2024103451",
+    "bracket_number": 3,
+    "horse_name": "コシズ",
+    "jockey_name": "吉田隼人",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2024102909",
+    "bracket_number": 4,
+    "horse_name": "ジーエゴイスト",
+    "jockey_name": "斎藤新",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2024103909",
+    "bracket_number": 4,
+    "horse_name": "メフルナーズ",
+    "jockey_name": "西村淳也",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2024100803",
+    "bracket_number": 5,
+    "horse_name": "ミスガルベストン",
+    "jockey_name": "横山琉人",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2024106637",
+    "bracket_number": 5,
+    "horse_name": "ミッキーラビット",
+    "jockey_name": "高杉吏麒",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2024101314",
+    "bracket_number": 6,
+    "horse_name": "スリーグローリー",
+    "jockey_name": "河原田菜",
+    "carried_weight": 52.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2024103216",
+    "bracket_number": 6,
+    "horse_name": "ケイツーロチ",
+    "jockey_name": "野中悠太",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 13,
+    "horse_id": "2024106336",
+    "bracket_number": 7,
+    "horse_name": "ビジュトリードール",
+    "jockey_name": "小沢大仁",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 14,
+    "horse_id": "2024100916",
+    "bracket_number": 7,
+    "horse_name": "エリーオオカン",
+    "jockey_name": "江田照男",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 15,
+    "horse_id": "2024103065",
+    "bracket_number": 8,
+    "horse_name": "ウインマウルル",
+    "jockey_name": "丹内祐次",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 16,
+    "horse_id": "2024100672",
+    "bracket_number": 8,
+    "horse_name": "マージナルゲイン",
+    "jockey_name": "荻野極",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   }
+  ]
+ },
+ {
+  "race_key": "2026112303030606",
+  "race_id": "5781fb76-5909-528d-b9f0-713b4f8ce287",
+  "race_date": "2026-11-23",
+  "distance_m": 1200,
+  "surface": "turf",
+  "venue_code": "03",
+  "venue": "福島",
+  "race_number": 6,
+  "race_name": "未勝利",
+  "track_condition": "良",
+  "starts_at": "12:35",
+  "data_kubun": "7",
+  "data_created": "20261124",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2024101223",
+    "bracket_number": 1,
+    "horse_name": "テーオージャスミン",
+    "jockey_name": "斎藤新",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2024103147",
+    "bracket_number": 1,
+    "horse_name": "ソニックウェーブ",
+    "jockey_name": "松岡正海",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2024105183",
+    "bracket_number": 2,
+    "horse_name": "ユリア",
+    "jockey_name": "荻野極",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2024104777",
+    "bracket_number": 2,
+    "horse_name": "フレミングフラッグ",
+    "jockey_name": "木幡育也",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2024100140",
+    "bracket_number": 3,
+    "horse_name": "カシノスワッグ",
+    "jockey_name": "菊沢一樹",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2024102843",
+    "bracket_number": 3,
+    "horse_name": "ドリームユー",
+    "jockey_name": "嶋田純次",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2024101750",
+    "bracket_number": 4,
+    "horse_name": "ナツハゼ",
+    "jockey_name": "丸田恭介",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2024109023",
+    "bracket_number": 4,
+    "horse_name": "サンエルディーケー",
+    "jockey_name": "石田拓郎",
+    "carried_weight": 53.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2024102067",
+    "bracket_number": 5,
+    "horse_name": "ゴータマ",
+    "jockey_name": "河原田菜",
+    "carried_weight": 53.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2024102094",
+    "bracket_number": 5,
+    "horse_name": "イデアモッコス",
+    "jockey_name": "的場勇人",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2024106005",
+    "bracket_number": 6,
+    "horse_name": "マヴリスキア",
+    "jockey_name": "丹内祐次",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2024106857",
+    "bracket_number": 6,
+    "horse_name": "トーセンルルド",
+    "jockey_name": "菅原明良",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 13,
+    "horse_id": "2024100834",
+    "bracket_number": 7,
+    "horse_name": "ジェイエルキール",
+    "jockey_name": "小林美駒",
+    "carried_weight": 53.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 14,
+    "horse_id": "2024104063",
+    "bracket_number": 7,
+    "horse_name": "ロジパンドラ",
+    "jockey_name": "今村聖奈",
+    "carried_weight": 53.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 15,
+    "horse_id": "2024105752",
+    "bracket_number": 8,
+    "horse_name": "フクチャンヨシ",
+    "jockey_name": "菱田裕二",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 16,
+    "horse_id": "2024100678",
+    "bracket_number": 8,
+    "horse_name": "シジマ",
+    "jockey_name": "石川裕紀",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   }
+  ]
+ },
+ {
+  "race_key": "2026112303030607",
+  "race_id": "2e3d93a8-2379-553c-ae48-5bf5025e9384",
+  "race_date": "2026-11-23",
+  "distance_m": 1150,
+  "surface": "dirt",
+  "venue_code": "03",
+  "venue": "福島",
+  "race_number": 7,
+  "race_name": "1勝クラス",
+  "track_condition": "稍重",
+  "starts_at": "13:05",
+  "data_kubun": "7",
+  "data_created": "20261124",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2022103011",
+    "bracket_number": 1,
+    "horse_name": "ブルーユンチェリー",
+    "jockey_name": "嶋田純次",
+    "carried_weight": 56.0,
+    "horse_sex": "牝",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2023110098",
+    "bracket_number": 1,
+    "horse_name": "エルル",
+    "jockey_name": "小崎綾也",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2019101233",
+    "bracket_number": 2,
+    "horse_name": "アイファーファイト",
+    "jockey_name": "秋山稔樹",
+    "carried_weight": 58.0,
+    "horse_sex": "牡",
+    "horse_age": 7
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2021104404",
+    "bracket_number": 2,
+    "horse_name": "シュークリーム",
+    "jockey_name": "今村聖奈",
+    "carried_weight": 54.0,
+    "horse_sex": "牝",
+    "horse_age": 5
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2017104266",
+    "bracket_number": 3,
+    "horse_name": "カップッチョ",
+    "jockey_name": "黛弘人",
+    "carried_weight": 58.0,
+    "horse_sex": "牡",
+    "horse_age": 9
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2018103293",
+    "bracket_number": 3,
+    "horse_name": "ヨドノゴールド",
+    "jockey_name": "角田大和",
+    "carried_weight": 58.0,
+    "horse_sex": "牡",
+    "horse_age": 8
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2023105377",
+    "bracket_number": 4,
+    "horse_name": "タイセイドゥマーニ",
+    "jockey_name": "田山旺佑",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2021107097",
+    "bracket_number": 4,
+    "horse_name": "ララバッカナール",
+    "jockey_name": "中井裕二",
+    "carried_weight": 56.0,
+    "horse_sex": "牝",
+    "horse_age": 5
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2023107539",
+    "bracket_number": 5,
+    "horse_name": "ダイイズキャスト",
+    "jockey_name": "河原田菜",
+    "carried_weight": 54.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2023101676",
+    "bracket_number": 5,
+    "horse_name": "ファンシーフリル",
+    "jockey_name": "石田拓郎",
+    "carried_weight": 53.0,
+    "horse_sex": "牝",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2023100479",
+    "bracket_number": 6,
+    "horse_name": "ディヴァインスカイ",
+    "jockey_name": "丹内祐次",
+    "carried_weight": 57.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2023106968",
+    "bracket_number": 6,
+    "horse_name": "ベラジオリン",
+    "jockey_name": "西村淳也",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 13,
+    "horse_id": "2023107532",
+    "bracket_number": 7,
+    "horse_name": "ミスタートントン",
+    "jockey_name": "菊沢一樹",
+    "carried_weight": 57.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 14,
+    "horse_id": "2021103918",
+    "bracket_number": 7,
+    "horse_name": "アツキヤマト",
+    "jockey_name": "横山琉人",
+    "carried_weight": 58.0,
+    "horse_sex": "牡",
+    "horse_age": 5
+   },
+   {
+    "horse_number": 15,
+    "horse_id": "2022103018",
+    "bracket_number": 8,
+    "horse_name": "シェーンルスカ",
+    "jockey_name": "和田陽希",
+    "carried_weight": 53.0,
+    "horse_sex": "牝",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 16,
+    "horse_id": "2019107007",
+    "bracket_number": 8,
+    "horse_name": "パワポケビー",
+    "jockey_name": "国分恭介",
+    "carried_weight": 56.0,
+    "horse_sex": "牝",
+    "horse_age": 7
+   }
+  ]
+ },
+ {
+  "race_key": "2026112303030608",
+  "race_id": "6a257923-9bce-52b4-8ab8-3c4677b2de24",
+  "race_date": "2026-11-23",
+  "distance_m": 1200,
+  "surface": "turf",
+  "venue_code": "03",
+  "venue": "福島",
+  "race_number": 8,
+  "race_name": "1勝クラス",
+  "track_condition": "良",
+  "starts_at": "13:35",
+  "data_kubun": "7",
+  "data_created": "20261124",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2021104137",
+    "bracket_number": 1,
+    "horse_name": "ミエノブラボー",
+    "jockey_name": "角田大和",
+    "carried_weight": 56.0,
+    "horse_sex": "牝",
+    "horse_age": 5
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2023105102",
+    "bracket_number": 1,
+    "horse_name": "ダイユウヴェンティ",
+    "jockey_name": "菊沢一樹",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2023102872",
+    "bracket_number": 2,
+    "horse_name": "ミスターバッドガイ",
+    "jockey_name": "横山琉人",
+    "carried_weight": 57.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2023104991",
+    "bracket_number": 2,
+    "horse_name": "ヘルモソブレード",
+    "jockey_name": "丸田恭介",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2021103322",
+    "bracket_number": 3,
+    "horse_name": "スプリングデイ",
+    "jockey_name": "黛弘人",
+    "carried_weight": 56.0,
+    "horse_sex": "牝",
+    "horse_age": 5
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2023103611",
+    "bracket_number": 3,
+    "horse_name": "カモメガトンダ",
+    "jockey_name": "小沢大仁",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2022102878",
+    "bracket_number": 4,
+    "horse_name": "ナンナンプー",
+    "jockey_name": "和田陽希",
+    "carried_weight": 53.0,
+    "horse_sex": "牝",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2023106184",
+    "bracket_number": 4,
+    "horse_name": "ネネキリマル",
+    "jockey_name": "国分恭介",
+    "carried_weight": 57.0,
+    "horse_sex": "セ",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2023101501",
+    "bracket_number": 5,
+    "horse_name": "マイティキングダム",
+    "jockey_name": "富田暁",
+    "carried_weight": 57.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2020106587",
+    "bracket_number": 5,
+    "horse_name": "レオプルミエール",
+    "jockey_name": "野中悠太",
+    "carried_weight": 58.0,
+    "horse_sex": "牡",
+    "horse_age": 6
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2023105300",
+    "bracket_number": 6,
+    "horse_name": "スウィッチインラヴ",
+    "jockey_name": "西村淳也",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2023102235",
+    "bracket_number": 6,
+    "horse_name": "トワイライトサイト",
+    "jockey_name": "小崎綾也",
+    "carried_weight": 57.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 13,
+    "horse_id": "2023100631",
+    "bracket_number": 7,
+    "horse_name": "ワイドシュテルケ",
+    "jockey_name": "斎藤新",
+    "carried_weight": 57.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 14,
+    "horse_id": "2023101171",
+    "bracket_number": 7,
+    "horse_name": "シヴィータス",
+    "jockey_name": "小林美駒",
+    "carried_weight": 53.0,
+    "horse_sex": "牝",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 15,
+    "horse_id": "2020100707",
+    "bracket_number": 8,
+    "horse_name": "クレセントウイング",
+    "jockey_name": "永島まな",
+    "carried_weight": 56.0,
+    "horse_sex": "セ",
+    "horse_age": 6
+   },
+   {
+    "horse_number": 16,
+    "horse_id": "2022104663",
+    "bracket_number": 8,
+    "horse_name": "フロウアンドライム",
+    "jockey_name": "杉原誠人",
+    "carried_weight": 58.0,
+    "horse_sex": "牡",
+    "horse_age": 4
+   }
+  ]
+ },
+ {
+  "race_key": "2026112303030609",
+  "race_id": "113a854b-01cb-50c1-b1d7-b19f9fe69db4",
+  "race_date": "2026-11-23",
+  "distance_m": 2600,
+  "surface": "turf",
+  "venue_code": "03",
+  "venue": "福島",
+  "race_number": 9,
+  "race_name": "磐梯山特別",
+  "track_condition": "良",
+  "starts_at": "14:05",
+  "data_kubun": "7",
+  "data_created": "20261124",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2023106817",
+    "bracket_number": 1,
+    "horse_name": "アルペングロー",
+    "jockey_name": "田山旺佑",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2023106079",
+    "bracket_number": 1,
+    "horse_name": "ノリマル",
+    "jockey_name": "小林美駒",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2021104927",
+    "bracket_number": 2,
+    "horse_name": "リリエンフェルト",
+    "jockey_name": "杉原誠人",
+    "carried_weight": 56.0,
+    "horse_sex": "牝",
+    "horse_age": 5
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2022105543",
+    "bracket_number": 2,
+    "horse_name": "フララナキラ",
+    "jockey_name": "菱田裕二",
+    "carried_weight": 58.0,
+    "horse_sex": "牡",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2023103686",
+    "bracket_number": 3,
+    "horse_name": "クイーンズレイン",
+    "jockey_name": "石神深道",
+    "carried_weight": 54.0,
+    "horse_sex": "牝",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2021103845",
+    "bracket_number": 3,
+    "horse_name": "ニホンピロゴルディ",
+    "jockey_name": "菅原明良",
+    "carried_weight": 58.0,
+    "horse_sex": "牡",
+    "horse_age": 5
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2023107050",
+    "bracket_number": 4,
+    "horse_name": "ワンダフルデイズ",
+    "jockey_name": "荻野極",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2023107254",
+    "bracket_number": 4,
+    "horse_name": "マーゴットドライ",
+    "jockey_name": "菊沢一樹",
+    "carried_weight": 56.0,
+    "horse_sex": "セ",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2023104348",
+    "bracket_number": 5,
+    "horse_name": "エクヴァータル",
+    "jockey_name": "秋山稔樹",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2023103897",
+    "bracket_number": 5,
+    "horse_name": "ショウグンマサムネ",
+    "jockey_name": "斎藤新",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2020105796",
+    "bracket_number": 6,
+    "horse_name": "ペリプルス",
+    "jockey_name": "柴田大知",
+    "carried_weight": 58.0,
+    "horse_sex": "牡",
+    "horse_age": 6
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2021106972",
+    "bracket_number": 6,
+    "horse_name": "トラストボス",
+    "jockey_name": "江田照男",
+    "carried_weight": 58.0,
+    "horse_sex": "牡",
+    "horse_age": 5
+   },
+   {
+    "horse_number": 13,
+    "horse_id": "2023105371",
+    "bracket_number": 7,
+    "horse_name": "ボンボンベイビー",
+    "jockey_name": "小沢大仁",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 14,
+    "horse_id": "2023100812",
+    "bracket_number": 7,
+    "horse_name": "カドドゥディエ",
+    "jockey_name": "丹内祐次",
+    "carried_weight": 54.0,
+    "horse_sex": "牝",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 15,
+    "horse_id": "2023105335",
+    "bracket_number": 8,
+    "horse_name": "ダノンミッドナイト",
+    "jockey_name": "西村淳也",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 16,
+    "horse_id": "2021105418",
+    "bracket_number": 8,
+    "horse_name": "クラッチプレイヤー",
+    "jockey_name": "吉田隼人",
+    "carried_weight": 58.0,
+    "horse_sex": "牡",
+    "horse_age": 5
+   }
+  ]
+ },
+ {
+  "race_key": "2026112303030610",
+  "race_id": "2810f2d1-2b14-52e7-b54a-d53061e5803c",
+  "race_date": "2026-11-23",
+  "distance_m": 2000,
+  "surface": "turf",
+  "venue_code": "03",
+  "venue": "福島",
+  "race_number": 10,
+  "race_name": "五色沼特別",
+  "track_condition": "良",
+  "starts_at": "14:40",
+  "data_kubun": "7",
+  "data_created": "20261124",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2023106808",
+    "bracket_number": 1,
+    "horse_name": "シルバーリム",
+    "jockey_name": "国分優作",
+    "carried_weight": 54.0,
+    "horse_sex": "牝",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2021106826",
+    "bracket_number": 1,
+    "horse_name": "レッセパッセ",
+    "jockey_name": "武藤雅",
+    "carried_weight": 56.0,
+    "horse_sex": "牝",
+    "horse_age": 5
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2023101591",
+    "bracket_number": 2,
+    "horse_name": "アストリル",
+    "jockey_name": "丹内祐次",
+    "carried_weight": 54.0,
+    "horse_sex": "牝",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2023104487",
+    "bracket_number": 2,
+    "horse_name": "アイドクレース",
+    "jockey_name": "柴田大知",
+    "carried_weight": 54.0,
+    "horse_sex": "牝",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2022106667",
+    "bracket_number": 3,
+    "horse_name": "ヴォワラクテ",
+    "jockey_name": "田山旺佑",
+    "carried_weight": 56.0,
+    "horse_sex": "牝",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2021105144",
+    "bracket_number": 3,
+    "horse_name": "トレミニョン",
+    "jockey_name": "菊沢一樹",
+    "carried_weight": 56.0,
+    "horse_sex": "牝",
+    "horse_age": 5
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2021104421",
+    "bracket_number": 4,
+    "horse_name": "デファイ",
+    "jockey_name": "小林脩斗",
+    "carried_weight": 56.0,
+    "horse_sex": "牝",
+    "horse_age": 5
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2023103996",
+    "bracket_number": 4,
+    "horse_name": "オモイヲノセテ",
+    "jockey_name": "横山琉人",
+    "carried_weight": 54.0,
+    "horse_sex": "牝",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2022106645",
+    "bracket_number": 5,
+    "horse_name": "グランセゾン",
+    "jockey_name": "斎藤新",
+    "carried_weight": 56.0,
+    "horse_sex": "牝",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2023103797",
+    "bracket_number": 5,
+    "horse_name": "アンディムジーク",
+    "jockey_name": "古川吉洋",
+    "carried_weight": 54.0,
+    "horse_sex": "牝",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2022105977",
+    "bracket_number": 6,
+    "horse_name": "ロートホルン",
+    "jockey_name": "菱田裕二",
+    "carried_weight": 56.0,
+    "horse_sex": "牝",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2021105600",
+    "bracket_number": 6,
+    "horse_name": "グランカンタンテ",
+    "jockey_name": "荻野極",
+    "carried_weight": 56.0,
+    "horse_sex": "牝",
+    "horse_age": 5
+   },
+   {
+    "horse_number": 13,
+    "horse_id": "2021103533",
+    "bracket_number": 7,
+    "horse_name": "ホウオウシンデレラ",
+    "jockey_name": "丸田恭介",
+    "carried_weight": 56.0,
+    "horse_sex": "牝",
+    "horse_age": 5
+   },
+   {
+    "horse_number": 14,
+    "horse_id": "2023103446",
+    "bracket_number": 7,
+    "horse_name": "ベンヴェヌータ",
+    "jockey_name": "石川裕紀",
+    "carried_weight": 54.0,
+    "horse_sex": "牝",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 15,
+    "horse_id": "2022106618",
+    "bracket_number": 8,
+    "horse_name": "ジェルブロア",
+    "jockey_name": "西村淳也",
+    "carried_weight": 56.0,
+    "horse_sex": "牝",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 16,
+    "horse_id": "2022106825",
+    "bracket_number": 8,
+    "horse_name": "コスモイシュタル",
+    "jockey_name": "松岡正海",
+    "carried_weight": 56.0,
+    "horse_sex": "牝",
+    "horse_age": 4
+   }
+  ]
+ },
+ {
+  "race_key": "2026112303030611",
+  "race_id": "bf05a35d-6fcf-5fb1-9014-7f457a817ad5",
+  "race_date": "2026-11-23",
+  "distance_m": 1700,
+  "surface": "dirt",
+  "venue_code": "03",
+  "venue": "福島",
+  "race_number": 11,
+  "race_name": "奥羽ステークス",
+  "track_condition": "稍重",
+  "starts_at": "15:15",
+  "data_kubun": "7",
+  "data_created": "20261124",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2020104099",
+    "bracket_number": 1,
+    "horse_name": "マーシヴィガラス",
+    "jockey_name": "古川吉洋",
+    "carried_weight": 58.0,
+    "horse_sex": "牡",
+    "horse_age": 6
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2021103154",
+    "bracket_number": 2,
+    "horse_name": "メイショウカシワデ",
+    "jockey_name": "松本大輝",
+    "carried_weight": 58.0,
+    "horse_sex": "牡",
+    "horse_age": 5
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2023106313",
+    "bracket_number": 2,
+    "horse_name": "ジェイエルモーダル",
+    "jockey_name": "丸山元気",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2022101572",
+    "bracket_number": 3,
+    "horse_name": "プライベートアイズ",
+    "jockey_name": "西村淳也",
+    "carried_weight": 58.0,
+    "horse_sex": "牡",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2021100752",
+    "bracket_number": 3,
+    "horse_name": "アレナパラシオ",
+    "jockey_name": "小崎綾也",
+    "carried_weight": 58.0,
+    "horse_sex": "牡",
+    "horse_age": 5
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2021104514",
+    "bracket_number": 4,
+    "horse_name": "ハリウッドブルース",
+    "jockey_name": "斎藤新",
+    "carried_weight": 58.0,
+    "horse_sex": "牡",
+    "horse_age": 5
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2019105188",
+    "bracket_number": 4,
+    "horse_name": "クロースコンバット",
+    "jockey_name": "菊沢一樹",
+    "carried_weight": 58.0,
+    "horse_sex": "牡",
+    "horse_age": 7
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2022105847",
+    "bracket_number": 5,
+    "horse_name": "ディーズゴールド",
+    "jockey_name": "丹内祐次",
+    "carried_weight": 58.0,
+    "horse_sex": "牡",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2022101677",
+    "bracket_number": 5,
+    "horse_name": "マンオブザマッチ",
+    "jockey_name": "秋山稔樹",
+    "carried_weight": 58.0,
+    "horse_sex": "牡",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2021103073",
+    "bracket_number": 6,
+    "horse_name": "プロミシングスター",
+    "jockey_name": "横山琉人",
+    "carried_weight": 58.0,
+    "horse_sex": "牡",
+    "horse_age": 5
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2022106924",
+    "bracket_number": 6,
+    "horse_name": "ハイクオリティ",
+    "jockey_name": "荻野極",
+    "carried_weight": 58.0,
+    "horse_sex": "牡",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2022106328",
+    "bracket_number": 7,
+    "horse_name": "モリノアミーゴ",
+    "jockey_name": "小林美駒",
+    "carried_weight": 56.0,
+    "horse_sex": "牝",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 13,
+    "horse_id": "2019104632",
+    "bracket_number": 7,
+    "horse_name": "プルートマスター",
+    "jockey_name": "田山旺佑",
+    "carried_weight": 58.0,
+    "horse_sex": "牡",
+    "horse_age": 7
+   },
+   {
+    "horse_number": 14,
+    "horse_id": "2022102885",
+    "bracket_number": 8,
+    "horse_name": "ドゥラリス",
+    "jockey_name": "菅原明良",
+    "carried_weight": 56.0,
+    "horse_sex": "牝",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 15,
+    "horse_id": "2021106054",
+    "bracket_number": 8,
+    "horse_name": "ケーヴァラ",
+    "jockey_name": "柴田裕一",
+    "carried_weight": 58.0,
+    "horse_sex": "牡",
+    "horse_age": 5
+   }
+  ]
+ },
+ {
+  "race_key": "2026112303030612",
+  "race_id": "8d54300c-3cf6-525d-893c-3ac631e2308d",
+  "race_date": "2026-11-23",
+  "distance_m": 2000,
+  "surface": "turf",
+  "venue_code": "03",
+  "venue": "福島",
+  "race_number": 12,
+  "race_name": "1勝クラス",
+  "track_condition": "良",
+  "starts_at": "15:55",
+  "data_kubun": "7",
+  "data_created": "20261124",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2020101029",
+    "bracket_number": 1,
+    "horse_name": "アスクメークシェア",
+    "jockey_name": "古川奈穂",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 6
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2021107279",
+    "bracket_number": 1,
+    "horse_name": "トクシージェネラル",
+    "jockey_name": "小林脩斗",
+    "carried_weight": 58.0,
+    "horse_sex": "牡",
+    "horse_age": 5
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2022101102",
+    "bracket_number": 2,
+    "horse_name": "ウインポセイドン",
+    "jockey_name": "国分恭介",
+    "carried_weight": 58.0,
+    "horse_sex": "牡",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2023103468",
+    "bracket_number": 2,
+    "horse_name": "ポッドクロス",
+    "jockey_name": "荻野極",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2022102286",
+    "bracket_number": 3,
+    "horse_name": "スーパーチャンド",
+    "jockey_name": "杉原誠人",
+    "carried_weight": 56.0,
+    "horse_sex": "牝",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2023103668",
+    "bracket_number": 3,
+    "horse_name": "カテドラルクォーツ",
+    "jockey_name": "丸山元気",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2022105131",
+    "bracket_number": 4,
+    "horse_name": "キューティリップ",
+    "jockey_name": "武藤雅",
+    "carried_weight": 56.0,
+    "horse_sex": "牝",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2022101889",
+    "bracket_number": 4,
+    "horse_name": "ゼットエイト",
+    "jockey_name": "城戸義政",
+    "carried_weight": 58.0,
+    "horse_sex": "牡",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2021101453",
+    "bracket_number": 5,
+    "horse_name": "サトノオラシオン",
+    "jockey_name": "西村淳也",
+    "carried_weight": 58.0,
+    "horse_sex": "牡",
+    "horse_age": 5
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2023106617",
+    "bracket_number": 5,
+    "horse_name": "レッドレグルス",
+    "jockey_name": "松本大輝",
+    "carried_weight": 56.0,
+    "horse_sex": "セ",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2023100771",
+    "bracket_number": 6,
+    "horse_name": "マジックファイヤー",
+    "jockey_name": "斎藤新",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2018102142",
+    "bracket_number": 6,
+    "horse_name": "マイネルダンク",
+    "jockey_name": "石神深道",
+    "carried_weight": 56.0,
+    "horse_sex": "セ",
+    "horse_age": 8
+   },
+   {
+    "horse_number": 13,
+    "horse_id": "2023107317",
+    "bracket_number": 7,
+    "horse_name": "シーギリヤロック",
+    "jockey_name": "小沢大仁",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 14,
+    "horse_id": "2022100860",
+    "bracket_number": 7,
+    "horse_name": "クラシカルカイザー",
+    "jockey_name": "小林美駒",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 15,
+    "horse_id": "2021107012",
+    "bracket_number": 8,
+    "horse_name": "キングプロフィット",
+    "jockey_name": "石田拓郎",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 5
+   },
+   {
+    "horse_number": 16,
+    "horse_id": "2022105209",
+    "bracket_number": 8,
+    "horse_name": "ラッキーベイ",
+    "jockey_name": "河原田菜",
+    "carried_weight": 55.0,
+    "horse_sex": "牡",
+    "horse_age": 4
+   }
+  ]
+ },
+ {
+  "race_key": "2026112305050601",
+  "race_id": "bf9fef49-310c-5aca-ac99-66885ae09c94",
+  "race_date": "2026-11-23",
+  "distance_m": 1600,
+  "surface": "dirt",
+  "venue_code": "05",
+  "venue": "東京",
+  "race_number": 1,
+  "race_name": "未勝利",
+  "track_condition": "良",
+  "starts_at": "10:00",
+  "data_kubun": "7",
+  "data_created": "20261124",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2024103729",
+    "bracket_number": 1,
+    "horse_name": "アルファマロン",
+    "jockey_name": "横山典弘",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2024107226",
+    "bracket_number": 2,
+    "horse_name": "パラダイムシフト",
+    "jockey_name": "原優介",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2024107373",
+    "bracket_number": 3,
+    "horse_name": "ロイヤルガンモ",
+    "jockey_name": "佐藤翔馬",
+    "carried_weight": 52.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2024106108",
+    "bracket_number": 4,
+    "horse_name": "ラインホルト",
+    "jockey_name": "モレイラ",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2024106095",
+    "bracket_number": 4,
+    "horse_name": "タイセイパーシスト",
+    "jockey_name": "岩田望来",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2024105391",
+    "bracket_number": 5,
+    "horse_name": "セイウンガジュマル",
+    "jockey_name": "木幡巧也",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2024105845",
+    "bracket_number": 5,
+    "horse_name": "ドーリック",
+    "jockey_name": "松山弘平",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2024102495",
+    "bracket_number": 6,
+    "horse_name": "パネヴァ",
+    "jockey_name": "遠藤汰月",
+    "carried_weight": 52.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2024100170",
+    "bracket_number": 6,
+    "horse_name": "ピエナモルタル",
+    "jockey_name": "原田和真",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2024108219",
+    "bracket_number": 7,
+    "horse_name": "ジーティーイレブン",
+    "jockey_name": "坂井瑠星",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2024105115",
+    "bracket_number": 7,
+    "horse_name": "フリューゲルホープ",
+    "jockey_name": "岩田康誠",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2024102763",
+    "bracket_number": 8,
+    "horse_name": "イントゥーザブルー",
+    "jockey_name": "佐々木大",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 13,
+    "horse_id": "2024108276",
+    "bracket_number": 8,
+    "horse_name": "パレスラン",
+    "jockey_name": "長浜鴻緒",
+    "carried_weight": 55.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   }
+  ]
+ },
+ {
+  "race_key": "2026112305050602",
+  "race_id": "14641dff-668e-581a-bb75-efc84f2be207",
+  "race_date": "2026-11-23",
+  "distance_m": 1600,
+  "surface": "turf",
+  "venue_code": "05",
+  "venue": "東京",
+  "race_number": 2,
+  "race_name": "未勝利",
+  "track_condition": "良",
+  "starts_at": "10:30",
+  "data_kubun": "7",
+  "data_created": "20261124",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2024100800",
+    "bracket_number": 1,
+    "horse_name": "ルギッドドランジュ",
+    "jockey_name": "北村友一",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2024106551",
+    "bracket_number": 1,
+    "horse_name": "テリオスブギ",
+    "jockey_name": "戸崎圭太",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2024106809",
+    "bracket_number": 2,
+    "horse_name": "ダディーズレガリア",
+    "jockey_name": "松山弘平",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2024103622",
+    "bracket_number": 2,
+    "horse_name": "セールデュクール",
+    "jockey_name": "津村明秀",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2024105138",
+    "bracket_number": 3,
+    "horse_name": "ポテ",
+    "jockey_name": "田辺裕信",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2024102714",
+    "bracket_number": 3,
+    "horse_name": "リアルジャパン",
+    "jockey_name": "田口貫太",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2024104658",
+    "bracket_number": 4,
+    "horse_name": "ソウカイウォーリア",
+    "jockey_name": "横山武史",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2024102853",
+    "bracket_number": 4,
+    "horse_name": "ブラックナザレ",
+    "jockey_name": "内田博幸",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2024106865",
+    "bracket_number": 5,
+    "horse_name": "レイナクリューソス",
+    "jockey_name": "石橋脩",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2024104083",
+    "bracket_number": 5,
+    "horse_name": "プレシャスローズ",
+    "jockey_name": "佐々木大",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2024107051",
+    "bracket_number": 6,
+    "horse_name": "ポエジア",
+    "jockey_name": "Ｃ．デム",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2024106215",
+    "bracket_number": 6,
+    "horse_name": "ランギヌイ",
+    "jockey_name": "マーカン",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 13,
+    "horse_id": "2024100019",
+    "bracket_number": 7,
+    "horse_name": "ショウナンバラモン",
+    "jockey_name": "岩田望来",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 14,
+    "horse_id": "2024104501",
+    "bracket_number": 7,
+    "horse_name": "ミコウェイ",
+    "jockey_name": "佐藤翔馬",
+    "carried_weight": 52.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 15,
+    "horse_id": "2024109093",
+    "bracket_number": 8,
+    "horse_name": "サウザンボム",
+    "jockey_name": "長浜鴻緒",
+    "carried_weight": 55.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 16,
+    "horse_id": "2024103627",
+    "bracket_number": 8,
+    "horse_name": "サムワンユーラヴド",
+    "jockey_name": "遠藤汰月",
+    "carried_weight": 52.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 17,
+    "horse_id": "2024101295",
+    "bracket_number": 8,
+    "horse_name": "アラベスクテソーロ",
+    "jockey_name": "木幡巧也",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   }
+  ]
+ },
+ {
+  "race_key": "2026112305050603",
+  "race_id": "017a9c84-4071-5eca-bcbe-805d37ce59c4",
+  "race_date": "2026-11-23",
+  "distance_m": 2000,
+  "surface": "turf",
+  "venue_code": "05",
+  "venue": "東京",
+  "race_number": 3,
+  "race_name": "未勝利",
+  "track_condition": "良",
+  "starts_at": "11:00",
+  "data_kubun": "7",
+  "data_created": "20261124",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2024106823",
+    "bracket_number": 1,
+    "horse_name": "サーギュスターヴ",
+    "jockey_name": "木幡巧也",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2024106369",
+    "bracket_number": 2,
+    "horse_name": "アスクゴクジョウ",
+    "jockey_name": "Ｃ．デム",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2024103644",
+    "bracket_number": 3,
+    "horse_name": "ベニールラヴニール",
+    "jockey_name": "吉村誠之",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2024101785",
+    "bracket_number": 4,
+    "horse_name": "グランツルッカ",
+    "jockey_name": "長浜鴻緒",
+    "carried_weight": 55.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2024106087",
+    "bracket_number": 5,
+    "horse_name": "ルフトシュピール",
+    "jockey_name": "モレイラ",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2024103354",
+    "bracket_number": 6,
+    "horse_name": "テイクユアタイム",
+    "jockey_name": "原優介",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2024101268",
+    "bracket_number": 6,
+    "horse_name": "カペラテソーロ",
+    "jockey_name": "戸崎圭太",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2024102669",
+    "bracket_number": 7,
+    "horse_name": "タッカーヴィーナス",
+    "jockey_name": "津村明秀",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2024103406",
+    "bracket_number": 7,
+    "horse_name": "ラルコ",
+    "jockey_name": "松山弘平",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2024105741",
+    "bracket_number": 8,
+    "horse_name": "ローザドーロ",
+    "jockey_name": "武豊",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2024103585",
+    "bracket_number": 8,
+    "horse_name": "マイネルアルディ",
+    "jockey_name": "佐々木大",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   }
+  ]
+ },
+ {
+  "race_key": "2026112305050604",
+  "race_id": "04246afa-b302-5aa1-beae-27a2bf36b8bf",
+  "race_date": "2026-11-23",
+  "distance_m": 1600,
+  "surface": "dirt",
+  "venue_code": "05",
+  "venue": "東京",
+  "race_number": 4,
+  "race_name": "未勝利",
+  "track_condition": "良",
+  "starts_at": "11:30",
+  "data_kubun": "7",
+  "data_created": "20261124",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2024106932",
+    "bracket_number": 1,
+    "horse_name": "ヨナグバラード",
+    "jockey_name": "長浜鴻緒",
+    "carried_weight": 54.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2024105919",
+    "bracket_number": 2,
+    "horse_name": "ショウサンキング",
+    "jockey_name": "鮫島克駿",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2024106436",
+    "bracket_number": 3,
+    "horse_name": "レイデアルマス",
+    "jockey_name": "Ｃ．デム",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2024106532",
+    "bracket_number": 3,
+    "horse_name": "ゼットターム",
+    "jockey_name": "マーカン",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2024105334",
+    "bracket_number": 4,
+    "horse_name": "リズムオブサンダー",
+    "jockey_name": "ルメール",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2024102832",
+    "bracket_number": 4,
+    "horse_name": "ソポティット",
+    "jockey_name": "内田博幸",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2024101392",
+    "bracket_number": 5,
+    "horse_name": "レオガバナー",
+    "jockey_name": "原田和真",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2024103358",
+    "bracket_number": 5,
+    "horse_name": "メジャーシンガー",
+    "jockey_name": "モレイラ",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2024102686",
+    "bracket_number": 6,
+    "horse_name": "ラヴレヴァルール",
+    "jockey_name": "横山和生",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2024100942",
+    "bracket_number": 6,
+    "horse_name": "ラインディーバ",
+    "jockey_name": "佐藤翔馬",
+    "carried_weight": 52.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2024102125",
+    "bracket_number": 7,
+    "horse_name": "タカシーズ",
+    "jockey_name": "遠藤汰月",
+    "carried_weight": 53.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2024105983",
+    "bracket_number": 7,
+    "horse_name": "ノーワンノーズ",
+    "jockey_name": "岩田康誠",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 13,
+    "horse_id": "2024105454",
+    "bracket_number": 8,
+    "horse_name": "テングカゼ",
+    "jockey_name": "木幡巧也",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 14,
+    "horse_id": "2024102409",
+    "bracket_number": 8,
+    "horse_name": "コーズウルルン",
+    "jockey_name": "岩田望来",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   }
+  ]
+ },
+ {
+  "race_key": "2026112305050605",
+  "race_id": "23961989-4593-548c-86ba-d46d895e54aa",
+  "race_date": "2026-11-23",
+  "distance_m": 1600,
+  "surface": "turf",
+  "venue_code": "05",
+  "venue": "東京",
+  "race_number": 5,
+  "race_name": "新馬",
+  "track_condition": "良",
+  "starts_at": "12:20",
+  "data_kubun": "7",
+  "data_created": "20261124",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2024107374",
+    "bracket_number": 1,
+    "horse_name": "アオイテンカ",
+    "jockey_name": "戸崎圭太",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2024107236",
+    "bracket_number": 2,
+    "horse_name": "ロジバビロン",
+    "jockey_name": "三浦皇成",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2024100728",
+    "bracket_number": 3,
+    "horse_name": "メイファースト",
+    "jockey_name": "岩田望来",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2024106057",
+    "bracket_number": 3,
+    "horse_name": "ファジュルナ",
+    "jockey_name": "武豊",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2024106707",
+    "bracket_number": 4,
+    "horse_name": "ルナプラタ",
+    "jockey_name": "プーシャ",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2024106526",
+    "bracket_number": 4,
+    "horse_name": "ピュールオンド",
+    "jockey_name": "ルメール",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2024103866",
+    "bracket_number": 5,
+    "horse_name": "オンザライラック",
+    "jockey_name": "津村明秀",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2024105756",
+    "bracket_number": 5,
+    "horse_name": "アンベールフォート",
+    "jockey_name": "マーカン",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2024100790",
+    "bracket_number": 6,
+    "horse_name": "フルールブランシュ",
+    "jockey_name": "遠藤汰月",
+    "carried_weight": 52.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2024100302",
+    "bracket_number": 6,
+    "horse_name": "マリノシャングリラ",
+    "jockey_name": "原優介",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2024105689",
+    "bracket_number": 7,
+    "horse_name": "プランタンレーヴ",
+    "jockey_name": "松山弘平",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2024106665",
+    "bracket_number": 7,
+    "horse_name": "ウィンザーグレース",
+    "jockey_name": "Ｃ．デム",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 13,
+    "horse_id": "2024103182",
+    "bracket_number": 8,
+    "horse_name": "シティーテラス",
+    "jockey_name": "石橋脩",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 14,
+    "horse_id": "2024105914",
+    "bracket_number": 8,
+    "horse_name": "ルージュセラフィム",
+    "jockey_name": "横山武史",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   }
+  ]
+ },
+ {
+  "race_key": "2026112305050606",
+  "race_id": "29e1f32c-6348-58eb-80eb-123185325213",
+  "race_date": "2026-11-23",
+  "distance_m": 1400,
+  "surface": "turf",
+  "venue_code": "05",
+  "venue": "東京",
+  "race_number": 6,
+  "race_name": "新馬",
+  "track_condition": "良",
+  "starts_at": "12:50",
+  "data_kubun": "7",
+  "data_created": "20261124",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2024104598",
+    "bracket_number": 1,
+    "horse_name": "シックスアワーズ",
+    "jockey_name": "木幡巧也",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2024100183",
+    "bracket_number": 2,
+    "horse_name": "ポストオピュレンス",
+    "jockey_name": "長浜鴻緒",
+    "carried_weight": 55.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2024106339",
+    "bracket_number": 3,
+    "horse_name": "ランブルトーン",
+    "jockey_name": "Ｃ．デム",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2024102713",
+    "bracket_number": 4,
+    "horse_name": "ブラックパンツァー",
+    "jockey_name": "横山和生",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2024102221",
+    "bracket_number": 4,
+    "horse_name": "ヴォラーレジャン",
+    "jockey_name": "松山弘平",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2024100552",
+    "bracket_number": 5,
+    "horse_name": "ヴェスタル",
+    "jockey_name": "原田和真",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2024100282",
+    "bracket_number": 5,
+    "horse_name": "マリノボヌール",
+    "jockey_name": "佐藤翔馬",
+    "carried_weight": 52.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2024100264",
+    "bracket_number": 6,
+    "horse_name": "クリコマキシマス",
+    "jockey_name": "田口貫太",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2024103727",
+    "bracket_number": 6,
+    "horse_name": "カゼノセイレイ",
+    "jockey_name": "遠藤汰月",
+    "carried_weight": 52.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2024101422",
+    "bracket_number": 7,
+    "horse_name": "プリヴィレッジ",
+    "jockey_name": "佐々木大",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2024105877",
+    "bracket_number": 7,
+    "horse_name": "スイートリベンジ",
+    "jockey_name": "武豊",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2024108274",
+    "bracket_number": 8,
+    "horse_name": "ジャスパーレビン",
+    "jockey_name": "戸崎圭太",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 13,
+    "horse_id": "2024101031",
+    "bracket_number": 8,
+    "horse_name": "キタノダンサー",
+    "jockey_name": "木幡初也",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 2
+   }
+  ]
+ },
+ {
+  "race_key": "2026112305050607",
+  "race_id": "79573b2a-1b81-561b-934f-1cee08039c7e",
+  "race_date": "2026-11-23",
+  "distance_m": 1400,
+  "surface": "dirt",
+  "venue_code": "05",
+  "venue": "東京",
+  "race_number": 7,
+  "race_name": "1勝クラス",
+  "track_condition": "良",
+  "starts_at": "13:20",
+  "data_kubun": "7",
+  "data_created": "20261124",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2023103873",
+    "bracket_number": 1,
+    "horse_name": "サーロー",
+    "jockey_name": "プーシャ",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2023103061",
+    "bracket_number": 1,
+    "horse_name": "ゴールドブレイズ",
+    "jockey_name": "長浜鴻緒",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2020100307",
+    "bracket_number": 2,
+    "horse_name": "オブシディアン",
+    "jockey_name": "藤懸貴志",
+    "carried_weight": 58.0,
+    "horse_sex": "牡",
+    "horse_age": 6
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2020101920",
+    "bracket_number": 2,
+    "horse_name": "メラヴィリオーザ",
+    "jockey_name": "佐藤翔馬",
+    "carried_weight": 53.0,
+    "horse_sex": "牝",
+    "horse_age": 6
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2020100555",
+    "bracket_number": 3,
+    "horse_name": "リッチハンター",
+    "jockey_name": "遠藤汰月",
+    "carried_weight": 55.0,
+    "horse_sex": "牡",
+    "horse_age": 6
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2023105474",
+    "bracket_number": 3,
+    "horse_name": "トワイライトビュー",
+    "jockey_name": "原優介",
+    "carried_weight": 57.0,
+    "horse_sex": "セ",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2023101930",
+    "bracket_number": 4,
+    "horse_name": "ワタシイノッテマス",
+    "jockey_name": "菅原隆一",
+    "carried_weight": 57.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2021101179",
+    "bracket_number": 4,
+    "horse_name": "サツキバラード",
+    "jockey_name": "原田和真",
+    "carried_weight": 56.0,
+    "horse_sex": "牝",
+    "horse_age": 5
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2022105993",
+    "bracket_number": 5,
+    "horse_name": "ザローズハーツ",
+    "jockey_name": "岩田望来",
+    "carried_weight": 56.0,
+    "horse_sex": "牝",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2022105223",
+    "bracket_number": 5,
+    "horse_name": "イスキオス",
+    "jockey_name": "大野拓弥",
+    "carried_weight": 58.0,
+    "horse_sex": "牡",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2021103135",
+    "bracket_number": 6,
+    "horse_name": "マナマカナ",
+    "jockey_name": "田口貫太",
+    "carried_weight": 56.0,
+    "horse_sex": "牝",
+    "horse_age": 5
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2023105841",
+    "bracket_number": 6,
+    "horse_name": "スタームーンナイト",
+    "jockey_name": "横山武史",
+    "carried_weight": 57.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 13,
+    "horse_id": "2022102681",
+    "bracket_number": 7,
+    "horse_name": "マイネルブリオン",
+    "jockey_name": "石橋脩",
+    "carried_weight": 58.0,
+    "horse_sex": "牡",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 14,
+    "horse_id": "2023107095",
+    "bracket_number": 7,
+    "horse_name": "クアロアランチ",
+    "jockey_name": "モレイラ",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 15,
+    "horse_id": "2023101085",
+    "bracket_number": 8,
+    "horse_name": "デスサイズ",
+    "jockey_name": "佐々木大",
+    "carried_weight": 57.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 16,
+    "horse_id": "2023106577",
+    "bracket_number": 8,
+    "horse_name": "ユイノカタリベ",
+    "jockey_name": "内田博幸",
+    "carried_weight": 57.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   }
+  ]
+ },
+ {
+  "race_key": "2026112305050608",
+  "race_id": "1f5427a0-4d9a-5c9b-b47f-231f1638f745",
+  "race_date": "2026-11-23",
+  "distance_m": 1400,
+  "surface": "dirt",
+  "venue_code": "05",
+  "venue": "東京",
+  "race_number": 8,
+  "race_name": "2勝クラス",
+  "track_condition": "良",
+  "starts_at": "13:50",
+  "data_kubun": "7",
+  "data_created": "20261124",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2023103696",
+    "bracket_number": 1,
+    "horse_name": "マーゴットサンズ",
+    "jockey_name": "川田将雅",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2023103751",
+    "bracket_number": 1,
+    "horse_name": "グラティアム",
+    "jockey_name": "横山和生",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2023102592",
+    "bracket_number": 2,
+    "horse_name": "ミヤエスケープ",
+    "jockey_name": "坂井瑠星",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2021104856",
+    "bracket_number": 2,
+    "horse_name": "エーリアル",
+    "jockey_name": "プーシャ",
+    "carried_weight": 56.0,
+    "horse_sex": "牝",
+    "horse_age": 5
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2022104758",
+    "bracket_number": 3,
+    "horse_name": "ヴィンブルレー",
+    "jockey_name": "石橋脩",
+    "carried_weight": 56.0,
+    "horse_sex": "牝",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2021105619",
+    "bracket_number": 3,
+    "horse_name": "スミレファースト",
+    "jockey_name": "鮫島克駿",
+    "carried_weight": 56.0,
+    "horse_sex": "牝",
+    "horse_age": 5
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2021105540",
+    "bracket_number": 4,
+    "horse_name": "サロニコス",
+    "jockey_name": "Ｃ．デム",
+    "carried_weight": 56.0,
+    "horse_sex": "牝",
+    "horse_age": 5
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2022102380",
+    "bracket_number": 4,
+    "horse_name": "シュレン",
+    "jockey_name": "三浦皇成",
+    "carried_weight": 56.0,
+    "horse_sex": "牝",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2022106851",
+    "bracket_number": 5,
+    "horse_name": "レディゴディヴァ",
+    "jockey_name": "松山弘平",
+    "carried_weight": 56.0,
+    "horse_sex": "牝",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2022105364",
+    "bracket_number": 5,
+    "horse_name": "メルシージュテーム",
+    "jockey_name": "岩田望来",
+    "carried_weight": 56.0,
+    "horse_sex": "牝",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2021103776",
+    "bracket_number": 6,
+    "horse_name": "ベルメサイア",
+    "jockey_name": "武豊",
+    "carried_weight": 56.0,
+    "horse_sex": "牝",
+    "horse_age": 5
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2022102088",
+    "bracket_number": 6,
+    "horse_name": "ユーティジャーニー",
+    "jockey_name": "長浜鴻緒",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 13,
+    "horse_id": "2023104852",
+    "bracket_number": 7,
+    "horse_name": "レディサン",
+    "jockey_name": "戸崎圭太",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 14,
+    "horse_id": "2022103619",
+    "bracket_number": 7,
+    "horse_name": "タマモジャスミン",
+    "jockey_name": "田口貫太",
+    "carried_weight": 56.0,
+    "horse_sex": "牝",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 15,
+    "horse_id": "2022103781",
+    "bracket_number": 8,
+    "horse_name": "エリカマユーリ",
+    "jockey_name": "ルメール",
+    "carried_weight": 56.0,
+    "horse_sex": "牝",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 16,
+    "horse_id": "2023105792",
+    "bracket_number": 8,
+    "horse_name": "エンヴェロップ",
+    "jockey_name": "松若風馬",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 3
+   }
+  ]
+ },
+ {
+  "race_key": "2026112305050609",
+  "race_id": "c164c0b0-74ee-50ae-afb4-fe0d8bffad7b",
+  "race_date": "2026-11-23",
+  "distance_m": 2400,
+  "surface": "turf",
+  "venue_code": "05",
+  "venue": "東京",
+  "race_number": 9,
+  "race_name": "レジェンドジョッキーカップ",
+  "track_condition": "良",
+  "starts_at": "14:20",
+  "data_kubun": "7",
+  "data_created": "20261124",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2021104831",
+    "bracket_number": 1,
+    "horse_name": "マーゴットソラーレ",
+    "jockey_name": "坂井瑠星",
+    "carried_weight": 58.0,
+    "horse_sex": "セ",
+    "horse_age": 5
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2022104635",
+    "bracket_number": 2,
+    "horse_name": "アロンズロッド",
+    "jockey_name": "ルメール",
+    "carried_weight": 58.0,
+    "horse_sex": "牡",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2021105475",
+    "bracket_number": 3,
+    "horse_name": "レイデラルース",
+    "jockey_name": "松山弘平",
+    "carried_weight": 58.0,
+    "horse_sex": "牡",
+    "horse_age": 5
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2023103907",
+    "bracket_number": 4,
+    "horse_name": "スカイスプレンダー",
+    "jockey_name": "岩田望来",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2023103908",
+    "bracket_number": 5,
+    "horse_name": "エリプティクカーブ",
+    "jockey_name": "横山武史",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2022105338",
+    "bracket_number": 5,
+    "horse_name": "リポサンテ",
+    "jockey_name": "武豊",
+    "carried_weight": 56.0,
+    "horse_sex": "牝",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2022101601",
+    "bracket_number": 6,
+    "horse_name": "ニュークレド",
+    "jockey_name": "モレイラ",
+    "carried_weight": 58.0,
+    "horse_sex": "牡",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2023103472",
+    "bracket_number": 6,
+    "horse_name": "ドナルンバ",
+    "jockey_name": "横山和生",
+    "carried_weight": 54.0,
+    "horse_sex": "牝",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2022104723",
+    "bracket_number": 7,
+    "horse_name": "カレンラップスター",
+    "jockey_name": "津村明秀",
+    "carried_weight": 58.0,
+    "horse_sex": "牡",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2021105838",
+    "bracket_number": 7,
+    "horse_name": "モルトマエストーソ",
+    "jockey_name": "木幡巧也",
+    "carried_weight": 58.0,
+    "horse_sex": "牡",
+    "horse_age": 5
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2021105427",
+    "bracket_number": 8,
+    "horse_name": "スカイサーベイ",
+    "jockey_name": "Ｃ．デム",
+    "carried_weight": 58.0,
+    "horse_sex": "牡",
+    "horse_age": 5
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2023105259",
+    "bracket_number": 8,
+    "horse_name": "リュクスパトロール",
+    "jockey_name": "鮫島克駿",
+    "carried_weight": 54.0,
+    "horse_sex": "牝",
+    "horse_age": 3
+   }
+  ]
+ },
+ {
+  "race_key": "2026112305050610",
+  "race_id": "91d4a6a0-d8f8-5bdc-92b3-1162aa54ff12",
+  "race_date": "2026-11-23",
+  "distance_m": 2100,
+  "surface": "dirt",
+  "venue_code": "05",
+  "venue": "東京",
+  "race_number": 10,
+  "race_name": "レジェンドトレーナーカップ",
+  "track_condition": "良",
+  "starts_at": "14:55",
+  "data_kubun": "7",
+  "data_created": "20261124",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2021104092",
+    "bracket_number": 1,
+    "horse_name": "ペンナヴェローチェ",
+    "jockey_name": "岩田望来",
+    "carried_weight": 57.0,
+    "horse_sex": "牡",
+    "horse_age": 5
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2021103574",
+    "bracket_number": 1,
+    "horse_name": "インジケーター",
+    "jockey_name": "原優介",
+    "carried_weight": 54.0,
+    "horse_sex": "牡",
+    "horse_age": 5
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2023106129",
+    "bracket_number": 2,
+    "horse_name": "サンライズオスカー",
+    "jockey_name": "藤懸貴志",
+    "carried_weight": 54.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2022102882",
+    "bracket_number": 2,
+    "horse_name": "タイセイカイザー",
+    "jockey_name": "田口貫太",
+    "carried_weight": 55.0,
+    "horse_sex": "牡",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2019104953",
+    "bracket_number": 3,
+    "horse_name": "インペリアルライン",
+    "jockey_name": "木幡巧也",
+    "carried_weight": 56.0,
+    "horse_sex": "セ",
+    "horse_age": 7
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2022104740",
+    "bracket_number": 3,
+    "horse_name": "コズミックダンサー",
+    "jockey_name": "Ｃ．デム",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2023106494",
+    "bracket_number": 4,
+    "horse_name": "ビービーアジャイル",
+    "jockey_name": "ルメール",
+    "carried_weight": 54.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2020104738",
+    "bracket_number": 4,
+    "horse_name": "ラフエイジアン",
+    "jockey_name": "岩田康誠",
+    "carried_weight": 55.0,
+    "horse_sex": "セ",
+    "horse_age": 6
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2021105796",
+    "bracket_number": 5,
+    "horse_name": "サークルオブジョイ",
+    "jockey_name": "北村友一",
+    "carried_weight": 55.0,
+    "horse_sex": "牡",
+    "horse_age": 5
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2019106030",
+    "bracket_number": 5,
+    "horse_name": "ホウオウバリスタ",
+    "jockey_name": "プーシャ",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 7
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2022104745",
+    "bracket_number": 6,
+    "horse_name": "シャルクハフト",
+    "jockey_name": "吉村誠之",
+    "carried_weight": 54.0,
+    "horse_sex": "牡",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2022104596",
+    "bracket_number": 6,
+    "horse_name": "ガルダイア",
+    "jockey_name": "長浜鴻緒",
+    "carried_weight": 54.0,
+    "horse_sex": "セ",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 13,
+    "horse_id": "2020106919",
+    "bracket_number": 7,
+    "horse_name": "メイショウフジ",
+    "jockey_name": "大野拓弥",
+    "carried_weight": 56.0,
+    "horse_sex": "セ",
+    "horse_age": 6
+   },
+   {
+    "horse_number": 14,
+    "horse_id": "2022101634",
+    "bracket_number": 7,
+    "horse_name": "ロングウェイホーム",
+    "jockey_name": "モレイラ",
+    "carried_weight": 57.0,
+    "horse_sex": "牡",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 15,
+    "horse_id": "2022102965",
+    "bracket_number": 8,
+    "horse_name": "ブレトワルダ",
+    "jockey_name": "津村明秀",
+    "carried_weight": 56.0,
+    "horse_sex": "セ",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 16,
+    "horse_id": "2020102793",
+    "bracket_number": 8,
+    "horse_name": "ルーラーリッチ",
+    "jockey_name": "遠藤汰月",
+    "carried_weight": 54.0,
+    "horse_sex": "セ",
+    "horse_age": 6
+   }
+  ]
+ },
+ {
+  "race_key": "2026112305050611",
+  "race_id": "aec54d8c-bca2-54df-886a-a543e984d246",
+  "race_date": "2026-11-23",
+  "distance_m": 1800,
+  "surface": "turf",
+  "venue_code": "05",
+  "venue": "東京",
+  "race_number": 11,
+  "race_name": "東京スポーツ杯２歳ステークス",
+  "track_condition": "良",
+  "starts_at": "15:30",
+  "data_kubun": "7",
+  "data_created": "20261124",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2024106662",
+    "bracket_number": 1,
+    "horse_name": "ダノンダックス",
+    "jockey_name": "ルメール",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2024101851",
+    "bracket_number": 2,
+    "horse_name": "シルヴァノーブル",
+    "jockey_name": "横山典弘",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2024106851",
+    "bracket_number": 3,
+    "horse_name": "テンカタイヘイ",
+    "jockey_name": "横山和生",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2024106684",
+    "bracket_number": 4,
+    "horse_name": "キングリア",
+    "jockey_name": "川田将雅",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2024106161",
+    "bracket_number": 5,
+    "horse_name": "ジョドレルバンク",
+    "jockey_name": "モレイラ",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2024103816",
+    "bracket_number": 5,
+    "horse_name": "ティフォシ",
+    "jockey_name": "Ｍ．デム",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2024105964",
+    "bracket_number": 6,
+    "horse_name": "スローブギ",
+    "jockey_name": "松山弘平",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2024106471",
+    "bracket_number": 6,
+    "horse_name": "コラリオン",
+    "jockey_name": "坂井瑠星",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2024107189",
+    "bracket_number": 7,
+    "horse_name": "ニースケンス",
+    "jockey_name": "原優介",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2024106438",
+    "bracket_number": 7,
+    "horse_name": "ショウナンガレオン",
+    "jockey_name": "鮫島克駿",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2024107180",
+    "bracket_number": 8,
+    "horse_name": "ビンドゥング",
+    "jockey_name": "戸崎圭太",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2024104698",
+    "bracket_number": 8,
+    "horse_name": "オンユアマークス",
+    "jockey_name": "武豊",
+    "carried_weight": 56.0,
+    "horse_sex": "牡",
+    "horse_age": 2
+   }
+  ]
+ },
+ {
+  "race_key": "2026112305050612",
+  "race_id": "c2a43a0e-ee0d-5e51-9940-87a1d7f27f56",
+  "race_date": "2026-11-23",
+  "distance_m": 1600,
+  "surface": "turf",
+  "venue_code": "05",
+  "venue": "東京",
+  "race_number": 12,
+  "race_name": "1勝クラス",
+  "track_condition": "良",
+  "starts_at": "16:05",
+  "data_kubun": "7",
+  "data_created": "20261124",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2022104875",
+    "bracket_number": 1,
+    "horse_name": "オルグジェシダ",
+    "jockey_name": "ルメール",
+    "carried_weight": 56.0,
+    "horse_sex": "牝",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2023107285",
+    "bracket_number": 1,
+    "horse_name": "エピックフライト",
+    "jockey_name": "マーカン",
+    "carried_weight": 57.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2022104869",
+    "bracket_number": 2,
+    "horse_name": "ヴェルニッツ",
+    "jockey_name": "鮫島克駿",
+    "carried_weight": 58.0,
+    "horse_sex": "セ",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2023103917",
+    "bracket_number": 2,
+    "horse_name": "タイセイアストロ",
+    "jockey_name": "モレイラ",
+    "carried_weight": 57.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2023106829",
+    "bracket_number": 3,
+    "horse_name": "ベアサナエチャン",
+    "jockey_name": "田辺裕信",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2023101102",
+    "bracket_number": 3,
+    "horse_name": "ミスターライト",
+    "jockey_name": "三浦皇成",
+    "carried_weight": 57.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2022104953",
+    "bracket_number": 4,
+    "horse_name": "モティスフォント",
+    "jockey_name": "プーシャ",
+    "carried_weight": 58.0,
+    "horse_sex": "牡",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2023106620",
+    "bracket_number": 4,
+    "horse_name": "ショウナンバーボン",
+    "jockey_name": "戸崎圭太",
+    "carried_weight": 57.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2022102305",
+    "bracket_number": 5,
+    "horse_name": "アスクヴォルテージ",
+    "jockey_name": "石橋脩",
+    "carried_weight": 58.0,
+    "horse_sex": "牡",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2021101100",
+    "bracket_number": 5,
+    "horse_name": "ルクスアドラー",
+    "jockey_name": "横山典弘",
+    "carried_weight": 58.0,
+    "horse_sex": "牡",
+    "horse_age": 5
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2023107220",
+    "bracket_number": 6,
+    "horse_name": "カリヨンアヴォン",
+    "jockey_name": "内田博幸",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2023106836",
+    "bracket_number": 6,
+    "horse_name": "アドマイヤウルトラ",
+    "jockey_name": "岩田望来",
+    "carried_weight": 57.0,
+    "horse_sex": "牡",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 13,
+    "horse_id": "2022101749",
+    "bracket_number": 7,
+    "horse_name": "ブルバンビーナ",
+    "jockey_name": "佐藤翔馬",
+    "carried_weight": 53.0,
+    "horse_sex": "牝",
+    "horse_age": 4
+   },
+   {
+    "horse_number": 14,
+    "horse_id": "2023103584",
+    "bracket_number": 7,
+    "horse_name": "トランスマーレ",
+    "jockey_name": "横山武史",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 15,
+    "horse_id": "2023105820",
+    "bracket_number": 7,
+    "horse_name": "ルーチェフィオーレ",
+    "jockey_name": "横山和生",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 16,
+    "horse_id": "2021105611",
+    "bracket_number": 8,
+    "horse_name": "ボルケーノ",
+    "jockey_name": "佐々木大",
+    "carried_weight": 58.0,
+    "horse_sex": "セ",
+    "horse_age": 5
+   },
+   {
+    "horse_number": 17,
+    "horse_id": "2023105650",
+    "bracket_number": 8,
+    "horse_name": "モントゥリエ",
+    "jockey_name": "坂井瑠星",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 3
+   },
+   {
+    "horse_number": 18,
+    "horse_id": "2023103413",
+    "bracket_number": 8,
+    "horse_name": "マツリダイコ",
+    "jockey_name": "松山弘平",
+    "carried_weight": 55.0,
+    "horse_sex": "牝",
+    "horse_age": 3
+   }
+  ]
+ }
+]

@@ -1,0 +1,1274 @@
+{
+  "meta": {
+    "stage": 6,
+    "design": "REPORT6-DESIGN.md chapter C",
+    "protocol": "train 2018-2023, test 2024-2025, flat only, history from 2014, strictly-before-date stats",
+    "adoption_rule": "logloss improves overall AND win/top3 do not worsen in either year (>0.2pt worsening in one year tolerated only if logloss improves in both years)",
+    "train_entries": 276221,
+    "test_entries": 91597,
+    "test_races": 6662,
+    "all_columns": [
+      "b_starts",
+      "b_win_rate",
+      "b_top3_rate",
+      "b_avg_pct",
+      "b_last3_pct",
+      "b_last5_pct",
+      "b_days_since",
+      "b_last_dist",
+      "j_win_1y",
+      "j_top3_1y",
+      "j_starts_1y",
+      "j_course_win_1y",
+      "t_win_1y",
+      "t_top3_1y",
+      "t_starts_1y",
+      "sire_win_sb",
+      "sire_top3_sb",
+      "sire_starts_sb",
+      "dam_win_sb",
+      "dam_top3_sb",
+      "dam_starts_sb",
+      "h_course_win",
+      "h_course_top3",
+      "h_going_win",
+      "h_going_top3",
+      "dist_change",
+      "layoff_flag",
+      "style_early_pct",
+      "front_count",
+      "gate",
+      "field_size",
+      "carried",
+      "carried_delta",
+      "weight_change",
+      "age",
+      "sex_code",
+      "nige_count",
+      "solo_front",
+      "front_ratio",
+      "closer_pace",
+      "last_l3_pct",
+      "l3_pct_last5",
+      "last_pos_gain",
+      "last_unlucky",
+      "today_wet",
+      "h_wet_win",
+      "h_wet_top3",
+      "h_switch_win",
+      "h_switch_top3",
+      "sire_cond_win",
+      "sire_cond_top3",
+      "sire_cond_n",
+      "jh_starts",
+      "jh_win_rate",
+      "jh_top3_rate",
+      "jh_won_before",
+      "back_win_jockey",
+      "cls_today",
+      "cls_last",
+      "cls_delta",
+      "cls6_today",
+      "cls6_last",
+      "cls6_delta",
+      "max_win_cls6",
+      "won_ge_today",
+      "cls_drop",
+      "cls_rise",
+      "cls6b_today",
+      "cls6b_last",
+      "cls6b_delta",
+      "max_win_cls6b",
+      "won_ge_today_b",
+      "last_tdiff",
+      "best_tdiff5",
+      "mean_tdiff5",
+      "last_bsec",
+      "mean_bsec5",
+      "last_pci",
+      "mean_pci5",
+      "opp_win_last",
+      "opp_top3_last",
+      "opp_mw_last",
+      "bby_n_last",
+      "bby_win_last",
+      "opp_win_mean3",
+      "j_band_win",
+      "j_band_top3",
+      "j_band_n",
+      "t_surf_win",
+      "t_surf_top3",
+      "t_surf_n",
+      "away_today",
+      "t_away_win",
+      "t_away_top3",
+      "t_away_n",
+      "sire_band_win",
+      "sire_band_top3",
+      "sire_band_n"
+    ],
+    "elapsed_sec": 398.02956104278564
+  },
+  "stages": {
+    "0_reproduce_f": {
+      "metrics": {
+        "overall": {
+          "races": 6662,
+          "entries": 91597,
+          "top1_win_rate": 0.2796457520264185,
+          "top1_top3_rate": 0.5897628339837887,
+          "top1_win_return_rate": 0.7963374362053436,
+          "logloss": 0.22011308424644557,
+          "brier": 0.06087511928392038
+        },
+        "by_year": {
+          "2024": {
+            "races": 3327,
+            "entries": 45437,
+            "top1_win_rate": 0.2855425308085362,
+            "top1_top3_rate": 0.5975353171024947,
+            "top1_win_return_rate": 0.8255785993387436,
+            "logloss": 0.22034605643864116,
+            "brier": 0.06107150638787402
+          },
+          "2025": {
+            "races": 3335,
+            "entries": 46160,
+            "top1_win_rate": 0.2737631184407796,
+            "top1_top3_rate": 0.5820089955022488,
+            "top1_win_return_rate": 0.7671664167916046,
+            "logloss": 0.21988376107710594,
+            "brier": 0.06068180817381743
+          }
+        }
+      },
+      "target_f": {
+        "top1_win_rate": 0.2796457520264185,
+        "top1_top3_rate": 0.5897628339837887,
+        "top1_win_return_rate": 0.7963374362053436,
+        "logloss": 0.22011308424644557,
+        "brier": 0.06087511928392038
+      },
+      "deltas": {
+        "top1_win_rate": 0.0,
+        "top1_top3_rate": 0.0,
+        "top1_win_return_rate": 0.0,
+        "logloss": 0.0,
+        "brier": 0.0
+      },
+      "reproduced": true
+    },
+    "1_class": {
+      "1a_primary": {
+        "metrics": {
+          "overall": {
+            "races": 6662,
+            "entries": 91597,
+            "top1_win_rate": 0.28444911438006604,
+            "top1_top3_rate": 0.5923146202341639,
+            "top1_win_return_rate": 0.7945812068447907,
+            "logloss": 0.21914066233503451,
+            "brier": 0.060643025959698144
+          },
+          "by_year": {
+            "2024": {
+              "races": 3327,
+              "entries": 45437,
+              "top1_win_rate": 0.28644424406372104,
+              "top1_top3_rate": 0.5975353171024947,
+              "top1_win_return_rate": 0.8093477607454161,
+              "logloss": 0.21943158552467473,
+              "brier": 0.0608560124400668
+            },
+            "2025": {
+              "races": 3335,
+              "entries": 46160,
+              "top1_win_rate": 0.28245877061469266,
+              "top1_top3_rate": 0.5871064467766117,
+              "top1_win_return_rate": 0.7798500749625192,
+              "logloss": 0.21885429584959415,
+              "brier": 0.060433375467747665
+            }
+          }
+        },
+        "adopted": true,
+        "reason": "logloss improved, no yearly worsening",
+        "n_cols": 64
+      },
+      "1b_collapsed": {
+        "metrics": {
+          "overall": {
+            "races": 6662,
+            "entries": 91597,
+            "top1_win_rate": 0.29075352746922845,
+            "top1_top3_rate": 0.5953167217051937,
+            "top1_win_return_rate": 0.8210597418192739,
+            "logloss": 0.21931120607129595,
+            "brier": 0.06069234113371128
+          },
+          "by_year": {
+            "2024": {
+              "races": 3327,
+              "entries": 45437,
+              "top1_win_rate": 0.29516080553050794,
+              "top1_top3_rate": 0.602043883378419,
+              "top1_win_return_rate": 0.8461977757739708,
+              "logloss": 0.21967157222681077,
+              "brier": 0.06092696091011129
+            },
+            "2025": {
+              "races": 3335,
+              "entries": 46160,
+              "top1_win_rate": 0.2863568215892054,
+              "top1_top3_rate": 0.5886056971514243,
+              "top1_win_return_rate": 0.7959820089955028,
+              "logloss": 0.21895648429902567,
+              "brier": 0.060461396186129834
+            }
+          }
+        },
+        "adopted": false,
+        "reason": "logloss not improved overall",
+        "n_cols": 64
+      }
+    },
+    "2_perf": {
+      "metrics": {
+        "overall": {
+          "races": 6662,
+          "entries": 91597,
+          "top1_win_rate": 0.28189732812969076,
+          "top1_top3_rate": 0.5987691383968778,
+          "top1_win_return_rate": 0.7483488441909324,
+          "logloss": 0.21742678112331024,
+          "brier": 0.060327033021073825
+        },
+        "by_year": {
+          "2024": {
+            "races": 3327,
+            "entries": 45437,
+            "top1_win_rate": 0.28013225127742714,
+            "top1_top3_rate": 0.6014427412082958,
+            "top1_win_return_rate": 0.731620078148482,
+            "logloss": 0.21786709534836377,
+            "brier": 0.06054614683594555
+          },
+          "2025": {
+            "races": 3335,
+            "entries": 46160,
+            "top1_win_rate": 0.2836581709145427,
+            "top1_top3_rate": 0.5961019490254873,
+            "top1_win_return_rate": 0.7650374812593713,
+            "logloss": 0.21699336350104592,
+            "brier": 0.06011135116651744
+          }
+        }
+      },
+      "adopted": false,
+      "reason": "2024 worsening beyond 0.2pt (win -0.63pt, top3 +0.39pt)",
+      "added": [
+        "last_tdiff",
+        "best_tdiff5",
+        "mean_tdiff5",
+        "last_bsec",
+        "mean_bsec5",
+        "last_pci",
+        "mean_pci5"
+      ]
+    },
+    "3_opponent": {
+      "metrics": {
+        "overall": {
+          "races": 6662,
+          "entries": 91597,
+          "top1_win_rate": 0.29495646952867005,
+          "top1_top3_rate": 0.6026718703092164,
+          "top1_win_return_rate": 0.8228910237166005,
+          "logloss": 0.21762075742342119,
+          "brier": 0.06034612404284194
+        },
+        "by_year": {
+          "2024": {
+            "races": 3327,
+            "entries": 45437,
+            "top1_win_rate": 0.2942590922753231,
+            "top1_top3_rate": 0.6170724376314999,
+            "top1_win_return_rate": 0.8130748422001799,
+            "logloss": 0.21820696319346652,
+            "brier": 0.060616027960977606
+          },
+          "2025": {
+            "races": 3335,
+            "entries": 46160,
+            "top1_win_rate": 0.2956521739130435,
+            "top1_top3_rate": 0.5883058470764617,
+            "top1_win_return_rate": 0.8326836581709149,
+            "logloss": 0.2170437333425429,
+            "brier": 0.06008044760592
+          }
+        }
+      },
+      "adopted": true,
+      "reason": "logloss improved, no yearly worsening",
+      "added": [
+        "opp_win_last",
+        "opp_top3_last",
+        "opp_mw_last",
+        "bby_n_last",
+        "bby_win_last",
+        "opp_win_mean3"
+      ]
+    },
+    "4_relative": {
+      "metrics": {
+        "overall": {
+          "races": 6662,
+          "entries": 91597,
+          "top1_win_rate": 0.2880516361453017,
+          "top1_top3_rate": 0.6025217652356649,
+          "top1_win_return_rate": 0.7954067847493244,
+          "logloss": 0.21807784102621924,
+          "brier": 0.06049946814527895
+        },
+        "by_year": {
+          "2024": {
+            "races": 3327,
+            "entries": 45437,
+            "top1_win_rate": 0.28794709948902913,
+            "top1_top3_rate": 0.6143672978659453,
+            "top1_win_return_rate": 0.800210399759543,
+            "logloss": 0.21872079496644492,
+            "brier": 0.06082717551772148
+          },
+          "2025": {
+            "races": 3335,
+            "entries": 46160,
+            "top1_win_rate": 0.2881559220389805,
+            "top1_top3_rate": 0.5907046476761619,
+            "top1_win_return_rate": 0.7906146926536733,
+            "logloss": 0.21744495761672272,
+            "brier": 0.0601768936244442
+          }
+        }
+      },
+      "adopted": false,
+      "reason": "logloss not improved overall",
+      "rel_src": [
+        "b_win_rate",
+        "b_top3_rate",
+        "b_avg_pct",
+        "b_last3_pct",
+        "b_last5_pct",
+        "j_win_1y",
+        "j_top3_1y",
+        "t_win_1y",
+        "t_top3_1y",
+        "sire_win_sb",
+        "dam_win_sb",
+        "h_course_win",
+        "jh_win_rate",
+        "cls6_today",
+        "opp_win_last"
+      ],
+      "added": [
+        "b_win_rate__rk",
+        "b_top3_rate__rk",
+        "b_avg_pct__rk",
+        "b_last3_pct__rk",
+        "b_last5_pct__rk",
+        "j_win_1y__rk",
+        "j_top3_1y__rk",
+        "t_win_1y__rk",
+        "t_top3_1y__rk",
+        "sire_win_sb__rk",
+        "dam_win_sb__rk",
+        "h_course_win__rk",
+        "jh_win_rate__rk",
+        "cls6_today__rk",
+        "opp_win_last__rk",
+        "b_win_rate__z",
+        "b_top3_rate__z",
+        "b_avg_pct__z",
+        "b_last3_pct__z",
+        "b_last5_pct__z",
+        "j_win_1y__z",
+        "j_top3_1y__z",
+        "t_win_1y__z",
+        "t_top3_1y__z",
+        "sire_win_sb__z",
+        "dam_win_sb__z",
+        "h_course_win__z",
+        "jh_win_rate__z",
+        "cls6_today__z",
+        "opp_win_last__z"
+      ]
+    },
+    "5_conditional": {
+      "metrics": {
+        "overall": {
+          "races": 6662,
+          "entries": 91597,
+          "top1_win_rate": 0.2922545782047433,
+          "top1_top3_rate": 0.6055238667066947,
+          "top1_win_return_rate": 0.8101771239867896,
+          "logloss": 0.21763710357890853,
+          "brier": 0.06034617935125819
+        },
+        "by_year": {
+          "2024": {
+            "races": 3327,
+            "entries": 45437,
+            "top1_win_rate": 0.2924556657649534,
+            "top1_top3_rate": 0.6143672978659453,
+            "top1_win_return_rate": 0.8127442140066118,
+            "logloss": 0.21831163075552543,
+            "brier": 0.06066996563018007
+          },
+          "2025": {
+            "races": 3335,
+            "entries": 46160,
+            "top1_win_rate": 0.29205397301349323,
+            "top1_top3_rate": 0.5967016491754122,
+            "top1_win_return_rate": 0.8076161919040485,
+            "logloss": 0.21697314146182944,
+            "brier": 0.06002746450820535
+          }
+        }
+      },
+      "adopted": false,
+      "reason": "logloss not improved overall",
+      "added": [
+        "j_band_win",
+        "j_band_top3",
+        "j_band_n",
+        "t_surf_win",
+        "t_surf_top3",
+        "t_surf_n",
+        "away_today",
+        "t_away_win",
+        "t_away_top3",
+        "t_away_n",
+        "sire_band_win",
+        "sire_band_top3",
+        "sire_band_n"
+      ]
+    },
+    "6_tuning": {
+      "grid": {
+        "leaves63_min50_lr0.05_r400": {
+          "metrics": {
+            "overall": {
+              "races": 6662,
+              "entries": 91597,
+              "top1_win_rate": 0.29240468327829483,
+              "top1_top3_rate": 0.5998198739117382,
+              "top1_win_return_rate": 0.8350345241669161,
+              "logloss": 0.21877225103998157,
+              "brier": 0.06060171429275075
+            },
+            "by_year": {
+              "2024": {
+                "races": 3327,
+                "entries": 45437,
+                "top1_win_rate": 0.2897505259993989,
+                "top1_top3_rate": 0.6104598737601443,
+                "top1_win_return_rate": 0.8236850015028552,
+                "logloss": 0.2193014513465461,
+                "brier": 0.060885925719233
+              },
+              "2025": {
+                "races": 3335,
+                "entries": 46160,
+                "top1_win_rate": 0.29505247376311844,
+                "top1_top3_rate": 0.5892053973013494,
+                "top1_win_return_rate": 0.8463568215892059,
+                "logloss": 0.21825133955104195,
+                "brier": 0.06032195444471933
+              }
+            }
+          },
+          "passes_rule": false,
+          "reason": "logloss not improved overall"
+        },
+        "leaves31_min100_lr0.05_r400": {
+          "metrics": {
+            "overall": {
+              "races": 6662,
+              "entries": 91597,
+              "top1_win_rate": 0.295256679675773,
+              "top1_top3_rate": 0.6070249174422095,
+              "top1_win_return_rate": 0.8181326928850199,
+              "logloss": 0.2174254941316845,
+              "brier": 0.06029303642050127
+            },
+            "by_year": {
+              "2024": {
+                "races": 3327,
+                "entries": 45437,
+                "top1_win_rate": 0.2969642320408777,
+                "top1_top3_rate": 0.6200781484821161,
+                "top1_win_return_rate": 0.8274421400661255,
+                "logloss": 0.2180548435780302,
+                "brier": 0.060613432612162815
+              },
+              "2025": {
+                "races": 3335,
+                "entries": 46160,
+                "top1_win_rate": 0.29355322338830586,
+                "top1_top3_rate": 0.5940029985007497,
+                "top1_win_return_rate": 0.8088455772113947,
+                "logloss": 0.21680600213008266,
+                "brier": 0.059977658566069125
+              }
+            }
+          },
+          "passes_rule": false,
+          "reason": "2025 worsening beyond 0.2pt (win -0.21pt, top3 +0.57pt)"
+        },
+        "leaves63_min100_lr0.05_r400": {
+          "metrics": {
+            "overall": {
+              "races": 6662,
+              "entries": 91597,
+              "top1_win_rate": 0.29510657460222156,
+              "top1_top3_rate": 0.6011708195737016,
+              "top1_win_return_rate": 0.8336835785049534,
+              "logloss": 0.21832087503911965,
+              "brier": 0.06051643674710354
+            },
+            "by_year": {
+              "2024": {
+                "races": 3327,
+                "entries": 45437,
+                "top1_win_rate": 0.2924556657649534,
+                "top1_top3_rate": 0.6047490231439735,
+                "top1_win_return_rate": 0.82639014126841,
+                "logloss": 0.21887548762279527,
+                "brier": 0.06082776370906856
+              },
+              "2025": {
+                "races": 3335,
+                "entries": 46160,
+                "top1_win_rate": 0.2977511244377811,
+                "top1_top3_rate": 0.5976011994002999,
+                "top1_win_return_rate": 0.8409595202398801,
+                "logloss": 0.21777494930332858,
+                "brier": 0.060209986071826226
+              }
+            }
+          },
+          "passes_rule": false,
+          "reason": "logloss not improved overall"
+        },
+        "leaves31_min50_lr0.03_r700": {
+          "metrics": {
+            "overall": {
+              "races": 6662,
+              "entries": 91597,
+              "top1_win_rate": 0.2915040528369859,
+              "top1_top3_rate": 0.6070249174422095,
+              "top1_win_return_rate": 0.793635544881417,
+              "logloss": 0.21759416339836027,
+              "brier": 0.06036675362517415
+            },
+            "by_year": {
+              "2024": {
+                "races": 3327,
+                "entries": 45437,
+                "top1_win_rate": 0.292756236850015,
+                "top1_top3_rate": 0.6170724376314999,
+                "top1_win_return_rate": 0.7993387436128645,
+                "logloss": 0.2182273453294567,
+                "brier": 0.060670931293860295
+              },
+              "2025": {
+                "races": 3335,
+                "entries": 46160,
+                "top1_win_rate": 0.2902548725637181,
+                "top1_top3_rate": 0.5970014992503748,
+                "top1_win_return_rate": 0.787946026986507,
+                "logloss": 0.2169708989398852,
+                "brier": 0.06006734026442689
+              }
+            }
+          },
+          "passes_rule": false,
+          "reason": "2025 worsening beyond 0.2pt (win -0.54pt, top3 +0.87pt)"
+        },
+        "leaves63_min50_lr0.03_r700": {
+          "metrics": {
+            "overall": {
+              "races": 6662,
+              "entries": 91597,
+              "top1_win_rate": 0.2921044731311918,
+              "top1_top3_rate": 0.6016211347943561,
+              "top1_win_return_rate": 0.8240318222755931,
+              "logloss": 0.2185747049752336,
+              "brier": 0.06058983889290842
+            },
+            "by_year": {
+              "2024": {
+                "races": 3327,
+                "entries": 45437,
+                "top1_win_rate": 0.2954613766155696,
+                "top1_top3_rate": 0.6149684400360685,
+                "top1_win_return_rate": 0.8335437330928761,
+                "logloss": 0.2191734276412332,
+                "brier": 0.06090879325385373
+              },
+              "2025": {
+                "races": 3335,
+                "entries": 46160,
+                "top1_win_rate": 0.28875562218890555,
+                "top1_top3_rate": 0.5883058470764617,
+                "top1_win_return_rate": 0.8145427286356824,
+                "logloss": 0.21798536004943309,
+                "brier": 0.06027588028592653
+              }
+            }
+          },
+          "passes_rule": false,
+          "reason": "logloss not improved overall"
+        },
+        "leaves31_min100_lr0.03_r700": {
+          "metrics": {
+            "overall": {
+              "races": 6662,
+              "entries": 91597,
+              "top1_win_rate": 0.295256679675773,
+              "top1_top3_rate": 0.6044731311918343,
+              "top1_win_return_rate": 0.8239117382167512,
+              "logloss": 0.217356060617032,
+              "brier": 0.060292296124245956
+            },
+            "by_year": {
+              "2024": {
+                "races": 3327,
+                "entries": 45437,
+                "top1_win_rate": 0.2972648031259393,
+                "top1_top3_rate": 0.6131650135256989,
+                "top1_win_return_rate": 0.824105801021941,
+                "logloss": 0.21811114906744458,
+                "brier": 0.060625906238709025
+              },
+              "2025": {
+                "races": 3335,
+                "entries": 46160,
+                "top1_win_rate": 0.29325337331334334,
+                "top1_top3_rate": 0.5958020989505247,
+                "top1_win_return_rate": 0.8237181409295357,
+                "logloss": 0.21661279905027736,
+                "brier": 0.05996391131551992
+              }
+            }
+          },
+          "passes_rule": false,
+          "reason": "2024 worsening beyond 0.2pt (win +0.30pt, top3 -0.39pt)"
+        },
+        "leaves63_min100_lr0.03_r700": {
+          "metrics": {
+            "overall": {
+              "races": 6662,
+              "entries": 91597,
+              "top1_win_rate": 0.29135394776343443,
+              "top1_top3_rate": 0.5986190333233263,
+              "top1_win_return_rate": 0.802026418492944,
+              "logloss": 0.2183599153211836,
+              "brier": 0.06054767287781238
+            },
+            "by_year": {
+              "2024": {
+                "races": 3327,
+                "entries": 45437,
+                "top1_win_rate": 0.2894499549143372,
+                "top1_top3_rate": 0.6077547339945897,
+                "top1_win_return_rate": 0.7895401262398555,
+                "logloss": 0.21893263347618963,
+                "brier": 0.060847175470659126
+              },
+              "2025": {
+                "races": 3335,
+                "entries": 46160,
+                "top1_win_rate": 0.29325337331334334,
+                "top1_top3_rate": 0.5895052473763118,
+                "top1_win_return_rate": 0.8144827586206898,
+                "logloss": 0.2177961676000171,
+                "brier": 0.06025286136760563
+              }
+            }
+          },
+          "passes_rule": false,
+          "reason": "logloss not improved overall"
+        }
+      },
+      "adopted_combo": null,
+      "seed_ensemble": {
+        "metrics": {
+          "overall": {
+            "races": 6662,
+            "entries": 91597,
+            "top1_win_rate": 0.2925547883518463,
+            "top1_top3_rate": 0.6055238667066947,
+            "top1_win_return_rate": 0.808706094265985,
+            "logloss": 0.21732333324257272,
+            "brier": 0.06027683162076477
+          },
+          "by_year": {
+            "2024": {
+              "races": 3327,
+              "entries": 45437,
+              "top1_win_rate": 0.2954613766155696,
+              "top1_top3_rate": 0.6194770063119928,
+              "top1_win_return_rate": 0.8165915238954009,
+              "logloss": 0.21790881666250128,
+              "brier": 0.06056601571304968
+            },
+            "2025": {
+              "races": 3335,
+              "entries": 46160,
+              "top1_win_rate": 0.2896551724137931,
+              "top1_top3_rate": 0.5916041979010495,
+              "top1_win_return_rate": 0.8008395802098959,
+              "logloss": 0.21674702019770617,
+              "brier": 0.05999217699335978
+            }
+          }
+        },
+        "adopted": false,
+        "reason": "2025 worsening beyond 0.2pt (win -0.60pt, top3 +0.33pt)"
+      }
+    },
+    "7_final_compare": {
+      "comparison": {
+        "rank": {
+          "overall": {
+            "races": 6662,
+            "entries": 91597,
+            "top1_win_rate": 0.29495646952867005,
+            "top1_top3_rate": 0.6026718703092164,
+            "top1_win_return_rate": 0.8228910237166005,
+            "logloss": 0.21762075742342119,
+            "brier": 0.06034612404284194
+          },
+          "by_year": {
+            "2024": {
+              "races": 3327,
+              "entries": 45437,
+              "top1_win_rate": 0.2942590922753231,
+              "top1_top3_rate": 0.6170724376314999,
+              "top1_win_return_rate": 0.8130748422001799,
+              "logloss": 0.21820696319346652,
+              "brier": 0.060616027960977606
+            },
+            "2025": {
+              "races": 3335,
+              "entries": 46160,
+              "top1_win_rate": 0.2956521739130435,
+              "top1_top3_rate": 0.5883058470764617,
+              "top1_win_return_rate": 0.8326836581709149,
+              "logloss": 0.2170437333425429,
+              "brier": 0.06008044760592
+            }
+          }
+        },
+        "clf": {
+          "overall": {
+            "races": 6662,
+            "entries": 91597,
+            "top1_win_rate": 0.2858000600420294,
+            "top1_top3_rate": 0.5968177724407085,
+            "top1_win_return_rate": 0.7969678775142588,
+            "logloss": 0.2192379958192295,
+            "brier": 0.06072470883846664
+          },
+          "by_year": {
+            "2024": {
+              "races": 3327,
+              "entries": 45437,
+              "top1_win_rate": 0.2870453862338443,
+              "top1_top3_rate": 0.6035467388037271,
+              "top1_win_return_rate": 0.8034565674782085,
+              "logloss": 0.21957674155455578,
+              "brier": 0.06097051276419672
+            },
+            "2025": {
+              "races": 3335,
+              "entries": 46160,
+              "top1_win_rate": 0.2845577211394303,
+              "top1_top3_rate": 0.5901049475262369,
+              "top1_win_return_rate": 0.7904947526236887,
+              "logloss": 0.21890455582841756,
+              "brier": 0.060482754917897515
+            }
+          }
+        },
+        "avg_ensemble": {
+          "overall": {
+            "races": 6662,
+            "entries": 91597,
+            "top1_win_rate": 0.29195436805764036,
+            "top1_top3_rate": 0.6035725007505254,
+            "top1_win_return_rate": 0.8042629840888604,
+            "logloss": 0.21793510374905234,
+            "brier": 0.06042891064769054
+          },
+          "by_year": {
+            "2024": {
+              "races": 3327,
+              "entries": 45437,
+              "top1_win_rate": 0.2921550946798918,
+              "top1_top3_rate": 0.6158701532912534,
+              "top1_win_return_rate": 0.8055305079651335,
+              "logloss": 0.2183889538346226,
+              "brier": 0.06068653545188685
+            },
+            "2025": {
+              "races": 3335,
+              "entries": 46160,
+              "top1_win_rate": 0.29175412293853076,
+              "top1_top3_rate": 0.591304347826087,
+              "top1_win_return_rate": 0.8029985007496259,
+              "logloss": 0.21748836227725768,
+              "brier": 0.06017532099803124
+            }
+          }
+        },
+        "place_model": {
+          "races": 6662,
+          "entries": 91597,
+          "top1_win_rate": 0.28610027018913237,
+          "top1_top3_rate": 0.6014710297208046,
+          "top1_win_return_rate": 0.7864305013509453,
+          "place_logloss": 0.43768554970600204,
+          "place_brier": 0.14113116697004646
+        },
+        "rank_for_place_combo": {
+          "overall": {
+            "races": 6662,
+            "entries": 91597,
+            "top1_win_rate": 0.29495646952867005,
+            "top1_top3_rate": 0.6026718703092164,
+            "top1_win_return_rate": 0.8228910237166005,
+            "logloss": 0.21762075742342119,
+            "brier": 0.06034612404284194
+          },
+          "by_year": {
+            "2024": {
+              "races": 3327,
+              "entries": 45437,
+              "top1_win_rate": 0.2942590922753231,
+              "top1_top3_rate": 0.6170724376314999,
+              "top1_win_return_rate": 0.8130748422001799,
+              "logloss": 0.21820696319346652,
+              "brier": 0.060616027960977606
+            },
+            "2025": {
+              "races": 3335,
+              "entries": 46160,
+              "top1_win_rate": 0.2956521739130435,
+              "top1_top3_rate": 0.5883058470764617,
+              "top1_win_return_rate": 0.8326836581709149,
+              "logloss": 0.2170437333425429,
+              "brier": 0.06008044760592
+            }
+          }
+        }
+      },
+      "winner_kind": "rank",
+      "winner_metrics": {
+        "overall": {
+          "races": 6662,
+          "entries": 91597,
+          "top1_win_rate": 0.29495646952867005,
+          "top1_top3_rate": 0.6026718703092164,
+          "top1_win_return_rate": 0.8228910237166005,
+          "logloss": 0.21762075742342119,
+          "brier": 0.06034612404284194
+        },
+        "by_year": {
+          "2024": {
+            "races": 3327,
+            "entries": 45437,
+            "top1_win_rate": 0.2942590922753231,
+            "top1_top3_rate": 0.6170724376314999,
+            "top1_win_return_rate": 0.8130748422001799,
+            "logloss": 0.21820696319346652,
+            "brier": 0.060616027960977606
+          },
+          "2025": {
+            "races": 3335,
+            "entries": 46160,
+            "top1_win_rate": 0.2956521739130435,
+            "top1_top3_rate": 0.5883058470764617,
+            "top1_win_return_rate": 0.8326836581709149,
+            "logloss": 0.2170437333425429,
+            "brier": 0.06008044760592
+          }
+        }
+      }
+    },
+    "7_calibration": {
+      "protocol": "train 2018-2022, fit on 2023, test 2024-2025",
+      "uncalibrated": {
+        "races": 6662,
+        "entries": 91597,
+        "top1_win_rate": 0.29090363254277996,
+        "top1_top3_rate": 0.6017712398679075,
+        "top1_win_return_rate": 0.8185679975983189,
+        "logloss": 0.2180139723592067,
+        "brier": 0.06043709403738677
+      },
+      "isotonic": {
+        "races": 6662,
+        "entries": 91597,
+        "top1_win_rate": 0.2892524767337136,
+        "top1_top3_rate": 0.5975682978084659,
+        "top1_win_return_rate": 0.8150555388772136,
+        "logloss": 0.21791414487842153,
+        "brier": 0.06043996878788039
+      },
+      "platt": {
+        "races": 6662,
+        "entries": 91597,
+        "top1_win_rate": 0.29090363254277996,
+        "top1_top3_rate": 0.6017712398679075,
+        "top1_win_return_rate": 0.8185679975983189,
+        "logloss": 0.2173407796008847,
+        "brier": 0.060335530454476594
+      }
+    },
+    "7_reliability_deciles": [
+      {
+        "decile": 1,
+        "n": 9159,
+        "mean_pred": 0.2520357088084441,
+        "actual_win_rate": 0.28016158969319793
+      },
+      {
+        "decile": 2,
+        "n": 9160,
+        "mean_pred": 0.1381648940618192,
+        "actual_win_rate": 0.14323144104803492
+      },
+      {
+        "decile": 3,
+        "n": 9160,
+        "mean_pred": 0.09809098408456236,
+        "actual_win_rate": 0.10032751091703057
+      },
+      {
+        "decile": 4,
+        "n": 9159,
+        "mean_pred": 0.07309100367469981,
+        "actual_win_rate": 0.06933071295993012
+      },
+      {
+        "decile": 5,
+        "n": 9160,
+        "mean_pred": 0.05514068847409796,
+        "actual_win_rate": 0.049344978165938864
+      },
+      {
+        "decile": 6,
+        "n": 9160,
+        "mean_pred": 0.04123130730463227,
+        "actual_win_rate": 0.03700873362445415
+      },
+      {
+        "decile": 7,
+        "n": 9159,
+        "mean_pred": 0.029983767379581756,
+        "actual_win_rate": 0.025439458456163338
+      },
+      {
+        "decile": 8,
+        "n": 9160,
+        "mean_pred": 0.020702368456929725,
+        "actual_win_rate": 0.013646288209606987
+      },
+      {
+        "decile": 9,
+        "n": 9160,
+        "mean_pred": 0.012896875640506537,
+        "actual_win_rate": 0.008078602620087336
+      },
+      {
+        "decile": 10,
+        "n": 9160,
+        "mean_pred": 0.00599374605357591,
+        "actual_win_rate": 0.001965065502183406
+      }
+    ]
+  },
+  "A_favorite": {
+    "races": 6662,
+    "entries": 91597,
+    "top1_win_rate": 0.33803662563794656,
+    "top1_top3_rate": 0.6570099069348544,
+    "top1_win_return_rate": 0.7959171419993986,
+    "logloss": null,
+    "brier": null
+  },
+  "nov_check_final": {
+    "winner": {
+      "races": 69,
+      "entries": 992,
+      "top1_win_rate": 0.2608695652173913,
+      "top1_top3_rate": 0.6086956521739131,
+      "top1_win_return_rate": 0.7652173913043477,
+      "logloss": 0.21759133502226177,
+      "brier": 0.05933426108191292
+    },
+    "A_favorite": {
+      "races": 69,
+      "entries": 992,
+      "top1_win_rate": 0.36231884057971014,
+      "top1_top3_rate": 0.7681159420289855,
+      "top1_win_return_rate": 0.8768115942028986,
+      "logloss": null,
+      "brier": null
+    },
+    "f_reference": {
+      "top1_win_rate": 0.2753623188405797,
+      "top1_top3_rate": 0.7246376811594203,
+      "top1_win_return_rate": 0.8710144927536233,
+      "logloss": 0.2191964722269185
+    }
+  },
+  "final": {
+    "columns": [
+      "b_starts",
+      "b_win_rate",
+      "b_top3_rate",
+      "b_avg_pct",
+      "b_last3_pct",
+      "b_last5_pct",
+      "b_days_since",
+      "b_last_dist",
+      "j_win_1y",
+      "j_top3_1y",
+      "j_starts_1y",
+      "j_course_win_1y",
+      "t_win_1y",
+      "t_top3_1y",
+      "t_starts_1y",
+      "sire_win_sb",
+      "sire_top3_sb",
+      "sire_starts_sb",
+      "dam_win_sb",
+      "dam_top3_sb",
+      "dam_starts_sb",
+      "h_course_win",
+      "h_course_top3",
+      "h_going_win",
+      "h_going_top3",
+      "dist_change",
+      "layoff_flag",
+      "style_early_pct",
+      "front_count",
+      "gate",
+      "field_size",
+      "carried",
+      "carried_delta",
+      "weight_change",
+      "age",
+      "sex_code",
+      "nige_count",
+      "solo_front",
+      "front_ratio",
+      "closer_pace",
+      "last_l3_pct",
+      "l3_pct_last5",
+      "last_pos_gain",
+      "last_unlucky",
+      "today_wet",
+      "h_wet_win",
+      "h_wet_top3",
+      "h_switch_win",
+      "h_switch_top3",
+      "sire_cond_win",
+      "sire_cond_top3",
+      "sire_cond_n",
+      "jh_starts",
+      "jh_win_rate",
+      "jh_top3_rate",
+      "jh_won_before",
+      "back_win_jockey",
+      "cls6_today",
+      "cls6_last",
+      "cls6_delta",
+      "max_win_cls6",
+      "won_ge_today",
+      "cls_drop",
+      "cls_rise",
+      "opp_win_last",
+      "opp_top3_last",
+      "opp_mw_last",
+      "bby_n_last",
+      "bby_win_last",
+      "opp_win_mean3"
+    ],
+    "rank_params": {
+      "num_leaves": 31,
+      "min_data_in_leaf": 50,
+      "learning_rate": 0.05,
+      "feature_fraction": 0.9,
+      "bagging_fraction": 0.9
+    },
+    "rounds": 400,
+    "seeds": [
+      42
+    ],
+    "winner_kind": "rank",
+    "winner_metrics": {
+      "overall": {
+        "races": 6662,
+        "entries": 91597,
+        "top1_win_rate": 0.29495646952867005,
+        "top1_top3_rate": 0.6026718703092164,
+        "top1_win_return_rate": 0.8228910237166005,
+        "logloss": 0.21762075742342119,
+        "brier": 0.06034612404284194
+      },
+      "by_year": {
+        "2024": {
+          "races": 3327,
+          "entries": 45437,
+          "top1_win_rate": 0.2942590922753231,
+          "top1_top3_rate": 0.6170724376314999,
+          "top1_win_return_rate": 0.8130748422001799,
+          "logloss": 0.21820696319346652,
+          "brier": 0.060616027960977606
+        },
+        "2025": {
+          "races": 3335,
+          "entries": 46160,
+          "top1_win_rate": 0.2956521739130435,
+          "top1_top3_rate": 0.5883058470764617,
+          "top1_win_return_rate": 0.8326836581709149,
+          "logloss": 0.2170437333425429,
+          "brier": 0.06008044760592
+        }
+      }
+    },
+    "A_favorite": {
+      "races": 6662,
+      "entries": 91597,
+      "top1_win_rate": 0.33803662563794656,
+      "top1_top3_rate": 0.6570099069348544,
+      "top1_win_return_rate": 0.7959171419993986,
+      "logloss": null,
+      "brier": null
+    },
+    "f_reference": {
+      "overall": {
+        "top1_win_rate": 0.2796457520264185,
+        "top1_top3_rate": 0.5897628339837887,
+        "top1_win_return_rate": 0.7963374362053436,
+        "logloss": 0.22011308424644557,
+        "brier": 0.06087511928392038
+      }
+    },
+    "artifacts": [
+      "model_s6_rank.txt",
+      "model_s6_place.txt"
+    ],
+    "importance_top20": [
+      {
+        "feature": "b_last5_pct",
+        "gain": 46070.59194493294
+      },
+      {
+        "feature": "b_last3_pct",
+        "gain": 42088.7632420063
+      },
+      {
+        "feature": "bby_n_last",
+        "gain": 29369.368291139603
+      },
+      {
+        "feature": "j_top3_1y",
+        "gain": 27609.313987255096
+      },
+      {
+        "feature": "b_top3_rate",
+        "gain": 15022.175474643707
+      },
+      {
+        "feature": "j_win_1y",
+        "gain": 9699.578245162964
+      },
+      {
+        "feature": "t_top3_1y",
+        "gain": 7537.403874397278
+      },
+      {
+        "feature": "b_avg_pct",
+        "gain": 7528.064250469208
+      },
+      {
+        "feature": "cls6_delta",
+        "gain": 7234.085662126541
+      },
+      {
+        "feature": "j_course_win_1y",
+        "gain": 6444.187308311462
+      },
+      {
+        "feature": "b_starts",
+        "gain": 5637.399837017059
+      },
+      {
+        "feature": "b_days_since",
+        "gain": 5616.883252620697
+      },
+      {
+        "feature": "style_early_pct",
+        "gain": 5486.719675064087
+      },
+      {
+        "feature": "opp_win_mean3",
+        "gain": 5466.169524669647
+      },
+      {
+        "feature": "last_l3_pct",
+        "gain": 5384.505392789841
+      },
+      {
+        "feature": "t_win_1y",
+        "gain": 5149.599263191223
+      },
+      {
+        "feature": "sire_top3_sb",
+        "gain": 5008.011681556702
+      },
+      {
+        "feature": "last_pos_gain",
+        "gain": 4319.768924951553
+      },
+      {
+        "feature": "l3_pct_last5",
+        "gain": 3931.4906706809998
+      },
+      {
+        "feature": "opp_top3_last",
+        "gain": 3730.0241129398346
+      }
+    ]
+  },
+  "new_feature_coverage_test": {
+    "cls6_today": 1.0,
+    "cls6_last": 0.8920379488411192,
+    "cls6_delta": 0.8920379488411192,
+    "max_win_cls6": 0.480081225367643,
+    "won_ge_today": 0.480081225367643,
+    "cls_drop": 0.8920379488411192,
+    "cls_rise": 0.8920379488411192,
+    "opp_win_last": 0.8090657990982237,
+    "opp_top3_last": 0.8090657990982237,
+    "opp_mw_last": 0.5030514099806762,
+    "bby_n_last": 0.8920379488411192,
+    "bby_win_last": 0.7431793617694903,
+    "opp_win_mean3": 0.8090657990982237
+  }
+}

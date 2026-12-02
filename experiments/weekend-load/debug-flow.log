@@ -1,0 +1,8 @@
+session ready
+page HTTP 200; horse link: False; bytes 14165
+--- debug api log ---
+--- debug api err ---
+INFO:     Started server process [67836]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8768 (Press CTRL+C to quit)

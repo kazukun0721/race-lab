@@ -1,0 +1,26 @@
+[     0.0s] loading pedigree ...
+[     0.3s] pedigree rows: 215986
+[     0.3s] loading archive races/entries 2014-2025 (flat only) ...
+[     0.4s] flat races 2014-2025: 39942
+[     7.2s] entries loaded: 563744
+[     7.4s] race days: 1303
+[     7.4s] building features day by day ...
+[     7.4s] day 0/1303 rows=0
+[    10.2s] day 500/1303 rows=27566
+[    23.7s] day 1000/1303 rows=239114
+[    32.0s] feature rows total: 367818
+[    32.1s] train_full 276221, train_cal 230318, cal 45903, test 91597
+[    32.1s] PART 1: stage-1 protocol (train 2018-2023), year breakdown ...
+[    40.2s] PART1 overall B: {"races": 6662, "entries": 91597, "top1_win_rate": 0.22605824076853798, "top1_top3_rate": 0.5133593515460823, "top1_win_return_rate": 0.7410387271089753, "logloss": 0.25502443272472647, "brier": 0.06666974736594886}
+[    40.2s] PART1 overall C: {"races": 6662, "entries": 91597, "top1_win_rate": 0.2691383968778145, "top1_top3_rate": 0.5708495947163014, "top1_win_return_rate": 0.8023566496547586, "logloss": 0.2534911815901593, "brier": 0.0664087413224227}
+[    40.2s] PART1 2024 C: {"races": 3327, "entries": 45437, "top1_win_rate": 0.27712654042681095, "top1_top3_rate": 0.5680793507664562, "top1_win_return_rate": 0.842350465885182, "logloss": 0.2546391532498055, "brier": 0.06681395070862017}
+[    40.2s] PART1 2025 C: {"races": 3335, "entries": 46160, "top1_win_rate": 0.2611694152923538, "top1_top3_rate": 0.5736131934032983, "top1_win_return_rate": 0.7624587706146928, "logloss": 0.25236119050916295, "brier": 0.06600987869502724}
+[    40.2s] PART 2: calibration protocol (train 2018-2022, fit 2023) ...
+[    43.9s] PART2 B: uncal ll=0.25507 platt ll=0.23487 iso ll=0.23170 temp ll=0.23440 (T=0.087)
+[    43.9s] PART2 B: uncal brier=0.06668 platt brier=0.06329 iso brier=0.06301
+[    45.7s] PART3 B EV done
+[    51.9s] PART2 C: uncal ll=0.25355 platt ll=0.22880 iso ll=0.22365 temp ll=0.22944 (T=0.100)
+[    51.9s] PART2 C: uncal brier=0.06642 platt brier=0.06212 iso brier=0.06173
+[    54.0s] PART3 C EV done
+[    54.0s] WROTE results2.json
+ALL DONE

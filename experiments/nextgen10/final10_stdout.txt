@@ -1,0 +1,19 @@
+[     0.0s] WF selected config: l2_10
+[     1.0s] store rows=1033576 XD (1033576, 80)
+[    23.7s] baseline: ll=0.21587 win=0.2987 top3=0.6130 roi=0.8234
+[    23.7s] reproduction: max|dprob| vs phase9 = 2.776e-17
+[    52.6s] tuned: adopted=True (single-year worsening <= 0.2pt and ll improves in both years (tolerance clause))
+[    73.9s] ensemble_current: seed 42 trained
+[   100.8s] ensemble_current: seed 7 trained
+[   122.6s] ensemble_current: seed 123 trained
+[   149.3s] ensemble_current: seed 2024 trained
+[   175.9s] ensemble_current: seed 555 trained
+[   176.5s] ensemble_current: adopted=True (ll improves; no win/top3 worsening in any year)
+[   198.7s] tuned_ensemble: seed 42 trained
+[   226.9s] tuned_ensemble: seed 7 trained
+[   250.3s] tuned_ensemble: seed 123 trained
+[   273.1s] tuned_ensemble: seed 2024 trained
+[   296.1s] tuned_ensemble: seed 555 trained
+[   296.6s] tuned_ensemble: adopted=True (ll improves; no win/top3 worsening in any year)
+[   296.6s] DONE final10
+DONE final10

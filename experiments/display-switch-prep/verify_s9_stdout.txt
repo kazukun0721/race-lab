@@ -1,0 +1,9 @@
+2026-11-21: races=24 s9=321 (expect 321) s8=321 (expect 321) s6=321 fixed=347
+2026-11-22: races=24 s9=334 (expect 334) s8=334 (expect 334) s6=334 fixed=334
+2026-11-23: races=24 s9=345 (expect 345) s8=345 (expect 345) s6=345 fixed=359
+2026-11-28: races=25 s9=331 (expect 331) s8=331 (expect 331) s6=331 fixed=338
+2026-11-29: races=24 s9=318 (expect 318) s8=318 (expect 318) s6=318 fixed=327
+2026-11-30: races=12 s9=170 (expect 170) s8=170 (expect 170) s6=170 fixed=179
+s9 total=1819 (expect 1819)
+JC (race_id 0d452d9d-eec9-579f-bd10-2d6e9ac9ee18): s9 top = #16 ダノンデサイル p=0.151740 count=18
+Kyoto5R jump (race_id d7351d65-8f80-579c-9c72-1f2d501f59ff): s9=0 s8=0 s6=0 fixed=9

@@ -1,0 +1,44 @@
+[     0.0s] loading pedigree + DC grade map ...
+[     0.3s] pedigree rows: 215986, DC races: 140469
+[     0.3s] loading archive races/entries 2000..2026-11-23 (flat only) ...
+[     1.0s] flat races 2000..2026-11-23: 89445
+[    20.2s] entries loaded: 1268346
+[    22.4s] entries with last-3F rank: 1259322
+[    22.5s] race days: 2888
+[    22.5s] shadow_issue8: manifest=C:\keiba-ai\experiments\weekend-load\manifest-jv-20261129.json races=24 dates=['2026-11-29'] train_before=2026-11-28 going_map=0 races
+[    22.5s] building features day by day ...
+[    22.5s] day 0/2888 rows=0
+[    24.3s] day 100/2888 rows=0
+[    26.4s] day 200/2888 rows=0
+[    29.3s] day 300/2888 rows=0
+[    32.0s] day 400/2888 rows=0
+[    38.7s] day 500/2888 rows=34415
+[    47.1s] day 600/2888 rows=78270
+[    54.3s] day 700/2888 rows=122021
+[    63.2s] day 800/2888 rows=166735
+[    70.8s] day 900/2888 rows=211151
+[    80.1s] day 1000/2888 rows=256783
+[    87.9s] day 1100/2888 rows=302390
+[    97.2s] day 1200/2888 rows=345609
+[   104.7s] day 1300/2888 rows=391891
+[   114.3s] day 1400/2888 rows=436251
+[   120.9s] day 1500/2888 rows=479654
+[   127.5s] day 1600/2888 rows=523038
+[   134.7s] day 1700/2888 rows=567857
+[   143.7s] day 1800/2888 rows=613090
+[   149.4s] day 1900/2888 rows=655685
+[   155.5s] day 2000/2888 rows=699753
+[   162.1s] day 2100/2888 rows=741928
+[   170.7s] day 2200/2888 rows=783454
+[   178.4s] day 2300/2888 rows=826561
+[   186.4s] day 2400/2888 rows=869190
+[   194.2s] day 2500/2888 rows=911905
+[   201.0s] day 2600/2888 rows=954612
+[   212.6s] day 2700/2888 rows=996483
+[   218.9s] day 2800/2888 rows=1038466
+[   225.0s] feature rows total: 1075258
+[   225.0s] DE load error for 20261129: ValueError('RA: bad framing at 0')
+[   225.0s] target rows: 318 (jump races skipped: 1)
+[   225.0s] final config: kind=rank cols=70 rounds=400 seeds=[42]
+[   269.8s] WROTE C:\keiba-ai\experiments\nextgen8\shadow_pred_20261129_s8_a.json
+SHADOW8 DONE

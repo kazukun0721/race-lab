@@ -1,0 +1,142 @@
+== chokyo word hits: 80
+   ('C:\\keiba-ai\\backend\\target\\racelab_build_history.py', 44, '"調教師", "賞金", "馬記号"')
+   ('C:\\keiba-ai\\backend\\target\\racelab_step462_feature_audit.py', 14, "'trainer': ['trainer','調教師','chokyoshi'],")
+   ('C:\\race-lab-data-center\\comments_all.json', 6, '"68eeac2f-46d0-5e57-919c-d7f9e7c3082b": "新馬戦で11頭中10頭が初出走。AIの勝率は全馬9.1%均等で、順位は判断材料のない並びにすぎない。\\n勝った9番オプレンシアは逃げてそのまま押し切り、1番人気の8番クラウドレススカイも3着と、血統')
+   ('C:\\race-lab-data-center\\comments_all.json', 7, '"f7cb4fff-4a06-5184-91cc-2a71b3580619": "新馬戦で11頭中10頭が初出走。AIの勝率は全馬9.1%均等で、順位に意味はない。\\n結果は1番人気3番レジューノワールが逃げ切り、上り最速33.9。2～4着も2・3・4番人気が入り、人気順がほぼそ')
+   ('C:\\race-lab-data-center\\inspect3_out.txt', 33, "'調教師' = '村田一誠'")
+   ('C:\\race-lab-data-center\\keys_out.txt', 33, '32: \\u8abf\\u6559\\u5e2b = 調教師')
+   ('C:\\race-lab-data-center\\probe_schema_out.txt', 4, "sample entries row: {'race_id': '1989122406050810', 'horse_number': 1, 'horse_name': 'サクラステルス', 'finish_position': 7, 'jockey': '高橋明', 'trai")
+   ('C:\\race-lab-data-center\\review_packs.json', 2779, '"血統・調教・パドックは今回の根拠の対象外。買うなら少額で"')
+   ('C:\\race-lab-data-center\\review_packs.json', 3383, '"血統・調教・パドックは今回の根拠の対象外。買うなら少額で"')
+   ('C:\\race-lab-data-center\\review_packs.json', 9798, '"血統・調教・パドックは今回の根拠の対象外。買うなら少額で"')
+   ('C:\\race-lab-data-center\\review_packs.json', 10278, '"血統・調教・パドックは今回の根拠の対象外。買うなら少額で"')
+   ('C:\\race-lab-data-center\\review_packs.json', 10629, '"血統・調教・パドックは今回の根拠の対象外。買うなら少額で"')
+   ('C:\\race-lab-data-center\\review_packs.json', 16363, '"血統・調教・パドックは今回の根拠の対象外。買うなら少額で"')
+   ('C:\\race-lab-data-center\\review_packs.json', 17986, '"血統・調教・パドックは今回の根拠の対象外。買うなら少額で"')
+   ('C:\\race-lab-data-center\\review_packs.json', 24877, '"血統・調教・パドックは今回の根拠の対象外。買うなら少額で"')
+   ('C:\\race-lab-data-center\\review_packs.json', 25332, '"血統・調教・パドックは今回の根拠の対象外。買うなら少額で"')
+   ('C:\\race-lab-data-center\\review_packs.json', 32648, '"血統・調教・パドックは今回の根拠の対象外。買うなら少額で"')
+   ('C:\\race-lab-data-center\\review_packs.json', 33104, '"血統・調教・パドックは今回の根拠の対象外。買うなら少額で"')
+   ('C:\\race-lab-data-center\\race-chat\\probe2_out.json', 43, '"調教師",')
+   ('C:\\race-lab-data-center\\race-chat\\probe2_out.json', 80, '"調教師": "斉藤崇史",')
+   ('C:\\race-lab-data-center\\race-chat\\probe2_out.json', 126, '"調教師",')
+   ('C:\\race-lab-data-center\\race-chat\\probe2_out.json', 163, '"調教師": "斉藤崇史",')
+   ('C:\\race-lab-data-center\\race-chat\\probe2_out.json', 209, '"調教師",')
+   ('C:\\race-lab-data-center\\race-chat\\probe2_out.json', 246, '"調教師": "斉藤崇史",')
+   ('C:\\race-lab-data-center\\race-chat\\probe2_out.json', 292, '"調教師",')
+   ('C:\\race-lab-data-center\\race-chat\\probe2_out.json', 329, '"調教師": "斉藤崇史",')
+   ('C:\\race-lab-data-center\\race-chat\\probe2_out.json', 375, '"調教師",')
+   ('C:\\race-lab-data-center\\race-chat\\probe2_out.json', 412, '"調教師": "斉藤崇史",')
+   ('C:\\race-lab-data-center\\race-reviews\\68eeac2f-46d0-5e57-919c-d7f9e7c3082b.json', 6, '"comment": "新馬戦で11頭中10頭が初出走。AIの勝率は全馬9.1%均等で、順位は判断材料のない並びにすぎない。\\n勝った9番オプレンシアは逃げてそのまま押し切り、1番人気の8番クラウドレススカイも3着と、血統や調教を見ている市場の上位評価がそのまま結果に出た。\\nA')
+   ('C:\\race-lab-data-center\\race-reviews\\f7cb4fff-4a06-5184-91cc-2a71b3580619.json', 6, '"comment": "新馬戦で11頭中10頭が初出走。AIの勝率は全馬9.1%均等で、順位に意味はない。\\n結果は1番人気3番レジューノワールが逃げ切り、上り最速33.9。2～4着も2・3・4番人気が入り、人気順がほぼそのまま着順になった。\\n実績データを持たないAIには測る材')
+   ('C:\\race-lab-data-center\\reports\\target_investigation.md', 12, '- 実データを `C:\\TFJV` 配下で確認。直下に `CALENDAR.DAT`、騎手・調教師のDAT/IDX、`TFJV.INI` があり、`UM_DATA`、`SE_DATA`、`DE_DATA`、`KT_DATA` はすべて存在する。直下に21フォルダ、全階層に46,2')
+   ('C:\\race-lab-data-center\\yaccho-bets\\3cb6275b-b8ca-5b5e-a0a1-673a1c03f7ca.json', 12, '"血統・調教・パドックは今回の根拠の対象外。買うなら少額で"')
+   ('C:\\race-lab-data-center\\yaccho-bets\\4c139e30-9995-525a-9919-6053569ca684.json', 12, '"血統・調教・パドックは今回の根拠の対象外。買うなら少額で"')
+   ('C:\\race-lab-data-center\\yaccho-bets\\68eeac2f-46d0-5e57-919c-d7f9e7c3082b.json', 12, '"血統・調教・パドックは今回の根拠の対象外。買うなら少額で"')
+   ('C:\\race-lab-data-center\\yaccho-bets\\6ad88def-7304-5d01-b1e3-a4b570e644f1.json', 12, '"血統・調教・パドックは今回の根拠の対象外。買うなら少額で"')
+   ('C:\\race-lab-data-center\\yaccho-bets\\715032f7-7b93-554c-b690-99cc40eed7f7.json', 12, '"血統・調教・パドックは今回の根拠の対象外。買うなら少額で"')
+   ('C:\\race-lab-data-center\\yaccho-bets\\75007761-2590-599d-bc81-0ce6e0b1b153.json', 12, '"血統・調教・パドックは今回の根拠の対象外。買うなら少額で"')
+   ('C:\\race-lab-data-center\\yaccho-bets\\85ff9b13-81ab-5c37-a3d3-4d5e452feff6.json', 12, '"血統・調教・パドックは今回の根拠の対象外。買うなら少額で"')
+   ('C:\\race-lab-data-center\\yaccho-bets\\a81d6156-6cf1-50e5-8071-c0164c01fa2f.json', 12, '"血統・調教・パドックは今回の根拠の対象外。買うなら少額で"')
+   ('C:\\race-lab-data-center\\yaccho-bets\\ea197b4e-2b61-5bfa-8f06-f3d1cc2fb698.json', 12, '"血統・調教・パドックは今回の根拠の対象外。買うなら少額で"')
+== 'HC' record-type-like hits: 1
+   ('C:\\keiba-ai\\experiments\\nextgen8\\search_hc8.py', 57, 'print("== \'HC\' record-type-like hits:", len(hits_hc))')
+== JVOpen/JVRTOpen call sites: 37
+   C:\keiba-ai\backend\target\fetch_hr_2026.ps1 :: JVOpen('RACE', $FromDateTime, $Option,
+   C:\keiba-ai\backend\target\racelab_jv_resume.ps1 :: JVOpen('RACE', $fromTime, 3, [ref]$readCount, [ref]$downloadCount, [ref]$timestamp
+   C:\keiba-ai\backend\target\racelab_jv_setup_fixed.ps1 :: JVOpen('RACE', $fromTime, 3, [ref]$readCount, [ref]$downloadCount, [ref]$timestamp
+   C:\keiba-ai\backend\target\racelab_live_refresh.backup_step477_28_20261119_233627_0567925.ps1 :: JVOpen('RACE', $from, 1,
+   C:\keiba-ai\backend\target\racelab_live_refresh.backup_step477_34_20261119_233858_4012361.ps1 :: JVOpen('RACE', $from, 1,
+   C:\keiba-ai\backend\target\racelab_live_refresh.ps1 :: JVOpen('RACE', $from, 1,
+   C:\keiba-ai\backend\target\racelab_step412_export.ps1 :: JVOpen('RACE', $from, 1, [ref]$readCount, [ref]$downloadCount, [ref]$timestamp
+   C:\keiba-ai\backend\target\racelab_step435_export_2026.ps1 :: JVOpen('RACE', $from, 1, [ref]$readCount, [ref]$downloadCount, [ref]$timestamp
+   C:\race-lab-data-center\fetch_ps1_body_1129.txt :: JVRTOpen('0B31', $key
+   C:\race-lab-data-center\fetch_ps1_body_1129.txt :: JVRTOpen(0B31,$key
+   C:\race-lab-data-center\jvlink_worker.ps1 :: JVRTOpen($Dataset,$RaceId
+   C:\race-lab-data-center\jvlink_worker.ps1 :: JVOpen($Dataset,$Window,1,[ref]$read,[ref]$download,[ref]$time
+   C:\race-lab-data-center\probe_rt_going.ps1 :: JVRTOpen($Dataset, $RequestKey
+   C:\race-lab-data-center\racelab_rt_odds_main.ps1 :: JVRTOpen($ds, $RaceKey
+   C:\race-lab-data-center\racelab_rt_odds_main.ps1 :: JVRTOpen($ds
+   C:\race-lab-data-center\refresh_odds.py :: JVRTOpen('0B31', $key
+   C:\race-lab-data-center\refresh_odds.py :: JVRTOpen(0B31,$key
+   C:\race-lab-data-center\backup\racelab_rt_o1_oneshot.ps1 :: JVRTOpen('0B31', $key
+   C:\race-lab-data-center\backup\racelab_rt_o1_oneshot.ps1 :: JVRTOpen(0B31,$key
+   C:\race-lab-data-center\backup\racelab_rt_odds.ps1 :: JVRTOpen($ds, $RaceKey
+   C:\race-lab-data-center\backup\racelab_rt_odds.ps1 :: JVRTOpen($ds
+   C:\race-lab-data-center\reports\final_data_consistency_check.md :: JVOpen(option=1
+   C:\race-lab-data-center\reports\jvlink_continuous_update.md :: JVOpen(option=1
+   C:\race-lab-data-center\reports\missing_horse_investigation.md :: JVRTOpen(0B12
+   C:\race-lab-data-center\reports\missing_horse_resolution.md :: JVOpen(DIFN, option=1
+   C:\keiba-ai\experiments\entry-capture-2026\capture_worker.ps1 :: JVRTOpen($Dataset,$RaceId
+   C:\keiba-ai\experiments\nextgen-2026-11-26\REPORT6-DESIGN.md :: JVOpen('RACE', FromDateTime=2023年
+   C:\keiba-ai\experiments\target-auto-ingest\jv_receive_x86.ps1 :: JVRTOpen($Dataset,$RequestKey
+== formats.py parse functions ==
+   ('C:\\keiba-ai\\experiments\\target-auto-ingest\\formats.py', 'parse_ra')
+   ('C:\\keiba-ai\\experiments\\target-auto-ingest\\formats.py', 'parse_se')
+   ('C:\\keiba-ai\\experiments\\target-auto-ingest\\formats.py', 'parse_odds')
+   ('C:\\keiba-ai\\experiments\\target-auto-ingest\\formats.py', 'parse_hr')
+== C:\TFJV top level ==
+   BR_DATA
+   BS_DATA
+   BY_DATA
+   CALENDAR.DAT
+   CHECKKETTO.LST
+   CHOK.DAT
+   CK_DATA
+   CS_DATA
+   CourseGroup.Lst
+   DE_DATA
+   ES_DATA
+   EX_DATA
+   ExtIndex.LST
+   FUKU_DATA
+   FukuNoData.Lst
+   HY_DATA
+   ILnkRace.LST
+   ILnkUma.LST
+   ILnkUmaV.LST
+   ItemSize.LST
+   JG_DATA
+   KISI.DAT
+   KT_DATA
+   MSVCP140.DLL
+   MYLIST.LST
+   MY_DATA
+   OW_DATA
+   RDATA
+   README.TXT
+   RT_DATA
+   SE_DATA
+   STX.DAT
+   SetupAbort.Log
+   StupFile.LST
+   TFJV.CNT
+   TFJV.DEF
+   TFJV.EXE
+   TFJV.HLP
+   TFJV.INI
+   TFJ_CHOK.DAT
+   TFJ_CHOK.IDX
+   TFJ_KISI.DAT
+   TFJ_KISI.IDX
+   TGBMRace.LST
+   TGBMUma.LST
+   TGCBFILE.LST
+   TGCKFILE.LST
+   TGCOFILE.LST
+   TGCUFILE.LST
+   TGLAUNCH.LST
+   TGOFILE.LST
+   TM_DATA
+   TOUHYO.EXE
+   TXT
+   TgOutFile.Lst
+   UM_DATA
+   VCRUNTIME140.DLL
+   W5_DATA
+   tfsetup.INF
+   tfsetup.exe
+== DC source_files columns ==
+   ['file_id', 'import_id', 'record_type', 'relative_path', 'size_bytes', 'modified_ns', 'sha256', 'record_count', 'blank_slots']
+DC source_files ERR no such column: file_name
+DONE search_hc8

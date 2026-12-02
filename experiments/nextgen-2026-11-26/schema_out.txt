@@ -1,0 +1,36 @@
+===== DATA CENTER: C:\race-lab-data-center\data\race_lab_data_center.sqlite3
+tables: active_source_files, breeding_horses, data_quality_issues, horses, import_history, pedigree, race_results, races, source_files, sqlite_stat1, update_checks, update_file_changes, update_quality_changes
+[active_source_files] rows=3353
+  cols: relative_path:TEXT, file_id:INTEGER
+[breeding_horses] rows=162481
+  cols: breeding_id:TEXT, horse_id:TEXT, name:TEXT, birth_year:TEXT, sex_code:TEXT, sire_id:TEXT, dam_id:TEXT, created_date:TEXT, data_kubun:TEXT, file_id:INTEGER, byte_offset:INTEGER
+[data_quality_issues] rows=449
+  cols: issue_id:INTEGER, import_id:INTEGER, issue_code:TEXT, entity_id:TEXT, field:TEXT, source_value:TEXT, comparison_value:TEXT, detail:TEXT
+[horses] rows=215986
+  cols: horse_id:TEXT, name:TEXT, search_name:TEXT, sex_code:TEXT, birth_date:TEXT, breed_code:TEXT, coat_code:TEXT, created_date:TEXT, data_kubun:TEXT, file_id:INTEGER, byte_offset:INTEGER
+[import_history] rows=2
+  cols: import_id:INTEGER, source_kind:TEXT, started_at:TEXT, completed_at:TEXT, status:TEXT, path_manifest_sha256:TEXT, content_manifest_sha256:TEXT, totals_json:TEXT, failed_records:INTEGER
+[pedigree] rows=215986
+  cols: horse_id:TEXT, sire_id:TEXT, dam_id:TEXT, damsire_um_id:TEXT, ancestors_um_json:TEXT
+[race_results] rows=1879691
+  cols: race_id:TEXT, horse_number:TEXT, horse_id:TEXT, horse_name_at_race:TEXT, gate_number:TEXT, jockey_name:TEXT, carried_weight_tenths_kg:INTEGER, arrival_rank_code:TEXT, finish_rank_code:TEXT, finish_position:INTEGER, abnormal_code:TEXT, dead_heat_code:TEXT, dead_heat_count_code:TEXT, finish_time_code:TEXT, created_date:TEXT, data_kubun:TEXT, file_id:INTEGER, byte_offset:INTEGER
+[races] rows=140469
+  cols: race_id:TEXT, race_date:TEXT, venue_code:TEXT, race_number:TEXT, name:TEXT, grade_code:TEXT, distance_m:INTEGER, track_code:TEXT, declared_horses:INTEGER, starters:INTEGER, created_date:TEXT, data_kubun:TEXT, file_id:INTEGER, byte_offset:INTEGER
+[source_files] rows=3386
+  cols: file_id:INTEGER, import_id:INTEGER, record_type:TEXT, relative_path:TEXT, size_bytes:INTEGER, modified_ns:INTEGER, sha256:TEXT, record_count:INTEGER, blank_slots:INTEGER
+[sqlite_stat1] rows=11
+  cols: tbl:, idx:, stat:
+[update_checks] rows=1
+  cols: import_id:INTEGER, checks_json:TEXT
+[update_file_changes] rows=33
+  cols: import_id:INTEGER, relative_path:TEXT, action:TEXT, previous_file_id:INTEGER, current_file_id:INTEGER
+[update_quality_changes] rows=0
+  cols: import_id:INTEGER, state:TEXT, issue_code:TEXT, entity_id:TEXT, field:TEXT, source_value:TEXT, comparison_value:TEXT
+===== ARCHIVE: C:\keiba-ai\backend\target\archive\racelab_history_1986_2026.sqlite
+tables: entries, horse_entry_links, races
+[entries] rows=1879509
+  cols: race_id:TEXT, horse_number:INTEGER, horse_name:TEXT, finish_position:INTEGER, jockey:TEXT, trainer:TEXT, win_odds:REAL, raw_json:TEXT
+[horse_entry_links] rows=1879509
+  cols: race_id:TEXT, horse_number:INTEGER, horse_id:TEXT, horse_name:TEXT, source:TEXT
+[races] rows=140313
+  cols: race_id:TEXT, race_date:TEXT, year:INTEGER, venue:TEXT, race_number:INTEGER, race_name:TEXT, surface:TEXT, distance_m:INTEGER, going:TEXT, declared_horses:INTEGER, raw_json:TEXT

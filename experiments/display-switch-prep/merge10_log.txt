@@ -1,0 +1,36 @@
+﻿
+=== checkout-main 2026-12-02T03:25:13.3505486+09:00
+git : Switched to a new branch 'switch-main-s10'
+発生場所 C:\keiba-ai\experiments\display-switch-prep\job_merge10.ps1:17 文字:24
++ ... out-main' { git -c safe.directory=C:/keiba-ai-wt-s10 -C $wt checkout  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Switched to a n...witch-main-s10':String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+branch 'switch-main-s10' set up to track 'origin/main'.
+--- checkout-main exit=0
+=== merge 2026-12-02T03:25:13.4562157+09:00
+Merge made by the 'ort' strategy.
+ frontend/src/lib/fixed-model.ts | 8 ++++----
+ 1 file changed, 4 insertions(+), 4 deletions(-)
+--- merge exit=0
+=== show 2026-12-02T03:25:13.5447317+09:00
+0006806 Merge branch prep/display-model-ens
+57842ee Display model: switch to tuned + ensemble (phase 10)
+51035bd Merge branch prep/display-model-chokyo
+ frontend/src/lib/fixed-model.ts | 8 ++++----
+ 1 file changed, 4 insertions(+), 4 deletions(-)
+--- show exit=0
+=== push 2026-12-02T03:25:13.6222071+09:00
+git : To github.com:kazukun0721/race-lab.git
+発生場所 C:\keiba-ai\experiments\display-switch-prep\job_merge10.ps1:20 文字:15
++ ... ep 'push' { git -c safe.directory=C:/keiba-ai-wt-s10 -C $wt push git@ ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (To github.com:kazukun0721/race-lab.git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   51035bd..0006806  HEAD -> main
+--- push exit=0
+=== lsremote 2026-12-02T03:25:16.6096620+09:00
+0006806d56abba88e79728936c7d524345da72e5	refs/heads/main
+--- lsremote exit=0

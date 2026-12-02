@@ -1,0 +1,11 @@
+[     0.9s] store loaded: rows=1033576 B_cols=70
+[     0.9s] results6 final.columns=70 set_equal=True only_in_r6=[] only_in_lib7=[]
+[     1.5s] XB (1033576, 70) XD (1033576, 73)
+[     1.6s] favorite: {'races': 6662, 'top1_win_rate': 0.33803662563794656, 'top1_top3_rate': 0.6570099069348544, 'top1_win_return_rate': np.float64(0.7959171419993986)}
+[    10.5s] A-base B (2018-2023): trained+predicted (train rows=276221, test races=6662)
+[    31.9s] A-cand B-period (2004-2023 decay5): trained+predicted (train rows=941979, test races=6662)
+[    32.5s] A: base ll=0.21764 win=0.2941 | period ll=0.21657 win=0.2978 | adopted=True
+[    53.0s] Bperiod+damown: trained+predicted (train rows=941979, test races=6662)
+[    53.5s] B: base ll=0.21657 win=0.2978 | +damown ll=0.21666 win=0.2917 | adopted=False
+[    53.5s] DONE run8 final_candidate=B-period
+DONE run8

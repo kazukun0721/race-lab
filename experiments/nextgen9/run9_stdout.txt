@@ -1,0 +1,10 @@
+[     1.6s] store rows=1033576 XB (1033576, 70) XD (1033576, 80)
+[    25.7s] base B-period: trained+predicted (train rows=941979)
+[    52.5s] cand B-period+chokyo: trained+predicted (train rows=941979)
+[    52.6s] base ll=0.21657 win=0.2978 top3=0.6115 roi=0.8107
+[    52.6s] cand ll=0.21587 win=0.2987 top3=0.6130 roi=0.8234
+[    53.1s] adopted=True detail={'ll_total_diff': -0.0006997805099423771, 'll_diff_by_year': {'2024': -0.0008457978938364308, '2025': -0.00055605018342611}, 'win_top3_diff_pt_by_year': {'2024': {'win_pt': 0.18034265103696878, 'top3_pt': 0.06011421701231923}, '2025': {'win_pt': 0.0, 'top3_pt': 0.23988005997002126}}, 'bad_years': [], 'max_worsening_pt': 0.0, 'll_improves_both_years': True, 'reason': 'll improves; no win/top3 worsening in any year'}
+[    53.2s] subgroup low_career_half_le2: races=1158 ll 0.21359 -> 0.21333
+[    53.2s] subgroup layoff_half_ge180d: races=2 ll 0.14546 -> 0.13509
+[    53.2s] DONE run9
+DONE run9

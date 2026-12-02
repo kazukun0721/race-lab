@@ -1,0 +1,283 @@
+{
+  "final_cols": [
+    "b_starts",
+    "b_win_rate",
+    "b_top3_rate",
+    "b_avg_pct",
+    "b_last3_pct",
+    "b_last5_pct",
+    "b_days_since",
+    "b_last_dist",
+    "j_win_1y",
+    "j_top3_1y",
+    "j_starts_1y",
+    "j_course_win_1y",
+    "t_win_1y",
+    "t_top3_1y",
+    "t_starts_1y",
+    "sire_win_sb",
+    "sire_top3_sb",
+    "sire_starts_sb",
+    "dam_win_sb",
+    "dam_top3_sb",
+    "dam_starts_sb",
+    "h_course_win",
+    "h_course_top3",
+    "h_going_win",
+    "h_going_top3",
+    "dist_change",
+    "layoff_flag",
+    "style_early_pct",
+    "front_count",
+    "gate",
+    "field_size",
+    "carried",
+    "carried_delta",
+    "weight_change",
+    "age",
+    "sex_code",
+    "nige_count",
+    "solo_front",
+    "front_ratio",
+    "closer_pace",
+    "last_l3_pct",
+    "l3_pct_last5",
+    "last_pos_gain",
+    "last_unlucky",
+    "today_wet",
+    "h_wet_win",
+    "h_wet_top3",
+    "h_switch_win",
+    "h_switch_top3",
+    "sire_cond_win",
+    "sire_cond_top3",
+    "sire_cond_n",
+    "jh_starts",
+    "jh_win_rate",
+    "jh_top3_rate",
+    "jh_won_before",
+    "back_win_jockey",
+    "cls6_today",
+    "cls6_last",
+    "cls6_delta",
+    "max_win_cls6",
+    "won_ge_today",
+    "cls_drop",
+    "cls_rise",
+    "opp_win_last",
+    "opp_top3_last",
+    "opp_mw_last",
+    "bby_n_last",
+    "bby_win_last",
+    "opp_win_mean3"
+  ],
+  "new_cols": [
+    "cls6_today",
+    "cls6_last",
+    "cls6_delta",
+    "max_win_cls6",
+    "won_ge_today",
+    "cls_drop",
+    "cls_rise",
+    "opp_win_last",
+    "opp_top3_last",
+    "opp_mw_last",
+    "bby_n_last",
+    "bby_win_last",
+    "opp_win_mean3"
+  ],
+  "A_no_going": {
+    "horses_compared": 344,
+    "horses_missing_in_learning_rows": [
+      "2026112303030601#2"
+    ],
+    "total_cells": 24080,
+    "matched_cells": 21696,
+    "match_rate": 0.9009966777408638,
+    "mismatches_by_feature": {
+      "carried": {
+        "shadow_value_learn_nan": 0,
+        "shadow_nan_learn_value": 0,
+        "value_diff": 2
+      },
+      "carried_delta": {
+        "shadow_value_learn_nan": 0,
+        "shadow_nan_learn_value": 0,
+        "value_diff": 2
+      },
+      "h_going_top3": {
+        "shadow_value_learn_nan": 0,
+        "shadow_nan_learn_value": 271,
+        "value_diff": 0
+      },
+      "h_going_win": {
+        "shadow_value_learn_nan": 0,
+        "shadow_nan_learn_value": 271,
+        "value_diff": 0
+      },
+      "j_course_win_1y": {
+        "shadow_value_learn_nan": 0,
+        "shadow_nan_learn_value": 0,
+        "value_diff": 2
+      },
+      "j_starts_1y": {
+        "shadow_value_learn_nan": 0,
+        "shadow_nan_learn_value": 0,
+        "value_diff": 2
+      },
+      "j_top3_1y": {
+        "shadow_value_learn_nan": 0,
+        "shadow_nan_learn_value": 0,
+        "value_diff": 2
+      },
+      "j_win_1y": {
+        "shadow_value_learn_nan": 0,
+        "shadow_nan_learn_value": 0,
+        "value_diff": 2
+      },
+      "jh_starts": {
+        "shadow_value_learn_nan": 0,
+        "shadow_nan_learn_value": 0,
+        "value_diff": 1
+      },
+      "jh_top3_rate": {
+        "shadow_value_learn_nan": 1,
+        "shadow_nan_learn_value": 0,
+        "value_diff": 0
+      },
+      "jh_win_rate": {
+        "shadow_value_learn_nan": 1,
+        "shadow_nan_learn_value": 0,
+        "value_diff": 0
+      },
+      "sire_cond_n": {
+        "shadow_value_learn_nan": 0,
+        "shadow_nan_learn_value": 0,
+        "value_diff": 344
+      },
+      "sire_cond_top3": {
+        "shadow_value_learn_nan": 0,
+        "shadow_nan_learn_value": 344,
+        "value_diff": 0
+      },
+      "sire_cond_win": {
+        "shadow_value_learn_nan": 0,
+        "shadow_nan_learn_value": 344,
+        "value_diff": 0
+      },
+      "t_starts_1y": {
+        "shadow_value_learn_nan": 0,
+        "shadow_nan_learn_value": 0,
+        "value_diff": 50
+      },
+      "t_top3_1y": {
+        "shadow_value_learn_nan": 0,
+        "shadow_nan_learn_value": 43,
+        "value_diff": 7
+      },
+      "t_win_1y": {
+        "shadow_value_learn_nan": 0,
+        "shadow_nan_learn_value": 43,
+        "value_diff": 7
+      },
+      "today_wet": {
+        "shadow_value_learn_nan": 0,
+        "shadow_nan_learn_value": 344,
+        "value_diff": 0
+      },
+      "weight_change": {
+        "shadow_value_learn_nan": 0,
+        "shadow_nan_learn_value": 301,
+        "value_diff": 0
+      }
+    },
+    "new_feature_cells": 4472,
+    "new_feature_mismatches": 0,
+    "context_jockey_diff_entries": 2,
+    "context_trainer_diff_entries": 50,
+    "rows_with_any_mismatch": 344,
+    "rows_with_mismatch_and_ctx_diff": 52
+  },
+  "B_going_known": {
+    "horses_compared": 344,
+    "horses_missing_in_learning_rows": [
+      "2026112303030601#2"
+    ],
+    "total_cells": 24080,
+    "matched_cells": 23614,
+    "match_rate": 0.9806478405315615,
+    "mismatches_by_feature": {
+      "carried": {
+        "shadow_value_learn_nan": 0,
+        "shadow_nan_learn_value": 0,
+        "value_diff": 2
+      },
+      "carried_delta": {
+        "shadow_value_learn_nan": 0,
+        "shadow_nan_learn_value": 0,
+        "value_diff": 2
+      },
+      "j_course_win_1y": {
+        "shadow_value_learn_nan": 0,
+        "shadow_nan_learn_value": 0,
+        "value_diff": 2
+      },
+      "j_starts_1y": {
+        "shadow_value_learn_nan": 0,
+        "shadow_nan_learn_value": 0,
+        "value_diff": 2
+      },
+      "j_top3_1y": {
+        "shadow_value_learn_nan": 0,
+        "shadow_nan_learn_value": 0,
+        "value_diff": 2
+      },
+      "j_win_1y": {
+        "shadow_value_learn_nan": 0,
+        "shadow_nan_learn_value": 0,
+        "value_diff": 2
+      },
+      "jh_starts": {
+        "shadow_value_learn_nan": 0,
+        "shadow_nan_learn_value": 0,
+        "value_diff": 1
+      },
+      "jh_top3_rate": {
+        "shadow_value_learn_nan": 1,
+        "shadow_nan_learn_value": 0,
+        "value_diff": 0
+      },
+      "jh_win_rate": {
+        "shadow_value_learn_nan": 1,
+        "shadow_nan_learn_value": 0,
+        "value_diff": 0
+      },
+      "t_starts_1y": {
+        "shadow_value_learn_nan": 0,
+        "shadow_nan_learn_value": 0,
+        "value_diff": 50
+      },
+      "t_top3_1y": {
+        "shadow_value_learn_nan": 0,
+        "shadow_nan_learn_value": 43,
+        "value_diff": 7
+      },
+      "t_win_1y": {
+        "shadow_value_learn_nan": 0,
+        "shadow_nan_learn_value": 43,
+        "value_diff": 7
+      },
+      "weight_change": {
+        "shadow_value_learn_nan": 0,
+        "shadow_nan_learn_value": 301,
+        "value_diff": 0
+      }
+    },
+    "new_feature_cells": 4472,
+    "new_feature_mismatches": 0,
+    "context_jockey_diff_entries": 2,
+    "context_trainer_diff_entries": 50,
+    "rows_with_any_mismatch": 344,
+    "rows_with_mismatch_and_ctx_diff": 52
+  }
+}

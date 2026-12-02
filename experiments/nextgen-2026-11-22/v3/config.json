@@ -1,0 +1,1 @@
+{"train_end":2022,"validation_year":2023,"test_years":[2024,2025],"decay_candidates":[0.5,0.8],"distance_edges":[1200,1600,1800,2200],"min_samples":30,"prior_strength":30,"bootstrap_replicates":1000,"seed":42}

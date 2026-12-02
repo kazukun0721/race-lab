@@ -1,0 +1,170 @@
+{
+  "meta": {
+    "train_period": "2018-01-01..2023-12-31",
+    "test_period": "2024-01-01..2025-12-31",
+    "history_lookback_from": "2014-01-01",
+    "jump_races_excluded": true,
+    "train_races": 19973,
+    "test_races": 6662,
+    "train_entries": 276221,
+    "test_entries": 91597,
+    "lgb_params": {
+      "objective": "binary",
+      "metric": "binary_logloss",
+      "learning_rate": 0.05,
+      "num_leaves": 31,
+      "min_data_in_leaf": 50,
+      "feature_fraction": 0.9,
+      "bagging_fraction": 0.9,
+      "bagging_freq": 1,
+      "seed": 42,
+      "verbose": -1,
+      "num_threads": 4
+    },
+    "lgb_rounds": 400,
+    "elapsed_sec": 40.8786563873291
+  },
+  "A_favorite": {
+    "races": 6662,
+    "top1_win_rate": 0.33803662563794656,
+    "top1_top3_rate": 0.6570099069348544,
+    "top1_win_return_rate": 0.7959171419993986
+  },
+  "B_current8": {
+    "races": 6662,
+    "top1_win_rate": 0.22605824076853798,
+    "top1_top3_rate": 0.5133593515460823,
+    "top1_win_return_rate": 0.7410387271089753,
+    "ev_threshold": 1.2,
+    "ev_bets": 54316,
+    "ev_return_rate": 0.6669416010015468,
+    "logloss": 0.25502443272472647
+  },
+  "C_nextgen": {
+    "races": 6662,
+    "top1_win_rate": 0.2691383968778145,
+    "top1_top3_rate": 0.5708495947163014,
+    "top1_win_return_rate": 0.8023566496547586,
+    "ev_threshold": 1.2,
+    "ev_bets": 54213,
+    "ev_return_rate": 0.667577887222622,
+    "logloss": 0.2534911815901593
+  },
+  "C_importance_top15": [
+    {
+      "feature": "b_last3_pct",
+      "gain": 57308.948712825775
+    },
+    {
+      "feature": "b_last5_pct",
+      "gain": 36691.74380016327
+    },
+    {
+      "feature": "j_top3_1y",
+      "gain": 25780.86222934723
+    },
+    {
+      "feature": "b_top3_rate",
+      "gain": 11622.851370334625
+    },
+    {
+      "feature": "j_win_1y",
+      "gain": 11289.355387449265
+    },
+    {
+      "feature": "j_course_win_1y",
+      "gain": 10161.083649873734
+    },
+    {
+      "feature": "b_starts",
+      "gain": 9029.596179008484
+    },
+    {
+      "feature": "t_top3_1y",
+      "gain": 8607.824856042862
+    },
+    {
+      "feature": "style_early_pct",
+      "gain": 8069.169991016388
+    },
+    {
+      "feature": "sire_top3_sb",
+      "gain": 7659.5957317352295
+    },
+    {
+      "feature": "field_size",
+      "gain": 7449.708629846573
+    },
+    {
+      "feature": "b_days_since",
+      "gain": 7096.083248376846
+    },
+    {
+      "feature": "t_starts_1y",
+      "gain": 5754.964251279831
+    },
+    {
+      "feature": "b_win_rate",
+      "gain": 5599.7457048892975
+    },
+    {
+      "feature": "b_avg_pct",
+      "gain": 5577.985961198807
+    }
+  ],
+  "B_columns": [
+    "b_starts",
+    "b_win_rate",
+    "b_top3_rate",
+    "b_avg_pct",
+    "b_last3_pct",
+    "b_last5_pct",
+    "b_days_since",
+    "b_last_dist"
+  ],
+  "C_columns": [
+    "b_starts",
+    "b_win_rate",
+    "b_top3_rate",
+    "b_avg_pct",
+    "b_last3_pct",
+    "b_last5_pct",
+    "b_days_since",
+    "b_last_dist",
+    "j_win_1y",
+    "j_top3_1y",
+    "j_starts_1y",
+    "j_course_win_1y",
+    "t_win_1y",
+    "t_top3_1y",
+    "t_starts_1y",
+    "sire_win_sb",
+    "sire_top3_sb",
+    "sire_starts_sb",
+    "dam_win_sb",
+    "dam_top3_sb",
+    "dam_starts_sb",
+    "h_course_win",
+    "h_course_top3",
+    "h_going_win",
+    "h_going_top3",
+    "dist_change",
+    "layoff_flag",
+    "style_early_pct",
+    "front_count",
+    "gate",
+    "field_size",
+    "carried",
+    "carried_delta",
+    "weight_change",
+    "age",
+    "sex_code"
+  ],
+  "test_coverage": {
+    "sire_starts_pos_rate": 0.9924451674181469,
+    "dam_starts_pos_rate": 0.9908621461401574,
+    "style_available_rate": 0.8920379488411192,
+    "b_history_rate": 0.8920379488411192,
+    "weight_change_available_rate": 0.8932388615347664
+  }
+}

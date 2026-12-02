@@ -1,0 +1,119 @@
+{
+ "pairs_train_2018_2023": {
+  "races": 19973,
+  "entries": 276221,
+  "pairs_unordered": 1849592,
+  "pairs_ordered": 3699184,
+  "mean_field": 13.83,
+  "max_field": 18
+ },
+ "pairs_test_2024_2025": {
+  "races": 6662,
+  "entries": 91597,
+  "pairs_unordered": 612073,
+  "pairs_ordered": 1224146,
+  "mean_field": 13.75,
+  "max_field": 18
+ },
+ "pairs_2014_2025": {
+  "races": 39942,
+  "entries": 559942,
+  "pairs_unordered": 3794201,
+  "pairs_ordered": 7588402,
+  "mean_field": 14.02,
+  "max_field": 18
+ },
+ "era_2004_2013": {
+  "flat_races": 33206,
+  "race_days": 1063
+ },
+ "era_2000_2013": {
+  "flat_races": 46474,
+  "race_days": 1485
+ },
+ "era_2014_2026": {
+  "flat_races": 42971,
+  "race_days": 1403
+ },
+ "jt_2004_2013": {
+  "entries": 473634,
+  "jockey_pct": 100.0,
+  "trainer_pct": 100.0
+ },
+ "keys_2010": {
+  "races_sampled": 300,
+  "entries": 4516,
+  "pct": {
+   "time": 100.0,
+   "margin": 93.38,
+   "l3f": 100.0,
+   "pci": 100.0,
+   "ave3f": 100.0
+  }
+ },
+ "keys_2020": {
+  "races_sampled": 300,
+  "entries": 4182,
+  "pct": {
+   "time": 100.0,
+   "margin": 92.83,
+   "l3f": 100.0,
+   "pci": 99.98,
+   "ave3f": 100.0
+  }
+ },
+ "race_rawjson_keys_sample": [
+  "R",
+  "クラスコード",
+  "トラックコード(JV)",
+  "レースID(新)",
+  "レースID(旧)",
+  "レースPCI",
+  "レース名",
+  "場所",
+  "天候",
+  "年",
+  "日",
+  "日付S",
+  "月",
+  "略レース名",
+  "競走記号コード",
+  "芝・ダート",
+  "距離",
+  "重量コード",
+  "頭数",
+  "馬場状態"
+ ],
+ "dc_pedigree_rows": 215986,
+ "dc_horses_rows": 215986,
+ "ped_2004": {
+  "distinct_horses": 9887,
+  "in_pedigree_pct": 100.0,
+  "sire_nonnull_pct_of_covered": 99.83,
+  "damsire_nonnull_pct_of_covered": 99.83
+ },
+ "ped_2008": {
+  "distinct_horses": 10761,
+  "in_pedigree_pct": 100.0,
+  "sire_nonnull_pct_of_covered": 99.88,
+  "damsire_nonnull_pct_of_covered": 99.88
+ },
+ "ped_2013": {
+  "distinct_horses": 10844,
+  "in_pedigree_pct": 100.0,
+  "sire_nonnull_pct_of_covered": 99.94,
+  "damsire_nonnull_pct_of_covered": 99.94
+ },
+ "ped_2004_2013": {
+  "distinct_horses": 51786,
+  "in_pedigree_pct": 100.0,
+  "sire_nonnull_pct_of_covered": 99.8,
+  "damsire_nonnull_pct_of_covered": 99.8
+ },
+ "ped_2018_2023": {
+  "distinct_horses": 35207,
+  "in_pedigree_pct": 100.0,
+  "sire_nonnull_pct_of_covered": 99.95,
+  "damsire_nonnull_pct_of_covered": 99.95
+ }
+}

@@ -1,0 +1,15 @@
+== finish_position distribution 2024 (top 25):
+[(1, 3460), (3, 3456), (4, 3455), (2, 3455), (5, 3450), (6, 3444), (7, 3424), (8, 3334), (9, 3221), (10, 3048), (11, 2817), (12, 2546), (13, 2269), (14, 2013), (15, 1644), (16, 1217), (0, 429), (17, 294), (18, 205)]
+== entries per race 2024: min/max/avg:
+(5, 18, 13.659814707585408)
+== declared_horses vs entries count mismatch races 2024:
+(0,)
+== sample n=20000 abnormal codes: [('0', 19824), ('4', 97), ('3', 44), ('1', 35)]
+== sex values: [('牡', 10709), ('牝', 8341), ('セ', 950)]
+== weight-change kinds: [('num', 14661), ('empty', 2788), ('zero', 2551)]
+== corner1 present 8358/20000, any corner 20000/20000
+== pedigree coverage for horses in links 2018-2025:
+skip
+== distinct horses racing 2018-2025 and pedigree coverage:
+(45345, 45315, 45315)
+== breeding_horses sample: [('1100000010', 'クラツクマンナン', '1919'), ('1100000020', 'ポリグノータス', '1916'), ('1100000030', 'ピユアークリスタル', '1902')]

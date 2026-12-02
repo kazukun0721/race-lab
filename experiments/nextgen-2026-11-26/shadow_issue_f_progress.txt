@@ -1,0 +1,421 @@
+[     0.0s] loading pedigree + DC grade map ...
+[     0.3s] pedigree rows: 215986, DC races: 140469
+[     0.3s] loading archive races/entries 2014..2026-11-23 (flat only) ...
+[     0.5s] flat races 2014..2026-11-23: 42971
+[     8.3s] entries loaded: 605689
+[     8.8s] entries with last-3F rank: 601619
+[     8.9s] race days: 1403
+[     8.9s] shadow_issue: manifest=C:\keiba-ai\experiments\weekend-load\manifest-20261123.json races=24 dates=['2026-11-23'] train_before=2026-11-21 going_map=0 races
+[     8.9s] building features day by day ...
+[     8.9s] day 0/1403 rows=0
+[     9.2s] day 100/1403 rows=0
+[     9.5s] day 200/1403 rows=0
+[     9.9s] day 300/1403 rows=0
+[    10.2s] day 400/1403 rows=0
+[    12.7s] day 500/1403 rows=27566
+[    16.2s] day 600/1403 rows=69251
+[    19.9s] day 700/1403 rows=111028
+[    23.7s] day 800/1403 rows=154309
+[    27.1s] day 900/1403 rows=196758
+[    30.9s] day 1000/1403 rows=239114
+[    34.8s] day 1100/1403 rows=281980
+[    38.1s] day 1200/1403 rows=324160
+[    42.3s] day 1300/1403 rows=367137
+[    45.5s] day 1400/1403 rows=408508
+[    45.5s] feature rows total: 408508
+[    45.5s] target rows: 345 (jump races skipped: 1)
+[    57.0s] WROTE C:\keiba-ai\experiments\nextgen-2026-11-26\shadow_pred_20261123_f_a.json
+[    57.0s] WROTE C:\keiba-ai\experiments\nextgen-2026-11-26\shadow_feat_20261123_f_a.json
+[     0.0s] loading pedigree + DC grade map ...
+[     0.4s] pedigree rows: 215986, DC races: 140469
+[     0.4s] loading archive races/entries 2014..2026-11-23 (flat only) ...
+[     0.6s] flat races 2014..2026-11-23: 42971
+[     8.5s] entries loaded: 605689
+[     9.0s] entries with last-3F rank: 601619
+[     9.1s] race days: 1403
+[     9.1s] shadow_issue: manifest=C:\keiba-ai\experiments\weekend-load\manifest-20261123.json races=24 dates=['2026-11-23'] train_before=2026-11-21 going_map=24 races
+[     9.1s] building features day by day ...
+[     9.1s] day 0/1403 rows=0
+[     9.4s] day 100/1403 rows=0
+[     9.7s] day 200/1403 rows=0
+[    10.2s] day 300/1403 rows=0
+[    10.5s] day 400/1403 rows=0
+[    12.9s] day 500/1403 rows=27566
+[    16.5s] day 600/1403 rows=69251
+[    20.1s] day 700/1403 rows=111028
+[    23.9s] day 800/1403 rows=154309
+[    27.3s] day 900/1403 rows=196758
+[    31.1s] day 1000/1403 rows=239114
+[    35.0s] day 1100/1403 rows=281980
+[    38.4s] day 1200/1403 rows=324160
+[    42.6s] day 1300/1403 rows=367137
+[    46.0s] day 1400/1403 rows=408508
+[    46.0s] feature rows total: 408508
+[    46.0s] target rows: 345 (jump races skipped: 1)
+[    59.0s] WROTE C:\keiba-ai\experiments\nextgen-2026-11-26\shadow_pred_20261123_f_b.json
+[    59.0s] WROTE C:\keiba-ai\experiments\nextgen-2026-11-26\shadow_feat_20261123_f_b.json
+[     0.0s] loading pedigree + DC grade map ...
+[     0.4s] pedigree rows: 215986, DC races: 140469
+[     0.4s] loading archive races/entries 2014..2026-11-23 (flat only) ...
+[     0.8s] flat races 2014..2026-11-23: 42971
+[     0.0s] loading pedigree + DC grade map ...
+[     0.4s] pedigree rows: 215986, DC races: 140469
+[     0.4s] loading archive races/entries 2014..2026-11-23 (flat only) ...
+[     0.7s] flat races 2014..2026-11-23: 42971
+[     0.0s] loading pedigree + DC grade map ...
+[     0.3s] pedigree rows: 215986, DC races: 140469
+[     0.3s] loading archive races/entries 2014..2026-11-23 (flat only) ...
+[     0.7s] flat races 2014..2026-11-23: 42971
+[     9.9s] entries loaded: 605689
+[    10.5s] entries with last-3F rank: 601619
+[    10.5s] race days: 1403
+[    10.5s] shadow_issue6: manifest=C:\keiba-ai\experiments\weekend-load\manifest-20261123.json races=24 dates=['2026-11-23'] train_before=2026-11-21 going_map=0 races
+[    10.5s] building features day by day ...
+[     0.0s] loading pedigree + DC grade map ...
+[     0.4s] pedigree rows: 215986, DC races: 140469
+[     0.4s] loading archive races/entries 2014..2026-11-23 (flat only) ...
+[     0.8s] flat races 2014..2026-11-23: 42971
+[     9.9s] entries loaded: 605689
+[    10.4s] entries with last-3F rank: 601619
+[    10.4s] race days: 1403
+[    10.4s] shadow_issue6: manifest=C:\keiba-ai\experiments\weekend-load\manifest-20261123.json races=24 dates=['2026-11-23'] train_before=2026-11-21 going_map=24 races
+[    10.4s] building features day by day ...
+[     0.0s] loading pedigree + DC grade map ...
+[     0.3s] pedigree rows: 215986, DC races: 140469
+[     0.3s] loading archive races/entries 2014..2026-11-23 (flat only) ...
+[     0.7s] flat races 2014..2026-11-23: 42971
+[    10.7s] entries loaded: 605689
+[    11.2s] entries with last-3F rank: 601619
+[    11.2s] race days: 1403
+[    11.2s] shadow_issue6: manifest=C:\keiba-ai\experiments\weekend-load\manifest-20261123.json races=24 dates=['2026-11-23'] train_before=2026-11-21 going_map=0 races
+[    11.2s] building features day by day ...
+[    11.2s] day 0/1403 rows=0
+[    12.9s] day 100/1403 rows=0
+[    15.1s] day 200/1403 rows=0
+[    17.5s] day 300/1403 rows=0
+[    20.1s] day 400/1403 rows=0
+[    25.6s] day 500/1403 rows=27566
+[    32.3s] day 600/1403 rows=69251
+[    39.2s] day 700/1403 rows=111028
+[    46.6s] day 800/1403 rows=154309
+[    53.5s] day 900/1403 rows=196758
+[    61.3s] day 1000/1403 rows=239114
+[    68.4s] day 1100/1403 rows=281980
+[    77.0s] day 1200/1403 rows=324160
+[    84.1s] day 1300/1403 rows=367137
+[    91.0s] day 1400/1403 rows=408508
+[    91.0s] feature rows total: 408508
+[    91.0s] target rows: 345 (jump races skipped: 1)
+[     0.0s] loading pedigree + DC grade map ...
+[     0.3s] pedigree rows: 215986, DC races: 140469
+[     0.3s] loading archive races/entries 2014..2026-11-23 (flat only) ...
+[     0.6s] flat races 2014..2026-11-23: 42971
+[     9.6s] entries loaded: 605689
+[    10.1s] entries with last-3F rank: 601619
+[    10.2s] race days: 1403
+[    10.2s] shadow_issue6: manifest=C:\keiba-ai\experiments\weekend-load\manifest-20261123.json races=24 dates=['2026-11-23'] train_before=2026-11-21 going_map=24 races
+[    10.2s] building features day by day ...
+[    10.2s] day 0/1403 rows=0
+[    11.8s] day 100/1403 rows=0
+[    14.1s] day 200/1403 rows=0
+[    16.5s] day 300/1403 rows=0
+[    19.1s] day 400/1403 rows=0
+[    25.1s] day 500/1403 rows=27566
+[    32.2s] day 600/1403 rows=69251
+[    39.1s] day 700/1403 rows=111028
+[     0.0s] loading pedigree + DC grade map ...
+[     0.4s] pedigree rows: 215986, DC races: 140469
+[     0.4s] loading archive races/entries 2014..2026-11-23 (flat only) ...
+[     0.8s] flat races 2014..2026-11-23: 42971
+[    46.9s] day 800/1403 rows=154309
+[    54.0s] day 900/1403 rows=196758
+[    10.4s] entries loaded: 605689
+[    11.1s] entries with last-3F rank: 601619
+[    11.1s] race days: 1403
+[    11.1s] shadow_issue6: manifest=C:\keiba-ai\experiments\weekend-load\manifest-20261123.json races=24 dates=['2026-11-23'] train_before=2026-11-21 going_map=0 races
+[    11.1s] building features day by day ...
+[    11.1s] day 0/1403 rows=0
+[    12.8s] day 100/1403 rows=0
+[    15.0s] day 200/1403 rows=0
+[    17.3s] day 300/1403 rows=0
+[    61.7s] day 1000/1403 rows=239114
+[    20.0s] day 400/1403 rows=0
+[    69.0s] day 1100/1403 rows=281980
+[    25.8s] day 500/1403 rows=27566
+[    33.9s] day 600/1403 rows=69251
+[    78.1s] day 1200/1403 rows=324160
+[    85.7s] day 1300/1403 rows=367137
+[    41.5s] day 700/1403 rows=111028
+[    92.9s] day 1400/1403 rows=408508
+[    92.9s] feature rows total: 408508
+[    92.9s] target rows: 345 (jump races skipped: 1)
+[    49.3s] day 800/1403 rows=154309
+[    57.1s] day 900/1403 rows=196758
+[    65.5s] day 1000/1403 rows=239114
+[    73.1s] day 1100/1403 rows=281980
+[    81.6s] day 1200/1403 rows=324160
+[    89.2s] day 1300/1403 rows=367137
+[    96.9s] day 1400/1403 rows=408508
+[    97.0s] feature rows total: 408508
+[    97.0s] target rows: 345 (jump races skipped: 1)
+[    97.0s] final config: kind=rank cols=70 rounds=400 seeds=[42]
+[   114.6s] WROTE C:\keiba-ai\experiments\nextgen-2026-11-26\shadow_pred_20261123_s6_a.json
+[   114.6s] WROTE C:\keiba-ai\experiments\nextgen-2026-11-26\shadow_feat_20261123_s6_a.json
+[     0.0s] loading pedigree + DC grade map ...
+[     0.4s] pedigree rows: 215986, DC races: 140469
+[     0.4s] loading archive races/entries 2014..2026-11-23 (flat only) ...
+[     0.8s] flat races 2014..2026-11-23: 42971
+[    11.4s] entries loaded: 605689
+[    11.9s] entries with last-3F rank: 601619
+[    12.0s] race days: 1403
+[    12.0s] shadow_issue6: manifest=C:\keiba-ai\experiments\weekend-load\manifest-20261123.json races=24 dates=['2026-11-23'] train_before=2026-11-21 going_map=24 races
+[    12.0s] building features day by day ...
+[    12.0s] day 0/1403 rows=0
+[    13.7s] day 100/1403 rows=0
+[    15.8s] day 200/1403 rows=0
+[    18.5s] day 300/1403 rows=0
+[    21.0s] day 400/1403 rows=0
+[    26.9s] day 500/1403 rows=27566
+[    34.0s] day 600/1403 rows=69251
+[    41.5s] day 700/1403 rows=111028
+[    49.4s] day 800/1403 rows=154309
+[    56.6s] day 900/1403 rows=196758
+[    64.6s] day 1000/1403 rows=239114
+[    71.7s] day 1100/1403 rows=281980
+[    79.6s] day 1200/1403 rows=324160
+[    87.2s] day 1300/1403 rows=367137
+[    94.0s] day 1400/1403 rows=408508
+[    94.1s] feature rows total: 408508
+[    94.1s] target rows: 345 (jump races skipped: 1)
+[    94.1s] final config: kind=rank cols=70 rounds=400 seeds=[42]
+[   110.6s] WROTE C:\keiba-ai\experiments\nextgen-2026-11-26\shadow_pred_20261123_s6_b.json
+[   110.7s] WROTE C:\keiba-ai\experiments\nextgen-2026-11-26\shadow_feat_20261123_s6_b.json
+[     0.0s] loading pedigree + DC grade map ...
+[     0.2s] pedigree rows: 215986, DC races: 140469
+[     0.2s] loading archive races/entries 2014..2026-11-23 (flat only) ...
+[     0.4s] flat races 2014..2026-11-23: 42971
+[     8.0s] entries loaded: 605689
+[     8.5s] entries with last-3F rank: 601619
+[     8.5s] race days: 1403
+[     8.5s] shadow_issue: manifest=C:\keiba-ai\experiments\weekend-load\manifest-jv-20261129.json races=24 dates=['2026-11-29'] train_before=2026-11-28 going_map=0 races
+[     8.5s] building features day by day ...
+[     8.5s] day 0/1403 rows=0
+[     8.8s] day 100/1403 rows=0
+[     9.0s] day 200/1403 rows=0
+[     9.3s] day 300/1403 rows=0
+[     9.5s] day 400/1403 rows=0
+[    11.5s] day 500/1403 rows=27566
+[    14.3s] day 600/1403 rows=69251
+[    17.2s] day 700/1403 rows=111028
+[    20.2s] day 800/1403 rows=154309
+[    22.9s] day 900/1403 rows=196758
+[    26.0s] day 1000/1403 rows=239114
+[    29.2s] day 1100/1403 rows=281980
+[    31.8s] day 1200/1403 rows=324160
+[    35.1s] day 1300/1403 rows=367137
+[    37.7s] day 1400/1403 rows=408825
+[    37.7s] feature rows total: 409500
+[    37.7s] DE load error for 20261129: ValueError('RA: bad framing at 0')
+[    37.7s] target rows: 318 (jump races skipped: 1)
+[    47.8s] WROTE C:\keiba-ai\experiments\nextgen-2026-11-26\shadow_pred_20261129_f_a.json
+[    47.8s] WROTE C:\keiba-ai\experiments\nextgen-2026-11-26\shadow_feat_20261129_f_a.json
+[     0.0s] loading pedigree + DC grade map ...
+[     0.2s] pedigree rows: 215986, DC races: 140469
+[     0.2s] loading archive races/entries 2014..2026-11-23 (flat only) ...
+[     0.5s] flat races 2014..2026-11-23: 42971
+[     8.1s] entries loaded: 605689
+[     8.5s] entries with last-3F rank: 601619
+[     8.6s] race days: 1403
+[     8.6s] shadow_issue6: manifest=C:\keiba-ai\experiments\weekend-load\manifest-jv-20261129.json races=24 dates=['2026-11-29'] train_before=2026-11-28 going_map=0 races
+[     8.6s] building features day by day ...
+[     8.6s] day 0/1403 rows=0
+[     9.8s] day 100/1403 rows=0
+[    11.4s] day 200/1403 rows=0
+[    13.3s] day 300/1403 rows=0
+[    15.3s] day 400/1403 rows=0
+[    19.6s] day 500/1403 rows=27566
+[    24.8s] day 600/1403 rows=69251
+[    30.2s] day 700/1403 rows=111028
+[    36.0s] day 800/1403 rows=154309
+[    41.2s] day 900/1403 rows=196758
+[    46.9s] day 1000/1403 rows=239114
+[    52.2s] day 1100/1403 rows=281980
+[    58.0s] day 1200/1403 rows=324160
+[    63.2s] day 1300/1403 rows=367137
+[    68.4s] day 1400/1403 rows=408825
+[    68.5s] feature rows total: 409500
+[    68.5s] DE load error for 20261129: ValueError('RA: bad framing at 0')
+[    68.5s] target rows: 318 (jump races skipped: 1)
+[    68.5s] final config: kind=rank cols=70 rounds=400 seeds=[42]
+[    82.0s] WROTE C:\keiba-ai\experiments\nextgen-2026-11-26\shadow_pred_20261129_s6_a.json
+[    82.0s] WROTE C:\keiba-ai\experiments\nextgen-2026-11-26\shadow_feat_20261129_s6_a.json
+[     0.0s] loading pedigree + DC grade map ...
+[     0.3s] pedigree rows: 215986, DC races: 140469
+[     0.3s] loading archive races/entries 2014..2026-11-23 (flat only) ...
+[     0.6s] flat races 2014..2026-11-23: 42971
+[     9.7s] entries loaded: 605689
+[    10.1s] entries with last-3F rank: 601619
+[    10.2s] race days: 1403
+[     0.0s] loading pedigree + DC grade map ...
+[     0.3s] pedigree rows: 215986, DC races: 140469
+[     0.3s] loading archive races/entries 2014..2026-11-23 (flat only) ...
+[     0.6s] flat races 2014..2026-11-23: 42971
+[     8.3s] entries loaded: 605689
+[     8.8s] entries with last-3F rank: 601619
+[     8.8s] race days: 1403
+[     8.8s] issue_production_s6: manifest=C:\keiba-ai\experiments\weekend-load\manifest-jv-20261129.json races=24 dates=['2026-11-29'] train_before=2026-11-28 going_map=0 races
+[     8.8s] building features day by day ...
+[     8.8s] day 0/1403 rows=0
+[    10.2s] day 100/1403 rows=0
+[    11.8s] day 200/1403 rows=0
+[    13.8s] day 300/1403 rows=0
+[    15.8s] day 400/1403 rows=0
+[    20.4s] day 500/1403 rows=27566
+[    26.0s] day 600/1403 rows=69251
+[    31.9s] day 700/1403 rows=111028
+[    38.2s] day 800/1403 rows=154309
+[    43.7s] day 900/1403 rows=196758
+[    49.8s] day 1000/1403 rows=239114
+[    55.5s] day 1100/1403 rows=281980
+[    61.7s] day 1200/1403 rows=324160
+[    67.3s] day 1300/1403 rows=367137
+[    73.2s] day 1400/1403 rows=408825
+[    73.3s] feature rows total: 409500
+[    73.3s] DE load error for 20261129: ValueError('RA: bad framing at 0')
+[    73.3s] target rows: 318 (jump races skipped: 1)
+[    73.3s] final config: kind=rank cols=70 rounds=400 seeds=[42]
+[     0.0s] loading pedigree + DC grade map ...
+[     0.3s] pedigree rows: 215986, DC races: 140469
+[     0.3s] loading archive races/entries 2014..2026-11-23 (flat only) ...
+[     0.6s] flat races 2014..2026-11-23: 42971
+[    10.8s] entries loaded: 605689
+[    11.3s] entries with last-3F rank: 601619
+[    11.3s] race days: 1403
+[    11.3s] issue_production_s6: manifest=C:\keiba-ai\experiments\weekend-load\manifest-prod-20261121.json races=24 dates=['2026-11-21'] train_before=2026-11-20 going_map=0 races
+[    11.3s] building features day by day ...
+[    11.3s] day 0/1403 rows=0
+[    12.7s] day 100/1403 rows=0
+[    14.2s] day 200/1403 rows=0
+[    16.2s] day 300/1403 rows=0
+[    18.2s] day 400/1403 rows=0
+[    22.6s] day 500/1403 rows=27566
+[    27.7s] day 600/1403 rows=69251
+[    33.2s] day 700/1403 rows=111028
+[    39.1s] day 800/1403 rows=154309
+[    44.4s] day 900/1403 rows=196758
+[    50.2s] day 1000/1403 rows=239114
+[    55.4s] day 1100/1403 rows=281980
+[    61.8s] day 1200/1403 rows=324160
+[    67.1s] day 1300/1403 rows=367137
+[    72.2s] feature rows total: 408508
+[    72.2s] target rows: 321 (jump races skipped: 2)
+[    72.2s] final config: kind=rank cols=70 rounds=400 seeds=[42]
+[     0.0s] loading pedigree + DC grade map ...
+[     0.3s] pedigree rows: 215986, DC races: 140469
+[     0.3s] loading archive races/entries 2014..2026-11-23 (flat only) ...
+[     0.6s] flat races 2014..2026-11-23: 42971
+[     8.2s] entries loaded: 605689
+[     8.7s] entries with last-3F rank: 601619
+[     8.7s] race days: 1403
+[     8.7s] issue_production_s6: manifest=C:\keiba-ai\experiments\weekend-load\manifest-prod-20261122.json races=24 dates=['2026-11-22'] train_before=2026-11-21 going_map=0 races
+[     8.7s] building features day by day ...
+[     8.7s] day 0/1403 rows=0
+[    10.0s] day 100/1403 rows=0
+[    11.6s] day 200/1403 rows=0
+[    13.5s] day 300/1403 rows=0
+[    15.5s] day 400/1403 rows=0
+[    19.7s] day 500/1403 rows=27566
+[    24.9s] day 600/1403 rows=69251
+[    30.3s] day 700/1403 rows=111028
+[    36.0s] day 800/1403 rows=154309
+[    41.2s] day 900/1403 rows=196758
+[    47.0s] day 1000/1403 rows=239114
+[    52.3s] day 1100/1403 rows=281980
+[    58.2s] day 1200/1403 rows=324160
+[    63.4s] day 1300/1403 rows=367137
+[    68.5s] day 1400/1403 rows=408508
+[    68.5s] feature rows total: 408508
+[    68.5s] target rows: 334 (jump races skipped: 0)
+[    68.5s] final config: kind=rank cols=70 rounds=400 seeds=[42]
+[     0.0s] loading pedigree + DC grade map ...
+[     0.3s] pedigree rows: 215986, DC races: 140469
+[     0.3s] loading archive races/entries 2014..2026-11-23 (flat only) ...
+[     0.6s] flat races 2014..2026-11-23: 42971
+[     8.0s] entries loaded: 605689
+[     8.4s] entries with last-3F rank: 601619
+[     8.5s] race days: 1403
+[     8.5s] issue_production_s6: manifest=C:\keiba-ai\experiments\weekend-load\manifest-prod-20261123.json races=24 dates=['2026-11-23'] train_before=2026-11-22 going_map=0 races
+[     8.5s] building features day by day ...
+[     8.5s] day 0/1403 rows=0
+[     9.7s] day 100/1403 rows=0
+[    11.3s] day 200/1403 rows=0
+[    13.2s] day 300/1403 rows=0
+[    15.2s] day 400/1403 rows=0
+[    19.4s] day 500/1403 rows=27566
+[    24.5s] day 600/1403 rows=69251
+[    29.8s] day 700/1403 rows=111028
+[    35.5s] day 800/1403 rows=154309
+[    40.6s] day 900/1403 rows=196758
+[    46.3s] day 1000/1403 rows=239114
+[    51.5s] day 1100/1403 rows=281980
+[    57.3s] day 1200/1403 rows=324160
+[    62.5s] day 1300/1403 rows=367137
+[    67.6s] day 1400/1403 rows=408825
+[    67.6s] feature rows total: 408825
+[    67.7s] target rows: 345 (jump races skipped: 1)
+[    67.7s] final config: kind=rank cols=70 rounds=400 seeds=[42]
+[     0.0s] loading pedigree + DC grade map ...
+[     0.2s] pedigree rows: 215986, DC races: 140469
+[     0.3s] loading archive races/entries 2014..2026-11-23 (flat only) ...
+[     0.5s] flat races 2014..2026-11-23: 42971
+[     8.0s] entries loaded: 605689
+[     8.5s] entries with last-3F rank: 601619
+[     8.6s] race days: 1403
+[     8.6s] issue_production_s6: manifest=C:\keiba-ai\experiments\weekend-load\manifest-jv-20261128.json races=24 dates=['2026-11-28'] train_before=2026-11-27 going_map=0 races
+[     8.6s] building features day by day ...
+[     8.6s] day 0/1403 rows=0
+[     9.8s] day 100/1403 rows=0
+[    11.4s] day 200/1403 rows=0
+[    13.3s] day 300/1403 rows=0
+[    15.3s] day 400/1403 rows=0
+[    19.5s] day 500/1403 rows=27566
+[    24.5s] day 600/1403 rows=69251
+[    29.9s] day 700/1403 rows=111028
+[    35.5s] day 800/1403 rows=154309
+[    40.7s] day 900/1403 rows=196758
+[    46.3s] day 1000/1403 rows=239114
+[    51.5s] day 1100/1403 rows=281980
+[    57.3s] day 1200/1403 rows=324160
+[    62.4s] day 1300/1403 rows=367137
+[    67.5s] day 1400/1403 rows=408825
+[    67.6s] feature rows total: 409500
+[    67.6s] target rows: 331 (jump races skipped: 1)
+[    67.6s] final config: kind=rank cols=70 rounds=400 seeds=[42]
+[     0.0s] loading pedigree + DC grade map ...
+[     0.3s] pedigree rows: 215986, DC races: 140469
+[     0.3s] loading archive races/entries 2014..2026-11-23 (flat only) ...
+[     0.6s] flat races 2014..2026-11-23: 42971
+[     8.0s] entries loaded: 605689
+[     8.5s] entries with last-3F rank: 601619
+[     8.5s] race days: 1403
+[     8.5s] issue_production_s6: manifest=C:\keiba-ai\experiments\weekend-load\manifest-jv-20261130.json races=12 dates=['2026-11-30'] train_before=2026-11-29 going_map=0 races
+[     8.5s] building features day by day ...
+[     8.5s] day 0/1403 rows=0
+[     9.7s] day 100/1403 rows=0
+[    11.3s] day 200/1403 rows=0
+[    13.3s] day 300/1403 rows=0
+[    15.2s] day 400/1403 rows=0
+[    19.5s] day 500/1403 rows=27566
+[    24.7s] day 600/1403 rows=69251
+[    30.0s] day 700/1403 rows=111028
+[    35.7s] day 800/1403 rows=154309
+[    40.9s] day 900/1403 rows=196758
+[    46.6s] day 1000/1403 rows=239114
+[    51.9s] day 1100/1403 rows=281980
+[    57.7s] day 1200/1403 rows=324160
+[    62.9s] day 1300/1403 rows=367137
+[    68.0s] day 1400/1403 rows=408825
+[    68.1s] feature rows total: 409500
+[    68.1s] DE load error for 20261130: ValueError('RA: bad framing at 0')
+[    68.1s] target rows: 170 (jump races skipped: 1)
+[    68.1s] final config: kind=rank cols=70 rounds=400 seeds=[42]

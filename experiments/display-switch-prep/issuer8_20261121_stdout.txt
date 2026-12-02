@@ -1,0 +1,69 @@
+[     0.0s] loading pedigree + DC grade map ...
+[     0.3s] pedigree rows: 215986, DC races: 140469
+[     0.3s] loading archive races/entries 2000..2026-11-23 (flat only) ...
+[     1.0s] flat races 2000..2026-11-23: 89445
+[    18.4s] entries loaded: 1268346
+[    19.6s] entries with last-3F rank: 1259322
+[    19.6s] race days: 2888
+[    19.6s] issue_production_s8: manifest=C:\keiba-ai\experiments\weekend-load\manifest-prod-20261121.json races=24 dates=['2026-11-21'] train_before=2026-11-20 going_map=0 races
+[    19.6s] building features day by day ...
+[    19.6s] day 0/2888 rows=0
+[    21.2s] day 100/2888 rows=0
+[    23.1s] day 200/2888 rows=0
+[    25.3s] day 300/2888 rows=0
+[    27.7s] day 400/2888 rows=0
+[    33.8s] day 500/2888 rows=34415
+[    40.3s] day 600/2888 rows=78270
+[    46.3s] day 700/2888 rows=122021
+[    53.1s] day 800/2888 rows=166735
+[    59.7s] day 900/2888 rows=211151
+[    66.9s] day 1000/2888 rows=256783
+[    73.6s] day 1100/2888 rows=302390
+[    80.3s] day 1200/2888 rows=345609
+[    87.6s] day 1300/2888 rows=391891
+[    95.4s] day 1400/2888 rows=436251
+[   101.4s] day 1500/2888 rows=479654
+[   107.4s] day 1600/2888 rows=523038
+[   113.8s] day 1700/2888 rows=567857
+[   121.2s] day 1800/2888 rows=613090
+[   127.1s] day 1900/2888 rows=655685
+[   133.0s] day 2000/2888 rows=699753
+[   139.0s] day 2100/2888 rows=741928
+[   146.5s] day 2200/2888 rows=783454
+[   152.6s] day 2300/2888 rows=826561
+[   158.5s] day 2400/2888 rows=869190
+[   164.3s] day 2500/2888 rows=911905
+[   170.0s] day 2600/2888 rows=954612
+[   177.5s] day 2700/2888 rows=996483
+[   183.2s] day 2800/2888 rows=1038466
+[   189.3s] feature rows total: 1074266
+[   189.3s] target rows: 321 (jump races skipped: 2)
+[   189.3s] final config: kind=rank cols=70 rounds=400 seeds=[42]
+model_version=lightgbm-s8-bperiod-lambdarank-sha256:48d7607aca2133d8684af95e3cf43da6e817d144ce323cc1502b658767604afe
+2026112103030501 entries=15 top=#15 p=0.236
+2026112103030502 entries=16 top=#11 p=0.173
+2026112103030503 entries=15 top=#14 p=0.423
+2026112103030504 jump race: skipped (config B has no jump model)
+2026112103030505 jump race: skipped (config B has no jump model)
+2026112103030506 entries=15 top=#13 p=0.166
+2026112103030507 entries=16 top=#14 p=0.187
+2026112103030508 entries=16 top=#3 p=0.230
+2026112103030509 entries=16 top=#2 p=0.185
+2026112103030510 entries=16 top=#15 p=0.230
+2026112103030511 entries=16 top=#13 p=0.206
+2026112103030512 entries=16 top=#13 p=0.216
+2026112108050501 entries=15 top=#4 p=0.288
+2026112108050502 entries=13 top=#9 p=0.300
+2026112108050503 entries=18 top=#8 p=0.187
+2026112108050504 entries=12 top=#9 p=0.363
+2026112108050505 entries=16 top=#10 p=0.169
+2026112108050506 entries=7 top=#7 p=0.383
+2026112108050507 entries=16 top=#15 p=0.217
+2026112108050508 entries=15 top=#14 p=0.208
+2026112108050509 entries=8 top=#3 p=0.350
+2026112108050510 entries=15 top=#5 p=0.250
+2026112108050511 entries=16 top=#12 p=0.181
+2026112108050512 entries=13 top=#3 p=0.162
+races=22 predictions=321 -> C:\keiba-ai\experiments\display-switch-prep\preds-s8-20261121.sql
+parity json -> C:\keiba-ai\experiments\display-switch-prep\parity-s8-20261121.json
+ISSUE_S8 DONE

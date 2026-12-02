@@ -1,0 +1,38 @@
+[     0.0s] loading pedigree + DC grade map ...
+[     0.3s] pedigree rows: 215986, DC races: 140469
+[     0.3s] loading archive races/entries 2000-01-01..2025-12-31 (flat) ...
+[     0.9s] flat races: 86416
+[    21.0s] entries loaded: 1226401
+[    22.2s] entries with last-3F rank: 1217641
+[    22.3s] race days: 2788
+[    22.3s] building features day by day ...
+[    22.3s] day 0/2788 rows=0
+[    24.1s] day 100/2788 rows=0
+[    26.3s] day 200/2788 rows=0
+[    28.9s] day 300/2788 rows=0
+[    31.5s] day 400/2788 rows=0
+[    39.3s] day 500/2788 rows=34415
+[    48.5s] day 600/2788 rows=78270
+[    57.6s] day 700/2788 rows=122021
+[    67.2s] day 800/2788 rows=166735
+[    76.8s] day 900/2788 rows=211151
+[    86.0s] day 1000/2788 rows=256783
+[    96.3s] day 1100/2788 rows=302390
+[   105.8s] day 1200/2788 rows=345609
+[   116.6s] day 1300/2788 rows=391891
+[   125.9s] day 1400/2788 rows=436251
+[   134.8s] day 1500/2788 rows=479654
+[   145.1s] day 1600/2788 rows=523038
+[   154.4s] day 1700/2788 rows=567857
+[   163.9s] day 1800/2788 rows=613090
+[   174.7s] day 1900/2788 rows=655685
+[   184.1s] day 2000/2788 rows=699753
+[   192.8s] day 2100/2788 rows=741928
+[   201.5s] day 2200/2788 rows=783454
+[   210.4s] day 2300/2788 rows=826561
+[   221.2s] day 2400/2788 rows=869190
+[   230.1s] day 2500/2788 rows=911905
+[   239.1s] day 2600/2788 rows=954612
+[   247.8s] day 2700/2788 rows=996483
+[   255.5s] feature rows total: 1033576
+[   262.2s] WROTE rows7.npz + store7_meta.json

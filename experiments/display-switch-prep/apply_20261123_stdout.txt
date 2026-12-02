@@ -1,0 +1,6 @@
+parsed ai_predictions: 345 versions=['lightgbm-s6-lambdarank-sha256:ea06d1d400abf34a7dc496477005316242c6b73cd54b04cd3f4ea4402f5ad471']
+races in file: 23
+connected (credentials not shown)
+before: rows with this version for these races = 0
+after: 345 (file rows: 345)
+APPLY_OK

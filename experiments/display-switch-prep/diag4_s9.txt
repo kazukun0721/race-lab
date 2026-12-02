@@ -1,0 +1,4 @@
+validate pid 34516 alive=False
+=== validate feat stdout ===
+=== validate feat stderr tail ===
+DIAG4_DONE

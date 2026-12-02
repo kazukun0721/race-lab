@@ -1,0 +1,32 @@
+=== processes (python/powershell started today) ===
+28596 powershell.exe 12/02/2026 00:24:07 :: powershell  -NoProfile -ExecutionPolicy Bypass -File C:\race-lab-data-center\wait_race_chat_lease.ps1 -Inbox C:\race-lab-data-center\race-chat\inbox -Done C:\race-lab-data-center\race-chat\inbox\done -LeaseFile C:\race-lab-data-center\race-chat\state\inbox_lease.txt -Token rc-1796138644038512808-12592-26876 -BlockSecs 85 -Dry 0
+13880 powershell.exe 12/02/2026 00:24:08 :: powershell  -NoProfile -ExecutionPolicy Bypass -File C:\mugi-talk\wait_inbox_lease.ps1 -Inbox C:\mugi-talk\inbox -Done C:\mugi-talk\inbox\done -LeaseFile C:\mugi-talk\state\inbox_lease.txt -Token 1796138645531548029-12608-29422 -BlockSecs 85 -Dry 0
+45524 powershell.exe 12/02/2026 00:25:08 :: powershell  -NoProfile -ExecutionPolicy Bypass -File C:\keiba-ai\experiments\display-switch-prep\diag_s9.ps1
+12008 powershell.exe 12/02/2026 00:25:08 :: powershell  -NoProfile -Command "& 'E:\AI\krita-ai\server\venv\Scripts\python.exe' 'E:\AI\krita-ai\i2v-test3\submit_wan.py' 512 768 121 20 20251202 'video/i2v_wan22_test' 2>&1 | Tee-Object -FilePath 'E:\AI\krita-ai\i2v-test3\submit_wan.log' | Out-String -Width 300"
+=== s9 files in prep ===
+check_deploy_s9.py len=1021 mtime=12/02/2026 00:20:21
+check_parity_s9.py len=1672 mtime=12/02/2026 00:20:06
+check_parity_s9_prod.py len=2235 mtime=12/02/2026 00:20:10
+check_version_s9.py len=408 mtime=12/02/2026 00:20:38
+compile_check_s9.py len=888 mtime=12/02/2026 00:20:27
+diag_s9.ps1 len=1206 mtime=12/02/2026 00:25:05
+diag_s9.txt len=1213 mtime=12/02/2026 00:25:08
+dump_fm_s9.ps1 len=175 mtime=12/02/2026 00:19:09
+issue_production_s9.py len=13338 mtime=12/02/2026 00:19:54
+patch_frontend_s9.py len=1931 mtime=12/02/2026 00:20:17
+probe_git_s9.ps1 len=498 mtime=12/02/2026 00:18:57
+reason_s9.py len=13539 mtime=12/02/2026 00:19:58
+run_apply_s9.ps1 len=857 mtime=12/02/2026 00:21:22
+run_backfill_s9.ps1 len=1303 mtime=12/02/2026 00:21:26
+run_check_version_s9.ps1 len=608 mtime=12/02/2026 00:21:30
+run_verify_s9.ps1 len=949 mtime=12/02/2026 00:21:50
+verify_s9.py len=2948 mtime=12/02/2026 00:20:14
+zz_test_s9.ps1 len=8 mtime=12/02/2026 00:24:23
+=== status/stdout contents ===
+--- check_version_s9_status.txt exists=False
+--- check_version_s9_stdout.txt exists=False
+--- check_version_s9_stderr.txt exists=False
+--- validate9_feat_status.txt exists=False
+--- validate9_feat_stdout.txt exists=False
+--- validate9_feat_stderr.txt exists=False
+DIAG_DONE

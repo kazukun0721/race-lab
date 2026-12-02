@@ -1,0 +1,47 @@
+[     0.0s] loading pedigree + DC grade map ...
+[     0.3s] pedigree rows: 215986, DC races: 140469
+[     0.3s] loading archive races/entries 2000..2026-11-23 (flat only) ...
+[     0.9s] flat races 2000..2026-11-23: 89445
+[    16.4s] entries loaded: 1268346
+[    17.4s] entries with last-3F rank: 1259322
+[    17.4s] race days: 2888
+[shadow_issue10] shadow_issue10: manifest=C:\keiba-ai\experiments\weekend-load\manifest-jv-20261129.json races=24 dates=['2026-11-29'] train_before=2026-11-28 going_map=0 races
+[ck_events] parsed 12838911 events in 62.5s
+[ck_events] percentiles done (80.3s)
+[    99.3s] building features day by day ...
+[    99.3s] day 0/2888 rows=0
+[   100.6s] day 100/2888 rows=0
+[   102.2s] day 200/2888 rows=0
+[   104.2s] day 300/2888 rows=0
+[   106.2s] day 400/2888 rows=0
+[   111.1s] day 500/2888 rows=34415
+[   117.0s] day 600/2888 rows=78270
+[   122.5s] day 700/2888 rows=122021
+[   128.4s] day 800/2888 rows=166735
+[   134.5s] day 900/2888 rows=211151
+[   140.2s] day 1000/2888 rows=256783
+[   145.9s] day 1100/2888 rows=302390
+[   151.9s] day 1200/2888 rows=345609
+[   157.6s] day 1300/2888 rows=391891
+[   164.1s] day 1400/2888 rows=436251
+[   169.5s] day 1500/2888 rows=479654
+[   175.0s] day 1600/2888 rows=523038
+[   180.6s] day 1700/2888 rows=567857
+[   187.5s] day 1800/2888 rows=613090
+[   192.9s] day 1900/2888 rows=655685
+[   198.5s] day 2000/2888 rows=699753
+[   203.8s] day 2100/2888 rows=741928
+[   210.5s] day 2200/2888 rows=783454
+[   215.8s] day 2300/2888 rows=826561
+[   221.1s] day 2400/2888 rows=869190
+[   226.4s] day 2500/2888 rows=911905
+[   231.7s] day 2600/2888 rows=954612
+[   238.8s] day 2700/2888 rows=996483
+[   244.1s] day 2800/2888 rows=1038466
+[   248.7s] feature rows total: 1075258
+[shadow_issue10] chokyo features attached to 1075258 training rows
+[   262.3s] DE load error for 20261129: ValueError('RA: bad framing at 0')
+[shadow_issue10] target rows: 318 (jump races skipped: 1)
+[shadow_issue10] final config: kind=rank cols=80 rounds=400 seeds=[42, 7, 123, 2024, 555]
+[shadow_issue10] WROTE C:\keiba-ai\experiments\nextgen10\shadow_pred_20261129_s10_a.json
+SHADOW10 DONE

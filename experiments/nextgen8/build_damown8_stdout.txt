@@ -1,0 +1,14 @@
+[     0.0s] loading pedigree (dam_id + damsire_um_id) ...
+[     0.2s] pedigree rows: 215986
+[     0.2s] loading archive races/entries 2000..2025 (flat) ...
+[     5.9s] races: 86416, entry rows: 1226401
+[     5.9s] race days: 2788
+[    10.2s] feature keys: 1217668
+[    10.2s] aligning to phase-7 store rows ...
+[    12.8s] rows=1033576 missing=0 fin_mismatch=0
+[    12.9s] validate dam_win_sb: {'both_nan': 9326, 'one_nan_only': 0, 'max_abs_diff': 0.0, 'n_diff_gt_1e-9': 0, 'n_compared': 1024250}
+[    12.9s] validate dam_top3_sb: {'both_nan': 9326, 'one_nan_only': 0, 'max_abs_diff': 0.0, 'n_diff_gt_1e-9': 0, 'n_compared': 1024250}
+[    12.9s] validate dam_starts_sb: {'both_nan': 0, 'one_nan_only': 0, 'max_abs_diff': 0.0, 'n_diff_gt_1e-9': 0, 'n_compared': 1033576}
+[    12.9s] damown coverage: {'2024': {'rows': 45437, 'damown_n_gt0_rate': 0.8940951207165966, 'damown_nan_rate': 0.10590487928340339}, '2025': {'rows': 46160, 'damown_n_gt0_rate': 0.8907062391681109, 'damown_nan_rate': 0.10929376083188908}}
+[    13.0s] WROTE damown8.npz + damown8_check.json
+DONE build_damown8

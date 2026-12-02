@@ -1,0 +1,9 @@
+﻿2026-11-18 22:50:52 JVInit=0
+2026-11-18 22:50:52 JVOpen RACE setup option=3, from=20060101000000 (may download a large amount)
+2026-11-18 22:51:42 JVOpen=0 readCount=3669 downloadCount=3605 timestamp=20261116133224
+2026-11-18 22:51:42 JVStatus=0
+2026-11-18 22:51:42 Download status complete. Reading JV records.
+2026-11-18 22:51:46 JVRead EOF
+2026-11-18 22:51:46 Complete total=288
+2026-11-18 22:51:46 type=H1 count=288
+2026-11-18 22:51:46 JVClose=0

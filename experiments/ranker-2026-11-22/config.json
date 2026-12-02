@@ -1,0 +1,1 @@
+{"train_end":2022,"validation":2023,"test":[2024,2025],"seed":42,"threads":4,"bootstrap":1000,"max_iterations":600,"patience":45}

@@ -1,0 +1,5 @@
+=== check_version stdout (tail) ===
+=== check_version stderr (tail) ===
+=== validate feat stdout (tail) ===
+=== validate feat stderr (tail) ===
+DIAG2_DONE

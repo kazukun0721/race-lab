@@ -1,0 +1,29 @@
+[     0.0s] loading pedigree + DC grade map ...
+[     0.4s] pedigree rows: 215986, DC races: 140469
+[     0.4s] loading archive races/entries 2014..2026-11-23 (flat only) ...
+[     0.6s] flat races 2014..2026-11-23: 42971
+[     8.5s] entries loaded: 605689
+[     9.0s] entries with last-3F rank: 601619
+[     9.1s] race days: 1403
+[     9.1s] shadow_issue: manifest=C:\keiba-ai\experiments\weekend-load\manifest-20261123.json races=24 dates=['2026-11-23'] train_before=2026-11-21 going_map=24 races
+[     9.1s] building features day by day ...
+[     9.1s] day 0/1403 rows=0
+[     9.4s] day 100/1403 rows=0
+[     9.7s] day 200/1403 rows=0
+[    10.2s] day 300/1403 rows=0
+[    10.5s] day 400/1403 rows=0
+[    12.9s] day 500/1403 rows=27566
+[    16.5s] day 600/1403 rows=69251
+[    20.1s] day 700/1403 rows=111028
+[    23.9s] day 800/1403 rows=154309
+[    27.3s] day 900/1403 rows=196758
+[    31.1s] day 1000/1403 rows=239114
+[    35.0s] day 1100/1403 rows=281980
+[    38.4s] day 1200/1403 rows=324160
+[    42.6s] day 1300/1403 rows=367137
+[    46.0s] day 1400/1403 rows=408508
+[    46.0s] feature rows total: 408508
+[    46.0s] target rows: 345 (jump races skipped: 1)
+[    59.0s] WROTE C:\keiba-ai\experiments\nextgen-2026-11-26\shadow_pred_20261123_f_b.json
+[    59.0s] WROTE C:\keiba-ai\experiments\nextgen-2026-11-26\shadow_feat_20261123_f_b.json
+SHADOW DONE

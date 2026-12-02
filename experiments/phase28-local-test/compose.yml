@@ -1,0 +1,60 @@
+name: race-lab-phase28
+services:
+  db:
+    image: public.ecr.aws/supabase/postgres:17.12.0.000
+    environment:
+      POSTGRES_DB: postgres
+      POSTGRES_PASSWORD: ${PHASE28_DB_PASSWORD:?Phase 28 database password required}
+    volumes:
+      - db:/var/lib/postgresql/data
+      - ./db-roles.sql:/docker-entrypoint-initdb.d/init-scripts/99-phase28-roles.sql:ro
+      - ./supabase/migrations/20261123000100_fixture.sql:/phase28-fixture.sql:ro
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "supabase_admin", "-h", "127.0.0.1"]
+      interval: 3s
+      timeout: 3s
+      retries: 40
+  auth:
+    image: public.ecr.aws/supabase/gotrue:v2.198.0
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      GOTRUE_API_HOST: 0.0.0.0
+      GOTRUE_API_PORT: 9999
+      API_EXTERNAL_URL: http://127.0.0.1:38428/auth/v1
+      GOTRUE_SITE_URL: http://127.0.0.1:3042
+      GOTRUE_DB_DRIVER: postgres
+      GOTRUE_DB_DATABASE_URL: postgres://supabase_auth_admin:${PHASE28_DB_PASSWORD}@db:5432/postgres
+      GOTRUE_JWT_SECRET: ${PHASE28_JWT_SECRET:?Phase 28 JWT secret required}
+      GOTRUE_JWT_ADMIN_ROLES: service_role
+      GOTRUE_JWT_AUD: authenticated
+      GOTRUE_JWT_DEFAULT_GROUP_NAME: authenticated
+      GOTRUE_JWT_EXP: 3600
+      GOTRUE_DISABLE_SIGNUP: "true"
+      GOTRUE_EXTERNAL_EMAIL_ENABLED: "true"
+      GOTRUE_MAILER_AUTOCONFIRM: "true"
+  rest:
+    image: public.ecr.aws/supabase/postgrest:v16.5
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      PGRST_DB_URI: postgres://authenticator:${PHASE28_DB_PASSWORD}@db:5432/postgres
+      PGRST_DB_SCHEMAS: public
+      PGRST_DB_ANON_ROLE: anon
+      PGRST_JWT_SECRET: ${PHASE28_JWT_SECRET:?Phase 28 JWT secret required}
+  gateway:
+    image: public.ecr.aws/supabase/kong:2.8.1
+    depends_on: [auth, rest]
+    ports:
+      - "127.0.0.1:38428:8000"
+    environment:
+      KONG_DATABASE: "off"
+      KONG_DECLARATIVE_CONFIG: /etc/kong/phase28.yml
+      KONG_ADMIN_LISTEN: "off"
+      KONG_PLUGINS: cors
+    volumes:
+      - ./gateway.yml:/etc/kong/phase28.yml:ro
+volumes:
+  db:

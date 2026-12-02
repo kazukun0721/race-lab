@@ -19,3 +19,20 @@ out/
 
 # Local test data
 database/races.json
+
+# Phase 12 stage 2: experiments version control (2026-12-02)
+# Large binary data / model dumps stay on disk only
+experiments/**/*.npz
+experiments/**/*.sqlite
+experiments/**/*.sqlite3
+# Issue archives are disk-canonical, not for git
+experiments/issues/
+# Secret-name safeguards under experiments
+experiments/**/*.env
+experiments/make-key.ps1
+experiments/**/probe_env.py
+experiments/**/probe_env_out.txt
+experiments/**/diag_keys.py
+experiments/**/*secret*
+experiments/**/*credential*
+experiments/**/next-env.d.ts

@@ -1,0 +1,1103 @@
+{
+  "meta": {
+    "stage": 2,
+    "part1_protocol": "train 2018-2023, test 2024-2025 (same as stage 1)",
+    "part2_protocol": "train 2018-2022, calibration fit on 2023 only, test 2024-2025",
+    "history_lookback_from": "2014-01-01",
+    "jump_races_excluded": true,
+    "train_full_entries": 276221,
+    "train_cal_entries": 230318,
+    "cal_entries": 45903,
+    "test_entries": 91597,
+    "test_races": 6662,
+    "calibration_methods": {
+      "platt": "sklearn LogisticRegression on LightGBM score, per-race renormalised to sum 1",
+      "isotonic": "sklearn IsotonicRegression on LightGBM score, per-race renormalised to sum 1",
+      "temperature": "softmax(score / T), T minimises 2023 logloss"
+    },
+    "score_definition": "LightGBM predict() output (same as stage 1); uncalibrated probs = per-race softmax of scores",
+    "lgb_params": {
+      "objective": "binary",
+      "metric": "binary_logloss",
+      "learning_rate": 0.05,
+      "num_leaves": 31,
+      "min_data_in_leaf": 50,
+      "feature_fraction": 0.9,
+      "bagging_fraction": 0.9,
+      "bagging_freq": 1,
+      "seed": 42,
+      "verbose": -1,
+      "num_threads": 4
+    },
+    "lgb_rounds": 400,
+    "elapsed_sec": 53.98189735412598
+  },
+  "part1_year_breakdown": {
+    "overall": {
+      "A": {
+        "races": 6662,
+        "entries": 91597,
+        "top1_win_rate": 0.33803662563794656,
+        "top1_top3_rate": 0.6570099069348544,
+        "top1_win_return_rate": 0.7959171419993986,
+        "logloss": null,
+        "brier": null
+      },
+      "B": {
+        "races": 6662,
+        "entries": 91597,
+        "top1_win_rate": 0.22605824076853798,
+        "top1_top3_rate": 0.5133593515460823,
+        "top1_win_return_rate": 0.7410387271089753,
+        "logloss": 0.25502443272472647,
+        "brier": 0.06666974736594886
+      },
+      "C": {
+        "races": 6662,
+        "entries": 91597,
+        "top1_win_rate": 0.2691383968778145,
+        "top1_top3_rate": 0.5708495947163014,
+        "top1_win_return_rate": 0.8023566496547586,
+        "logloss": 0.2534911815901593,
+        "brier": 0.0664087413224227
+      }
+    },
+    "by_year": {
+      "2024": {
+        "A": {
+          "races": 3327,
+          "entries": 45437,
+          "top1_win_rate": 0.34595731890592124,
+          "top1_top3_rate": 0.6639615269011121,
+          "top1_win_return_rate": 0.8111211301472805,
+          "logloss": null,
+          "brier": null
+        },
+        "B": {
+          "races": 3327,
+          "entries": 45437,
+          "top1_win_rate": 0.23474601743312293,
+          "top1_top3_rate": 0.5193868349864743,
+          "top1_win_return_rate": 0.7892996693718063,
+          "logloss": 0.25628803605387834,
+          "brier": 0.06709492929455703
+        },
+        "C": {
+          "races": 3327,
+          "entries": 45437,
+          "top1_win_rate": 0.27712654042681095,
+          "top1_top3_rate": 0.5680793507664562,
+          "top1_win_return_rate": 0.842350465885182,
+          "logloss": 0.2546391532498055,
+          "brier": 0.06681395070862017
+        }
+      },
+      "2025": {
+        "A": {
+          "races": 3335,
+          "entries": 46160,
+          "top1_win_rate": 0.33013493253373316,
+          "top1_top3_rate": 0.6500749625187406,
+          "top1_win_return_rate": 0.7807496251874063,
+          "logloss": null,
+          "brier": null
+        },
+        "B": {
+          "races": 3335,
+          "entries": 46160,
+          "top1_win_rate": 0.21739130434782608,
+          "top1_top3_rate": 0.5073463268365818,
+          "top1_win_return_rate": 0.6928935532233886,
+          "logloss": 0.2537806211028136,
+          "brier": 0.06625122502430446
+        },
+        "C": {
+          "races": 3335,
+          "entries": 46160,
+          "top1_win_rate": 0.2611694152923538,
+          "top1_top3_rate": 0.5736131934032983,
+          "top1_win_return_rate": 0.7624587706146928,
+          "logloss": 0.25236119050916295,
+          "brier": 0.06600987869502724
+        }
+      }
+    }
+  },
+  "part2_calibration": {
+    "B": {
+      "uncal": {
+        "races": 6662,
+        "entries": 91597,
+        "top1_win_rate": 0.22305613929750825,
+        "top1_top3_rate": 0.5106574602221555,
+        "top1_win_return_rate": 0.7300660462323623,
+        "logloss": 0.2550748309283197,
+        "brier": 0.06667819924754027
+      },
+      "platt": {
+        "races": 6662,
+        "entries": 91597,
+        "top1_win_rate": 0.22305613929750825,
+        "top1_top3_rate": 0.5106574602221555,
+        "top1_win_return_rate": 0.7300660462323623,
+        "logloss": 0.23486625235516465,
+        "brier": 0.06329376150420689
+      },
+      "isotonic": {
+        "races": 6662,
+        "entries": 91597,
+        "top1_win_rate": 0.2215550885619934,
+        "top1_top3_rate": 0.5091564094866406,
+        "top1_win_return_rate": 0.7430351245872103,
+        "logloss": 0.23170377523102142,
+        "brier": 0.06300666280299917
+      },
+      "temperature": {
+        "races": 6662,
+        "entries": 91597,
+        "top1_win_rate": 0.22305613929750825,
+        "top1_top3_rate": 0.5106574602221555,
+        "top1_win_return_rate": 0.7300660462323623,
+        "logloss": 0.23440210442764983,
+        "brier": 0.06346159706918382
+      },
+      "temperature_T": 0.08664962772041493,
+      "platt_coef": 10.391777743443635,
+      "platt_intercept": -3.502624484211839,
+      "renorm_fallback_races": {
+        "platt": 0,
+        "isotonic": 0
+      },
+      "reliability": {
+        "uncal": [
+          {
+            "bin": "0.0-0.1",
+            "n": 83595,
+            "mean_pred": 0.06826999708870471,
+            "actual_win_rate": 0.06608050720736885,
+            "diff": 0.0021894898813358543
+          },
+          {
+            "bin": "0.1-0.2",
+            "n": 7940,
+            "mean_pred": 0.11864490030783784,
+            "actual_win_rate": 0.14219143576826196,
+            "diff": -0.023546535460424123
+          },
+          {
+            "bin": "0.2-0.3",
+            "n": 62,
+            "mean_pred": 0.2085336278306083,
+            "actual_win_rate": 0.3225806451612903,
+            "diff": -0.11404701733068201
+          },
+          {
+            "bin": "0.3-0.4",
+            "n": 0,
+            "mean_pred": null,
+            "actual_win_rate": null,
+            "diff": null
+          },
+          {
+            "bin": "0.4-0.5",
+            "n": 0,
+            "mean_pred": null,
+            "actual_win_rate": null,
+            "diff": null
+          },
+          {
+            "bin": "0.5-0.6",
+            "n": 0,
+            "mean_pred": null,
+            "actual_win_rate": null,
+            "diff": null
+          },
+          {
+            "bin": "0.6-0.7",
+            "n": 0,
+            "mean_pred": null,
+            "actual_win_rate": null,
+            "diff": null
+          },
+          {
+            "bin": "0.7-0.8",
+            "n": 0,
+            "mean_pred": null,
+            "actual_win_rate": null,
+            "diff": null
+          },
+          {
+            "bin": "0.8-0.9",
+            "n": 0,
+            "mean_pred": null,
+            "actual_win_rate": null,
+            "diff": null
+          },
+          {
+            "bin": "0.9-1.0",
+            "n": 0,
+            "mean_pred": null,
+            "actual_win_rate": null,
+            "diff": null
+          }
+        ],
+        "platt": [
+          {
+            "bin": "0.0-0.1",
+            "n": 74743,
+            "mean_pred": 0.05293196811977221,
+            "actual_win_rate": 0.04690740269991839,
+            "diff": 0.006024565419853821
+          },
+          {
+            "bin": "0.1-0.2",
+            "n": 13557,
+            "mean_pred": 0.13494106318229382,
+            "actual_win_rate": 0.16190897691229622,
+            "diff": -0.026967913730002402
+          },
+          {
+            "bin": "0.2-0.3",
+            "n": 2525,
+            "mean_pred": 0.2381756313876643,
+            "actual_win_rate": 0.26772277227722774,
+            "diff": -0.02954714088956345
+          },
+          {
+            "bin": "0.3-0.4",
+            "n": 637,
+            "mean_pred": 0.33720217316686807,
+            "actual_win_rate": 0.37205651491365777,
+            "diff": -0.0348543417467897
+          },
+          {
+            "bin": "0.4-0.5",
+            "n": 119,
+            "mean_pred": 0.4342775285643259,
+            "actual_win_rate": 0.42857142857142855,
+            "diff": 0.00570609999289734
+          },
+          {
+            "bin": "0.5-0.6",
+            "n": 16,
+            "mean_pred": 0.5274771125753946,
+            "actual_win_rate": 0.5,
+            "diff": 0.027477112575394647
+          },
+          {
+            "bin": "0.6-0.7",
+            "n": 0,
+            "mean_pred": null,
+            "actual_win_rate": null,
+            "diff": null
+          },
+          {
+            "bin": "0.7-0.8",
+            "n": 0,
+            "mean_pred": null,
+            "actual_win_rate": null,
+            "diff": null
+          },
+          {
+            "bin": "0.8-0.9",
+            "n": 0,
+            "mean_pred": null,
+            "actual_win_rate": null,
+            "diff": null
+          },
+          {
+            "bin": "0.9-1.0",
+            "n": 0,
+            "mean_pred": null,
+            "actual_win_rate": null,
+            "diff": null
+          }
+        ],
+        "isotonic": [
+          {
+            "bin": "0.0-0.1",
+            "n": 68810,
+            "mean_pred": 0.04460333277906522,
+            "actual_win_rate": 0.04153466065978782,
+            "diff": 0.003068672119277395
+          },
+          {
+            "bin": "0.1-0.2",
+            "n": 18800,
+            "mean_pred": 0.13680070202628405,
+            "actual_win_rate": 0.14297872340425533,
+            "diff": -0.006178021377971271
+          },
+          {
+            "bin": "0.2-0.3",
+            "n": 3312,
+            "mean_pred": 0.23583113872978873,
+            "actual_win_rate": 0.2629830917874396,
+            "diff": -0.02715195305765089
+          },
+          {
+            "bin": "0.3-0.4",
+            "n": 569,
+            "mean_pred": 0.33565555680537423,
+            "actual_win_rate": 0.35500878734622143,
+            "diff": -0.0193532305408472
+          },
+          {
+            "bin": "0.4-0.5",
+            "n": 80,
+            "mean_pred": 0.4362702424569804,
+            "actual_win_rate": 0.4625,
+            "diff": -0.02622975754301965
+          },
+          {
+            "bin": "0.5-0.6",
+            "n": 25,
+            "mean_pred": 0.5361772290296947,
+            "actual_win_rate": 0.64,
+            "diff": -0.10382277097030534
+          },
+          {
+            "bin": "0.6-0.7",
+            "n": 1,
+            "mean_pred": 0.6246799607634735,
+            "actual_win_rate": 1.0,
+            "diff": -0.37532003923652646
+          },
+          {
+            "bin": "0.7-0.8",
+            "n": 0,
+            "mean_pred": null,
+            "actual_win_rate": null,
+            "diff": null
+          },
+          {
+            "bin": "0.8-0.9",
+            "n": 0,
+            "mean_pred": null,
+            "actual_win_rate": null,
+            "diff": null
+          },
+          {
+            "bin": "0.9-1.0",
+            "n": 0,
+            "mean_pred": null,
+            "actual_win_rate": null,
+            "diff": null
+          }
+        ]
+      }
+    },
+    "C": {
+      "uncal": {
+        "races": 6662,
+        "entries": 91597,
+        "top1_win_rate": 0.26523566496547585,
+        "top1_top3_rate": 0.564244971480036,
+        "top1_win_return_rate": 0.7951365956169318,
+        "logloss": 0.2535544941787905,
+        "brier": 0.0664197038492234
+      },
+      "platt": {
+        "races": 6662,
+        "entries": 91597,
+        "top1_win_rate": 0.26523566496547585,
+        "top1_top3_rate": 0.564244971480036,
+        "top1_win_return_rate": 0.7951365956169318,
+        "logloss": 0.22880050078074865,
+        "brier": 0.06212154425854443
+      },
+      "isotonic": {
+        "races": 6662,
+        "entries": 91597,
+        "top1_win_rate": 0.2632842990093065,
+        "top1_top3_rate": 0.5646952867006905,
+        "top1_win_return_rate": 0.7846892824977482,
+        "logloss": 0.22365312607307017,
+        "brier": 0.06172631521557627
+      },
+      "temperature": {
+        "races": 6662,
+        "entries": 91597,
+        "top1_win_rate": 0.26523566496547585,
+        "top1_top3_rate": 0.564244971480036,
+        "top1_win_return_rate": 0.7951365956169318,
+        "logloss": 0.22943614676592894,
+        "brier": 0.0625887766971687
+      },
+      "temperature_T": 0.09961724605827198,
+      "platt_coef": 9.64858091256845,
+      "platt_intercept": -3.5131912487388424,
+      "renorm_fallback_races": {
+        "platt": 0,
+        "isotonic": 0
+      },
+      "reliability": {
+        "uncal": [
+          {
+            "bin": "0.0-0.1",
+            "n": 83680,
+            "mean_pred": 0.06820498742034747,
+            "actual_win_rate": 0.06479445506692161,
+            "diff": 0.003410532353425866
+          },
+          {
+            "bin": "0.1-0.2",
+            "n": 7846,
+            "mean_pred": 0.11971171905238064,
+            "actual_win_rate": 0.15549324496558756,
+            "diff": -0.03578152591320692
+          },
+          {
+            "bin": "0.2-0.3",
+            "n": 71,
+            "mean_pred": 0.2161761264837404,
+            "actual_win_rate": 0.43661971830985913,
+            "diff": -0.22044359182611872
+          },
+          {
+            "bin": "0.3-0.4",
+            "n": 0,
+            "mean_pred": null,
+            "actual_win_rate": null,
+            "diff": null
+          },
+          {
+            "bin": "0.4-0.5",
+            "n": 0,
+            "mean_pred": null,
+            "actual_win_rate": null,
+            "diff": null
+          },
+          {
+            "bin": "0.5-0.6",
+            "n": 0,
+            "mean_pred": null,
+            "actual_win_rate": null,
+            "diff": null
+          },
+          {
+            "bin": "0.6-0.7",
+            "n": 0,
+            "mean_pred": null,
+            "actual_win_rate": null,
+            "diff": null
+          },
+          {
+            "bin": "0.7-0.8",
+            "n": 0,
+            "mean_pred": null,
+            "actual_win_rate": null,
+            "diff": null
+          },
+          {
+            "bin": "0.8-0.9",
+            "n": 0,
+            "mean_pred": null,
+            "actual_win_rate": null,
+            "diff": null
+          },
+          {
+            "bin": "0.9-1.0",
+            "n": 0,
+            "mean_pred": null,
+            "actual_win_rate": null,
+            "diff": null
+          }
+        ],
+        "platt": [
+          {
+            "bin": "0.0-0.1",
+            "n": 75231,
+            "mean_pred": 0.049924639844986476,
+            "actual_win_rate": 0.043266738445587594,
+            "diff": 0.006657901399398883
+          },
+          {
+            "bin": "0.1-0.2",
+            "n": 11899,
+            "mean_pred": 0.13586565375228465,
+            "actual_win_rate": 0.17371207664509622,
+            "diff": -0.037846422892811565
+          },
+          {
+            "bin": "0.2-0.3",
+            "n": 2965,
+            "mean_pred": 0.24094326651717315,
+            "actual_win_rate": 0.26104553119730184,
+            "diff": -0.020102264680128684
+          },
+          {
+            "bin": "0.3-0.4",
+            "n": 1023,
+            "mean_pred": 0.34253265471626587,
+            "actual_win_rate": 0.3519061583577713,
+            "diff": -0.00937350364150541
+          },
+          {
+            "bin": "0.4-0.5",
+            "n": 362,
+            "mean_pred": 0.4406042656781578,
+            "actual_win_rate": 0.4171270718232044,
+            "diff": 0.023477193854953393
+          },
+          {
+            "bin": "0.5-0.6",
+            "n": 100,
+            "mean_pred": 0.5387903975665814,
+            "actual_win_rate": 0.55,
+            "diff": -0.01120960243341862
+          },
+          {
+            "bin": "0.6-0.7",
+            "n": 14,
+            "mean_pred": 0.6471786551299475,
+            "actual_win_rate": 0.7142857142857143,
+            "diff": -0.06710705915576676
+          },
+          {
+            "bin": "0.7-0.8",
+            "n": 3,
+            "mean_pred": 0.7360099070861136,
+            "actual_win_rate": 0.3333333333333333,
+            "diff": 0.40267657375278026
+          },
+          {
+            "bin": "0.8-0.9",
+            "n": 0,
+            "mean_pred": null,
+            "actual_win_rate": null,
+            "diff": null
+          },
+          {
+            "bin": "0.9-1.0",
+            "n": 0,
+            "mean_pred": null,
+            "actual_win_rate": null,
+            "diff": null
+          }
+        ],
+        "isotonic": [
+          {
+            "bin": "0.0-0.1",
+            "n": 67539,
+            "mean_pred": 0.039158645576614824,
+            "actual_win_rate": 0.03528331778676024,
+            "diff": 0.0038753277898545824
+          },
+          {
+            "bin": "0.1-0.2",
+            "n": 18352,
+            "mean_pred": 0.13670425191656185,
+            "actual_win_rate": 0.1453247602441151,
+            "diff": -0.008620508327553233
+          },
+          {
+            "bin": "0.2-0.3",
+            "n": 4537,
+            "mean_pred": 0.23941734062834297,
+            "actual_win_rate": 0.2594225258981706,
+            "diff": -0.02000518526982764
+          },
+          {
+            "bin": "0.3-0.4",
+            "n": 946,
+            "mean_pred": 0.3376659929908328,
+            "actual_win_rate": 0.3498942917547569,
+            "diff": -0.012228298763924117
+          },
+          {
+            "bin": "0.4-0.5",
+            "n": 176,
+            "mean_pred": 0.43586758847521084,
+            "actual_win_rate": 0.4943181818181818,
+            "diff": -0.05845059334297098
+          },
+          {
+            "bin": "0.5-0.6",
+            "n": 41,
+            "mean_pred": 0.5418280874182084,
+            "actual_win_rate": 0.5853658536585366,
+            "diff": -0.043537766240328124
+          },
+          {
+            "bin": "0.6-0.7",
+            "n": 6,
+            "mean_pred": 0.645275712060743,
+            "actual_win_rate": 0.6666666666666666,
+            "diff": -0.021390954605923662
+          },
+          {
+            "bin": "0.7-0.8",
+            "n": 0,
+            "mean_pred": null,
+            "actual_win_rate": null,
+            "diff": null
+          },
+          {
+            "bin": "0.8-0.9",
+            "n": 0,
+            "mean_pred": null,
+            "actual_win_rate": null,
+            "diff": null
+          },
+          {
+            "bin": "0.9-1.0",
+            "n": 0,
+            "mean_pred": null,
+            "actual_win_rate": null,
+            "diff": null
+          }
+        ]
+      }
+    }
+  },
+  "part3_ev_retest": {
+    "B": {
+      "uncal": {
+        "1.0": {
+          "all": {
+            "bets": 58201,
+            "return_rate": 0.6709575436848161
+          },
+          "2024": {
+            "bets": 28885,
+            "return_rate": 0.6641509433962262
+          },
+          "2025": {
+            "bets": 29316,
+            "return_rate": 0.6776640742256789
+          }
+        },
+        "1.1": {
+          "all": {
+            "bets": 56141,
+            "return_rate": 0.6677650914661301
+          },
+          "2024": {
+            "bets": 27864,
+            "return_rate": 0.6654500430663217
+          },
+          "2025": {
+            "bets": 28277,
+            "return_rate": 0.6700463274038975
+          }
+        },
+        "1.2": {
+          "all": {
+            "bets": 54321,
+            "return_rate": 0.6666887575707371
+          },
+          "2024": {
+            "bets": 26994,
+            "return_rate": 0.6603578573016223
+          },
+          "2025": {
+            "bets": 27327,
+            "return_rate": 0.6729425110696386
+          }
+        },
+        "1.3": {
+          "all": {
+            "bets": 52543,
+            "return_rate": 0.6542755457434866
+          },
+          "2024": {
+            "bets": 26135,
+            "return_rate": 0.6436081882532999
+          },
+          "2025": {
+            "bets": 26408,
+            "return_rate": 0.6648326264768253
+          }
+        },
+        "1.5": {
+          "all": {
+            "bets": 49468,
+            "return_rate": 0.6498180642031214
+          },
+          "2024": {
+            "bets": 24630,
+            "return_rate": 0.6438043036946809
+          },
+          "2025": {
+            "bets": 24838,
+            "return_rate": 0.6557814638859815
+          }
+        }
+      },
+      "platt": {
+        "1.0": {
+          "all": {
+            "bets": 56907,
+            "return_rate": 0.6657230217723658
+          },
+          "2024": {
+            "bets": 28285,
+            "return_rate": 0.6533781156089802
+          },
+          "2025": {
+            "bets": 28622,
+            "return_rate": 0.6779225770386418
+          }
+        },
+        "1.1": {
+          "all": {
+            "bets": 54224,
+            "return_rate": 0.6560729566243734
+          },
+          "2024": {
+            "bets": 26948,
+            "return_rate": 0.6454059670476472
+          },
+          "2025": {
+            "bets": 27276,
+            "return_rate": 0.6666116732658753
+          }
+        },
+        "1.2": {
+          "all": {
+            "bets": 51820,
+            "return_rate": 0.6416634504052492
+          },
+          "2024": {
+            "bets": 25772,
+            "return_rate": 0.629159553003259
+          },
+          "2025": {
+            "bets": 26048,
+            "return_rate": 0.654034858722359
+          }
+        },
+        "1.3": {
+          "all": {
+            "bets": 49676,
+            "return_rate": 0.6362972058941945
+          },
+          "2024": {
+            "bets": 24756,
+            "return_rate": 0.6241880756180317
+          },
+          "2025": {
+            "bets": 24920,
+            "return_rate": 0.6483266452648475
+          }
+        },
+        "1.5": {
+          "all": {
+            "bets": 45763,
+            "return_rate": 0.6164827480715869
+          },
+          "2024": {
+            "bets": 22870,
+            "return_rate": 0.5997726278968082
+          },
+          "2025": {
+            "bets": 22893,
+            "return_rate": 0.6331760800244617
+          }
+        }
+      },
+      "isotonic": {
+        "1.0": {
+          "all": {
+            "bets": 53549,
+            "return_rate": 0.6694634820444829
+          },
+          "2024": {
+            "bets": 26678,
+            "return_rate": 0.6497451083289604
+          },
+          "2025": {
+            "bets": 26871,
+            "return_rate": 0.689040229243423
+          }
+        },
+        "1.1": {
+          "all": {
+            "bets": 50251,
+            "return_rate": 0.6589122604525285
+          },
+          "2024": {
+            "bets": 25063,
+            "return_rate": 0.6326098232454217
+          },
+          "2025": {
+            "bets": 25188,
+            "return_rate": 0.6850841670636814
+          }
+        },
+        "1.2": {
+          "all": {
+            "bets": 47321,
+            "return_rate": 0.6392891105428881
+          },
+          "2024": {
+            "bets": 23642,
+            "return_rate": 0.6139328314017426
+          },
+          "2025": {
+            "bets": 23679,
+            "return_rate": 0.6646057688246971
+          }
+        },
+        "1.3": {
+          "all": {
+            "bets": 44569,
+            "return_rate": 0.6335749063250243
+          },
+          "2024": {
+            "bets": 22308,
+            "return_rate": 0.6067778375470682
+          },
+          "2025": {
+            "bets": 22261,
+            "return_rate": 0.6604285521764524
+          }
+        },
+        "1.5": {
+          "all": {
+            "bets": 39860,
+            "return_rate": 0.6328248871048674
+          },
+          "2024": {
+            "bets": 20002,
+            "return_rate": 0.625037496250375
+          },
+          "2025": {
+            "bets": 19858,
+            "return_rate": 0.6406687481115925
+          }
+        }
+      }
+    },
+    "C": {
+      "uncal": {
+        "1.0": {
+          "all": {
+            "bets": 58205,
+            "return_rate": 0.6711519628897857
+          },
+          "2024": {
+            "bets": 28892,
+            "return_rate": 0.6658002215146056
+          },
+          "2025": {
+            "bets": 29313,
+            "return_rate": 0.6764268413331972
+          }
+        },
+        "1.1": {
+          "all": {
+            "bets": 56074,
+            "return_rate": 0.6682918999893
+          },
+          "2024": {
+            "bets": 27850,
+            "return_rate": 0.6645565529622977
+          },
+          "2025": {
+            "bets": 28224,
+            "return_rate": 0.6719777494331067
+          }
+        },
+        "1.2": {
+          "all": {
+            "bets": 54228,
+            "return_rate": 0.669148779228443
+          },
+          "2024": {
+            "bets": 26954,
+            "return_rate": 0.6645470060102393
+          },
+          "2025": {
+            "bets": 27274,
+            "return_rate": 0.6736965608271619
+          }
+        },
+        "1.3": {
+          "all": {
+            "bets": 52471,
+            "return_rate": 0.6565074040898785
+          },
+          "2024": {
+            "bets": 26114,
+            "return_rate": 0.6463008348012559
+          },
+          "2025": {
+            "bets": 26357,
+            "return_rate": 0.6666198732784462
+          }
+        },
+        "1.5": {
+          "all": {
+            "bets": 49347,
+            "return_rate": 0.6487121810849698
+          },
+          "2024": {
+            "bets": 24569,
+            "return_rate": 0.6420529936098331
+          },
+          "2025": {
+            "bets": 24778,
+            "return_rate": 0.6553151989668257
+          }
+        }
+      },
+      "platt": {
+        "1.0": {
+          "all": {
+            "bets": 56033,
+            "return_rate": 0.6622793710848967
+          },
+          "2024": {
+            "bets": 27810,
+            "return_rate": 0.6520963682128732
+          },
+          "2025": {
+            "bets": 28223,
+            "return_rate": 0.6723133614427954
+          }
+        },
+        "1.1": {
+          "all": {
+            "bets": 53106,
+            "return_rate": 0.6519978910104325
+          },
+          "2024": {
+            "bets": 26444,
+            "return_rate": 0.6445583119044016
+          },
+          "2025": {
+            "bets": 26662,
+            "return_rate": 0.65937664091216
+          }
+        },
+        "1.2": {
+          "all": {
+            "bets": 50492,
+            "return_rate": 0.6480967281945658
+          },
+          "2024": {
+            "bets": 25183,
+            "return_rate": 0.6376166461501802
+          },
+          "2025": {
+            "bets": 25309,
+            "return_rate": 0.6585246355051565
+          }
+        },
+        "1.3": {
+          "all": {
+            "bets": 48202,
+            "return_rate": 0.6438674743786565
+          },
+          "2024": {
+            "bets": 24046,
+            "return_rate": 0.6371080429177405
+          },
+          "2025": {
+            "bets": 24156,
+            "return_rate": 0.6505961251862895
+          }
+        },
+        "1.5": {
+          "all": {
+            "bets": 44124,
+            "return_rate": 0.6313910796845258
+          },
+          "2024": {
+            "bets": 22073,
+            "return_rate": 0.624958093598514
+          },
+          "2025": {
+            "bets": 22051,
+            "return_rate": 0.6378304838782823
+          }
+        }
+      },
+      "isotonic": {
+        "1.0": {
+          "all": {
+            "bets": 49576,
+            "return_rate": 0.6827113926093277
+          },
+          "2024": {
+            "bets": 24812,
+            "return_rate": 0.6600677091729809
+          },
+          "2025": {
+            "bets": 24764,
+            "return_rate": 0.7053989662413181
+          }
+        },
+        "1.1": {
+          "all": {
+            "bets": 45755,
+            "return_rate": 0.6892667468036286
+          },
+          "2024": {
+            "bets": 22946,
+            "return_rate": 0.6606380196984224
+          },
+          "2025": {
+            "bets": 22809,
+            "return_rate": 0.7180674295234338
+          }
+        },
+        "1.2": {
+          "all": {
+            "bets": 42303,
+            "return_rate": 0.6996832375954432
+          },
+          "2024": {
+            "bets": 21294,
+            "return_rate": 0.6622663661125201
+          },
+          "2025": {
+            "bets": 21009,
+            "return_rate": 0.737607691941549
+          }
+        },
+        "1.3": {
+          "all": {
+            "bets": 39196,
+            "return_rate": 0.6758903969792841
+          },
+          "2024": {
+            "bets": 19843,
+            "return_rate": 0.6357708007861713
+          },
+          "2025": {
+            "bets": 19353,
+            "return_rate": 0.7170257841161578
+          }
+        },
+        "1.5": {
+          "all": {
+            "bets": 33616,
+            "return_rate": 0.6799292003807715
+          },
+          "2024": {
+            "bets": 17121,
+            "return_rate": 0.6452602067636232
+          },
+          "2025": {
+            "bets": 16495,
+            "return_rate": 0.7159139133070628
+          }
+        }
+      }
+    }
+  },
+  "phase1_reference": {
+    "note": "Stage-1 (train 2018-2023) EV at threshold 1.2, uncalibrated",
+    "B": {
+      "bets": 54316,
+      "return_rate": 0.6669
+    },
+    "C": {
+      "bets": 54213,
+      "return_rate": 0.6676
+    }
+  }
+}

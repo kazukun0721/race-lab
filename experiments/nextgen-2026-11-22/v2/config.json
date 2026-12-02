@@ -1,0 +1,1 @@
+{"training":[2006,2022],"validation":2023,"test":[2024,2025],"holdout":2026,"minimum_prior_starts":30,"prior_strength":30,"window":"date strictly earlier than prediction race","condition_axes":["distance","surface","course"],"bootstrap_replicates":1000}

@@ -1,0 +1,22 @@
+{
+  "protocol_version": 1,
+  "population": "All 2026 JRA races at venue codes 01-10",
+  "train_years": [2006, 2022],
+  "validation_year": 2023,
+  "retrospective_years": [2024, 2025],
+  "forward_year": 2026,
+  "model": "experiments/ranker-2026-11-22/classifier-win.txt",
+  "model_sha256": "6567407f21de549e6d7f4cc38ad4bdf8e3803323702056b8ad70f8b033f38736",
+  "model_features": ["hist_starts", "hist_win_rate", "hist_top3_rate", "hist_avg_finish_pct", "hist_last3_finish_pct", "hist_last5_finish_pct", "hist_days_since", "hist_last_distance"],
+  "arms": ["history_classifier", "market_favorite", "skip_A", "swap_B"],
+  "market_blend_alpha": 0.0,
+  "gap_threshold": 0.25,
+  "gap_operator": ">",
+  "decision_minutes_before_post": 10,
+  "stake_yen": 100,
+  "refund_candidate_abnormal_codes": ["1", "2", "3"],
+  "bootstrap_replicates": 1000,
+  "bootstrap_seed": 42,
+  "final_evaluation_not_before_jst": "2027-01-01T00:00:00+09:00",
+  "retuning": false
+}

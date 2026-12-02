@@ -1,0 +1,36 @@
+[     0.0s] loading pedigree + DC grade map ...
+[     0.3s] pedigree rows: 215986, DC races: 140469
+[     0.3s] loading archive races/entries 2014..2026-11-23 (flat only) ...
+[     0.5s] flat races 2014..2026-11-23: 42971
+[     8.0s] entries loaded: 605689
+[     8.6s] entries with last-3F rank: 601619
+[     8.6s] race days: 1403
+[     8.6s] building features day by day ...
+[     8.7s] day 0/1403 rows=0
+[     9.0s] day 100/1403 rows=0
+[     9.4s] day 200/1403 rows=0
+[     9.9s] day 300/1403 rows=0
+[    10.2s] day 400/1403 rows=0
+[    13.0s] day 500/1403 rows=27566
+[    16.9s] day 600/1403 rows=69251
+[    20.9s] day 700/1403 rows=111028
+[    25.3s] day 800/1403 rows=154309
+[    29.0s] day 900/1403 rows=196758
+[    33.3s] day 1000/1403 rows=239114
+[    37.6s] day 1100/1403 rows=281980
+[    41.4s] day 1200/1403 rows=324160
+[    46.0s] day 1300/1403 rows=367137
+[    49.9s] day 1400/1403 rows=408825
+[    50.0s] feature rows total: 409500
+[    50.3s] train_full 276221, test 91597, train_cal 230318, cal 45903, nov_train 408508, nov_test 992 (nov races 69)
+[    50.4s] VAL: trainpath rows 2026-11-23: 344; nov_train rows: 408508
+[    64.0s] VAL trainpath 11/23 (d) metrics: {"races": 23, "entries": 344, "top1_win_rate": 0.30434782608695654, "top1_top3_rate": 0.6956521739130435, "top1_win_return_rate": 1.1913043478260867, "logloss": 0.21471458861134632, "brier": 0.05769802783789531}
+[    64.0s] VAL features mode A (no going): match=0.880717054263566
+[    64.0s] VAL features mode B (going given): match=0.9736434108527132
+[    64.0s] VAL mode B mismatches: {"weight_change": {"shadow_value_train_nan": 0, "shadow_nan_train_value": 301, "value_diff": 0}, "carried": {"shadow_value_train_nan": 58, "shadow_nan_train_value": 0, "value_diff": 0}, "carried_delta": {"shadow_value_train_nan": 24, "shadow_nan_train_value": 0, "value_diff": 0}, "t_win_1y": {"shadow_value_train_nan": 0, "shadow_nan_train_value": 43, "value_diff": 7}, "t_top3_1y": {"shadow_value_train_nan": 0, "shadow_nan_train_value": 43, "value_diff": 7}, "t_starts_1y": {"shadow_value_train_nan": 0, "shadow_nan_train_value": 0, "value_diff": 50}, "j_win_1y": {"shadow_value_train_nan": 0, "shadow_nan_train_value": 0, "value_diff": 2}, "j_top3_1y": {"shadow_value_train_nan": 0, "shadow_nan_train_value": 0, "value_diff": 2}, "j_starts_1y": {"shadow_value_train_nan": 0, "shadow_nan_train_value": 0, "value_diff": 2}, "j_course_win_1y": {"shadow_value_train_nan": 0, "shadow_nan_train_value": 0, "value_diff": 2}, "jh_starts": {"shadow_value_train_nan": 0, "shadow_nan_train_value": 0, "value_diff": 1}, "jh_win_rate": {"shadow_value_train_nan": 1, "shadow_nan_train_value": 0, "value_diff": 0}, "jh_top3_rate": {"shadow_value_train_nan": 1, "shadow_nan_train_value": 0, "value_diff": 0}}
+[    64.0s] VAL attribution: {"weight_change_shadow_nan": 301, "carried_shadow_value_train_nan_apprentice_mark": 82, "carried_other": 0, "trainer_lookup_match": 294, "trainer_lookup_changed": 7, "trainer_lookup_no_history": 43, "jockey_context_match": 342, "jockey_context_diff": 2}
+[    64.0s] VAL grade byte check: {"agree": 24, "disagree": 0, "details": []}
+[    64.0s] VAL shadow A (no going): {"missing_entries": 0, "metrics": {"races": 23, "entries": 344, "top1_win_rate": 0.17391304347826086, "top1_top3_rate": 0.6086956521739131, "top1_win_return_rate": 0.42608695652173917, "logloss": 0.21472092920591074, "brier": 0.05759273659761308}, "prob_diff_vs_trainpath": {"max_abs": 0.10967736398537281, "mean_abs": 0.007476007663596496, "n": 344}}
+[    64.0s] VAL shadow B (going given): {"missing_entries": 0, "metrics": {"races": 23, "entries": 344, "top1_win_rate": 0.21739130434782608, "top1_top3_rate": 0.6956521739130435, "top1_win_return_rate": 0.8391304347826086, "logloss": 0.21596261149669557, "brier": 0.05783499258474489}, "prob_diff_vs_trainpath": {"max_abs": 0.12394156810055973, "mean_abs": 0.005777358926517901, "n": 344}}
+[    64.0s] WROTE results4.json (shadow_validation)
+VAL DONE

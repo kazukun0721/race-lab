@@ -1,0 +1,21 @@
+﻿
+=== fetch 2026-12-02T00:52:00.6943342+09:00
+--- fetch exit=0
+=== worktree 2026-12-02T00:52:01.2775440+09:00
+git : Preparing worktree (new branch 'prep/display-model-chokyo')
+発生場所 C:\keiba-ai\experiments\display-switch-prep\job_frontprep9.ps1:20 文字:19
++ ... worktree' { git -c safe.directory=C:/keiba-ai -C $repo worktree add $ ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Preparing workt...-model-chokyo'):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+branch 'prep/display-model-chokyo' set up to track 'origin/main'.
+HEAD is now at 30efe16 Merge branch prep/display-model-bperiod
+--- worktree exit=0
+=== patch 2026-12-02T00:52:01.4608008+09:00
+patched lib/fixed-model.ts (bom=False, crlf=True)
+DISPLAY_MODEL_VERSION -> lightgbm-s9-chokyo-lambdarank-sha256:e8acf1f5569c3599b960d01ec746b5a5fd6717c4d455a765cfb98ad8cd9c7f75
+--- patch exit=0
+=== tsc 2026-12-02T00:52:01.5040911+09:00
+Need to install the following packages:
+tsc@2.0.4

@@ -1,0 +1,38 @@
+[     0.0s] loading pedigree + DC grade map ...
+[     0.3s] pedigree rows: 215986, DC races: 140469
+[     0.3s] loading archive races/entries 2014..2026-11-23 (flat only) ...
+[     0.5s] flat races 2014..2026-11-23: 42971
+[     8.6s] entries loaded: 605689
+[     9.1s] entries with last-3F rank: 601619
+[     9.2s] race days: 1403
+[     9.2s] building features day by day ...
+[     9.2s] day 0/1403 rows=0
+[     9.5s] day 100/1403 rows=0
+[     9.9s] day 200/1403 rows=0
+[    10.4s] day 300/1403 rows=0
+[    10.7s] day 400/1403 rows=0
+[    13.5s] day 500/1403 rows=27566
+[    17.4s] day 600/1403 rows=69251
+[    21.3s] day 700/1403 rows=111028
+[    25.6s] day 800/1403 rows=154309
+[    29.3s] day 900/1403 rows=196758
+[    33.5s] day 1000/1403 rows=239114
+[    37.6s] day 1100/1403 rows=281980
+[    41.2s] day 1200/1403 rows=324160
+[    45.6s] day 1300/1403 rows=367137
+[    49.4s] day 1400/1403 rows=408825
+[    49.4s] feature rows total: 409500
+[    49.7s] train_full 276221, test 91597, nov_train 408508, nov_test 992 (nov races 69)
+[    49.7s] weight parse census: {"total": 605689, "old_fail": 100191, "fixed": 100191, "still_fail": 0}
+[    49.7s] MAIN (f) (train 2018-2023, test 2024-2025) ...
+[    57.8s] (f) D-rank done: {"races": 6662, "entries": 91597, "top1_win_rate": 0.2796457520264185, "top1_top3_rate": 0.5897628339837887, "top1_win_return_rate": 0.7963374362053436, "logloss": 0.22011308424644557, "brier": 0.06087511928392038}
+[    65.3s] (f) D-place done: {"races": 6662, "entries": 91597, "top1_win_rate": 0.273941759231462, "top1_top3_rate": 0.5864605223656559, "top1_win_return_rate": 0.7750675472830973, "place_logloss": 0.44219974429499176, "place_brier": 0.14275172528426502}
+[    65.8s] A_favorite: overall {"races": 6662, "entries": 91597, "top1_win_rate": 0.33803662563794656, "top1_top3_rate": 0.6570099069348544, "top1_win_return_rate": 0.7959171419993986, "logloss": null, "brier": null}
+[    65.8s] f_D_rank: overall {"races": 6662, "entries": 91597, "top1_win_rate": 0.2796457520264185, "top1_top3_rate": 0.5897628339837887, "top1_win_return_rate": 0.7963374362053436, "logloss": 0.22011308424644557, "brier": 0.06087511928392038}
+[    65.8s] f_D_place: overall {"races": 6662, "entries": 91597, "top1_win_rate": 0.273941759231462, "top1_top3_rate": 0.5864605223656559, "top1_win_return_rate": 0.7750675472830973, "place_logloss": 0.44219974429499176, "place_brier": 0.14275172528426502}
+[    65.8s] NOV 2026 unseen check (f) (train ..2026-11-20, test 11-21..23) ...
+[    86.8s] NOV A_favorite: {"races": 69, "entries": 992, "top1_win_rate": 0.36231884057971014, "top1_top3_rate": 0.7681159420289855, "top1_win_return_rate": 0.8768115942028986, "logloss": null, "brier": null}
+[    86.8s] NOV f_D_rank: {"races": 69, "entries": 992, "top1_win_rate": 0.2753623188405797, "top1_top3_rate": 0.7246376811594203, "top1_win_return_rate": 0.8710144927536233, "logloss": 0.2191964722269185, "brier": 0.059406758231623925}
+[    86.8s] NOV f_D_place: {"races": 69, "entries": 992, "top1_win_rate": 0.3188405797101449, "top1_top3_rate": 0.6811594202898551, "top1_win_return_rate": 1.2362318840579714, "place_logloss": 0.418367658612521, "place_brier": 0.13326013741641043}
+[    87.6s] coverage: carried=1.0000 carried_delta=0.8920
+[    87.6s] WROTE results5.json

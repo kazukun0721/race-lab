@@ -1,0 +1,42 @@
+[     0.0s] loading pedigree + DC grade map ...
+[     0.3s] pedigree rows: 215986, DC races: 140469
+[     0.3s] loading archive races/entries 2000..2026-11-23 (flat only) ...
+[     0.9s] flat races 2000..2026-11-23: 89445
+[    17.0s] entries loaded: 1268346
+[    18.0s] entries with last-3F rank: 1259322
+[    18.1s] race days: 2888
+[    18.1s] building features day by day ...
+[    18.1s] day 0/2888 rows=0
+[    19.5s] day 100/2888 rows=0
+[    21.1s] day 200/2888 rows=0
+[    23.2s] day 300/2888 rows=0
+[    25.5s] day 400/2888 rows=0
+[    30.7s] day 500/2888 rows=34415
+[    37.0s] day 600/2888 rows=78270
+[    42.8s] day 700/2888 rows=122021
+[    49.2s] day 800/2888 rows=166735
+[    55.2s] day 900/2888 rows=211151
+[    61.8s] day 1000/2888 rows=256783
+[    67.9s] day 1100/2888 rows=302390
+[    74.4s] day 1200/2888 rows=345609
+[    80.6s] day 1300/2888 rows=391891
+[    87.5s] day 1400/2888 rows=436251
+[    93.3s] day 1500/2888 rows=479654
+[    99.2s] day 1600/2888 rows=523038
+[   105.4s] day 1700/2888 rows=567857
+[   113.3s] day 1800/2888 rows=613090
+[   119.3s] day 1900/2888 rows=655685
+[   125.3s] day 2000/2888 rows=699753
+[   131.0s] day 2100/2888 rows=741928
+[   138.3s] day 2200/2888 rows=783454
+[   144.1s] day 2300/2888 rows=826561
+[   149.8s] day 2400/2888 rows=869190
+[   155.6s] day 2500/2888 rows=911905
+[   161.3s] day 2600/2888 rows=954612
+[   169.0s] day 2700/2888 rows=996483
+[   173.9s] feature rows total: 1033576
+train rows=941979 test rows=91597
+races=6662 entries=91597
+logloss=0.21654 win=30.05% top3=61.60% roi=82.76%
+reference (run8, store): logloss=0.21657 win=29.78% top3=61.15% roi=81.07% races=6662 entries=91597
+VALIDATE DONE

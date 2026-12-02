@@ -1,0 +1,5 @@
+fixture_profile,race_date,venue_code,race_number,ticket,selection,stake,purchased_at,receipt,line_number
+phase31_fixture_v1,2025-12-28,06,1,単勝,1,700,2025-12-28T09:00:00+09:00,FX-100,1
+phase31_fixture_v1,2025-12-28,06,2,単勝,1,200,,FX-100,2
+phase31_fixture_v1,2025-12-28,06,1,単勝,1,700,2025-12-28T09:00:00+09:00,FX-101,1
+phase31_fixture_v1,2025-12-28,06,3,単勝,1,300,,FX-102,1

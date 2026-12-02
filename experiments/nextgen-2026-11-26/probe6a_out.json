@@ -1,0 +1,1374 @@
+{
+ "dc_races_columns": [
+  "race_id",
+  "race_date",
+  "venue_code",
+  "race_number",
+  "name",
+  "grade_code",
+  "distance_m",
+  "track_code",
+  "declared_horses",
+  "starters",
+  "created_date",
+  "data_kubun",
+  "file_id",
+  "byte_offset"
+ ],
+ "dc_grade_dist": {
+  "": 103105,
+  "A": 852,
+  "B": 1367,
+  "C": 2599,
+  "D": 138,
+  "E": 31630,
+  "F": 55,
+  "G": 84,
+  "H": 140,
+  "L": 499
+ },
+ "dc_races_by_year": {
+  "1954": 4,
+  "1955": 10,
+  "1956": 7,
+  "1959": 3,
+  "1960": 8,
+  "1961": 2,
+  "1962": 4,
+  "1963": 3,
+  "1964": 8,
+  "1965": 8,
+  "1967": 8,
+  "1968": 10,
+  "1969": 9,
+  "1975": 3,
+  "1976": 17,
+  "1977": 14,
+  "1978": 1,
+  "1982": 3,
+  "1983": 9,
+  "1984": 9,
+  "1985": 16,
+  "1986": 3284,
+  "1987": 3297,
+  "1988": 3314,
+  "1989": 3335,
+  "1990": 3353,
+  "1991": 3389,
+  "1992": 3399,
+  "1993": 3425,
+  "1994": 3429,
+  "1995": 3431,
+  "1996": 3435,
+  "1997": 3440,
+  "1998": 3450,
+  "1999": 3415,
+  "2000": 3451,
+  "2001": 3448,
+  "2002": 3452,
+  "2003": 3451,
+  "2004": 3452,
+  "2005": 3446,
+  "2006": 3453,
+  "2007": 3453,
+  "2008": 3452,
+  "2009": 3453,
+  "2010": 3454,
+  "2011": 3453,
+  "2012": 3454,
+  "2013": 3454,
+  "2014": 3451,
+  "2015": 3454,
+  "2016": 3454,
+  "2017": 3455,
+  "2018": 3454,
+  "2019": 3452,
+  "2020": 3456,
+  "2021": 3456,
+  "2022": 3456,
+  "2023": 3456,
+  "2024": 3454,
+  "2025": 3455,
+  "2026": 3138
+ },
+ "dc_race_name_nonempty_by_grade": {
+  "": [
+   103105,
+   86
+  ],
+  "A": [
+   852,
+   852
+  ],
+  "B": [
+   1367,
+   1367
+  ],
+  "C": [
+   2599,
+   2599
+  ],
+  "D": [
+   138,
+   138
+  ],
+  "E": [
+   31630,
+   31630
+  ],
+  "F": [
+   55,
+   55
+  ],
+  "G": [
+   84,
+   84
+  ],
+  "H": [
+   140,
+   140
+  ],
+  "L": [
+   499,
+   499
+  ]
+ },
+ "arc_races_columns": [
+  "race_id",
+  "race_date",
+  "year",
+  "venue",
+  "race_number",
+  "race_name",
+  "surface",
+  "distance_m",
+  "going",
+  "declared_horses",
+  "raw_json"
+ ],
+ "arc_entries_columns": [
+  "race_id",
+  "horse_number",
+  "horse_name",
+  "finish_position",
+  "jockey",
+  "trainer",
+  "win_odds",
+  "raw_json"
+ ],
+ "arc_flat_by_year": {
+  "1986": {
+   "races": 3123,
+   "name_nonempty": 808,
+   "going_nonempty": 3123
+  },
+  "1987": {
+   "races": 3139,
+   "name_nonempty": 807,
+   "going_nonempty": 3139
+  },
+  "1988": {
+   "races": 3156,
+   "name_nonempty": 858,
+   "going_nonempty": 3156
+  },
+  "1989": {
+   "races": 3177,
+   "name_nonempty": 862,
+   "going_nonempty": 3177
+  },
+  "1990": {
+   "races": 3200,
+   "name_nonempty": 862,
+   "going_nonempty": 3200
+  },
+  "1991": {
+   "races": 3243,
+   "name_nonempty": 862,
+   "going_nonempty": 3243
+  },
+  "1992": {
+   "races": 3255,
+   "name_nonempty": 862,
+   "going_nonempty": 3255
+  },
+  "1993": {
+   "races": 3285,
+   "name_nonempty": 888,
+   "going_nonempty": 3285
+  },
+  "1994": {
+   "races": 3296,
+   "name_nonempty": 889,
+   "going_nonempty": 3296
+  },
+  "1995": {
+   "races": 3300,
+   "name_nonempty": 896,
+   "going_nonempty": 3300
+  },
+  "1996": {
+   "races": 3303,
+   "name_nonempty": 897,
+   "going_nonempty": 3303
+  },
+  "1997": {
+   "races": 3311,
+   "name_nonempty": 910,
+   "going_nonempty": 3311
+  },
+  "1998": {
+   "races": 3320,
+   "name_nonempty": 910,
+   "going_nonempty": 3320
+  },
+  "1999": {
+   "races": 3277,
+   "name_nonempty": 911,
+   "going_nonempty": 3277
+  },
+  "2000": {
+   "races": 3316,
+   "name_nonempty": 914,
+   "going_nonempty": 3316
+  },
+  "2001": {
+   "races": 3315,
+   "name_nonempty": 915,
+   "going_nonempty": 3315
+  },
+  "2002": {
+   "races": 3319,
+   "name_nonempty": 905,
+   "going_nonempty": 3319
+  },
+  "2003": {
+   "races": 3318,
+   "name_nonempty": 904,
+   "going_nonempty": 3318
+  },
+  "2004": {
+   "races": 3317,
+   "name_nonempty": 905,
+   "going_nonempty": 3317
+  },
+  "2005": {
+   "races": 3313,
+   "name_nonempty": 902,
+   "going_nonempty": 3313
+  },
+  "2006": {
+   "races": 3320,
+   "name_nonempty": 906,
+   "going_nonempty": 3320
+  },
+  "2007": {
+   "races": 3321,
+   "name_nonempty": 904,
+   "going_nonempty": 3321
+  },
+  "2008": {
+   "races": 3320,
+   "name_nonempty": 908,
+   "going_nonempty": 3320
+  },
+  "2009": {
+   "races": 3319,
+   "name_nonempty": 906,
+   "going_nonempty": 3319
+  },
+  "2010": {
+   "races": 3320,
+   "name_nonempty": 905,
+   "going_nonempty": 3320
+  },
+  "2011": {
+   "races": 3331,
+   "name_nonempty": 912,
+   "going_nonempty": 3331
+  },
+  "2012": {
+   "races": 3321,
+   "name_nonempty": 909,
+   "going_nonempty": 3321
+  },
+  "2013": {
+   "races": 3324,
+   "name_nonempty": 912,
+   "going_nonempty": 3324
+  },
+  "2014": {
+   "races": 3326,
+   "name_nonempty": 907,
+   "going_nonempty": 3326
+  },
+  "2015": {
+   "races": 3326,
+   "name_nonempty": 909,
+   "going_nonempty": 3326
+  },
+  "2016": {
+   "races": 3326,
+   "name_nonempty": 909,
+   "going_nonempty": 3326
+  },
+  "2017": {
+   "races": 3329,
+   "name_nonempty": 913,
+   "going_nonempty": 3329
+  },
+  "2018": {
+   "races": 3328,
+   "name_nonempty": 915,
+   "going_nonempty": 3328
+  },
+  "2019": {
+   "races": 3325,
+   "name_nonempty": 912,
+   "going_nonempty": 3325
+  },
+  "2020": {
+   "races": 3331,
+   "name_nonempty": 911,
+   "going_nonempty": 3331
+  },
+  "2021": {
+   "races": 3329,
+   "name_nonempty": 913,
+   "going_nonempty": 3329
+  },
+  "2022": {
+   "races": 3331,
+   "name_nonempty": 914,
+   "going_nonempty": 3331
+  },
+  "2023": {
+   "races": 3329,
+   "name_nonempty": 915,
+   "going_nonempty": 3329
+  },
+  "2024": {
+   "races": 3327,
+   "name_nonempty": 915,
+   "going_nonempty": 3327
+  },
+  "2025": {
+   "races": 3335,
+   "name_nonempty": 911,
+   "going_nonempty": 3335
+  },
+  "2026": {
+   "races": 3029,
+   "name_nonempty": 820,
+   "going_nonempty": 3029
+  }
+ },
+ "arc_grade_empty_by_year": {
+  "2014": {
+   "races": 3326,
+   "grade_empty": 2419,
+   "name_nonempty_among_grade_empty": 0
+  },
+  "2015": {
+   "races": 3326,
+   "grade_empty": 2417,
+   "name_nonempty_among_grade_empty": 0
+  },
+  "2016": {
+   "races": 3326,
+   "grade_empty": 2417,
+   "name_nonempty_among_grade_empty": 0
+  },
+  "2017": {
+   "races": 3329,
+   "grade_empty": 2416,
+   "name_nonempty_among_grade_empty": 0
+  },
+  "2018": {
+   "races": 3328,
+   "grade_empty": 2413,
+   "name_nonempty_among_grade_empty": 0
+  },
+  "2019": {
+   "races": 3325,
+   "grade_empty": 2413,
+   "name_nonempty_among_grade_empty": 0
+  },
+  "2020": {
+   "races": 3331,
+   "grade_empty": 2420,
+   "name_nonempty_among_grade_empty": 0
+  },
+  "2021": {
+   "races": 3329,
+   "grade_empty": 2416,
+   "name_nonempty_among_grade_empty": 0
+  },
+  "2022": {
+   "races": 3331,
+   "grade_empty": 2417,
+   "name_nonempty_among_grade_empty": 0
+  },
+  "2023": {
+   "races": 3329,
+   "grade_empty": 2414,
+   "name_nonempty_among_grade_empty": 0
+  },
+  "2024": {
+   "races": 3327,
+   "grade_empty": 2412,
+   "name_nonempty_among_grade_empty": 0
+  },
+  "2025": {
+   "races": 3335,
+   "grade_empty": 2424,
+   "name_nonempty_among_grade_empty": 0
+  }
+ },
+ "arc_races_rawjson_keys": {
+  "2015": [
+   [
+    "R",
+    "クラスコード",
+    "トラックコード(JV)",
+    "レースID(新)",
+    "レースID(旧)",
+    "レースPCI",
+    "レース名",
+    "場所",
+    "天候",
+    "年",
+    "日",
+    "日付S",
+    "月",
+    "略レース名",
+    "競走記号コード",
+    "芝・ダート",
+    "距離",
+    "重量コード",
+    "頭数",
+    "馬場状態"
+   ],
+   [
+    "R",
+    "クラスコード",
+    "トラックコード(JV)",
+    "レースID(新)",
+    "レースID(旧)",
+    "レースPCI",
+    "レース名",
+    "場所",
+    "天候",
+    "年",
+    "日",
+    "日付S",
+    "月",
+    "略レース名",
+    "競走記号コード",
+    "芝・ダート",
+    "距離",
+    "重量コード",
+    "頭数",
+    "馬場状態"
+   ],
+   [
+    "R",
+    "クラスコード",
+    "トラックコード(JV)",
+    "レースID(新)",
+    "レースID(旧)",
+    "レースPCI",
+    "レース名",
+    "場所",
+    "天候",
+    "年",
+    "日",
+    "日付S",
+    "月",
+    "略レース名",
+    "競走記号コード",
+    "芝・ダート",
+    "距離",
+    "重量コード",
+    "頭数",
+    "馬場状態"
+   ]
+  ],
+  "2020": [
+   [
+    "R",
+    "クラスコード",
+    "トラックコード(JV)",
+    "レースID(新)",
+    "レースID(旧)",
+    "レースPCI",
+    "レース名",
+    "場所",
+    "天候",
+    "年",
+    "日",
+    "日付S",
+    "月",
+    "略レース名",
+    "競走記号コード",
+    "芝・ダート",
+    "距離",
+    "重量コード",
+    "頭数",
+    "馬場状態"
+   ],
+   [
+    "R",
+    "クラスコード",
+    "トラックコード(JV)",
+    "レースID(新)",
+    "レースID(旧)",
+    "レースPCI",
+    "レース名",
+    "場所",
+    "天候",
+    "年",
+    "日",
+    "日付S",
+    "月",
+    "略レース名",
+    "競走記号コード",
+    "芝・ダート",
+    "距離",
+    "重量コード",
+    "頭数",
+    "馬場状態"
+   ],
+   [
+    "R",
+    "クラスコード",
+    "トラックコード(JV)",
+    "レースID(新)",
+    "レースID(旧)",
+    "レースPCI",
+    "レース名",
+    "場所",
+    "天候",
+    "年",
+    "日",
+    "日付S",
+    "月",
+    "略レース名",
+    "競走記号コード",
+    "芝・ダート",
+    "距離",
+    "重量コード",
+    "頭数",
+    "馬場状態"
+   ]
+  ],
+  "2024": [
+   [
+    "R",
+    "クラスコード",
+    "トラックコード(JV)",
+    "レースID(新)",
+    "レースID(旧)",
+    "レースPCI",
+    "レース名",
+    "場所",
+    "天候",
+    "年",
+    "日",
+    "日付S",
+    "月",
+    "略レース名",
+    "競走記号コード",
+    "芝・ダート",
+    "距離",
+    "重量コード",
+    "頭数",
+    "馬場状態"
+   ],
+   [
+    "R",
+    "クラスコード",
+    "トラックコード(JV)",
+    "レースID(新)",
+    "レースID(旧)",
+    "レースPCI",
+    "レース名",
+    "場所",
+    "天候",
+    "年",
+    "日",
+    "日付S",
+    "月",
+    "略レース名",
+    "競走記号コード",
+    "芝・ダート",
+    "距離",
+    "重量コード",
+    "頭数",
+    "馬場状態"
+   ],
+   [
+    "R",
+    "クラスコード",
+    "トラックコード(JV)",
+    "レースID(新)",
+    "レースID(旧)",
+    "レースPCI",
+    "レース名",
+    "場所",
+    "天候",
+    "年",
+    "日",
+    "日付S",
+    "月",
+    "略レース名",
+    "競走記号コード",
+    "芝・ダート",
+    "距離",
+    "重量コード",
+    "頭数",
+    "馬場状態"
+   ]
+  ]
+ },
+ "entries_rawjson_coverage": {
+  "2014": {
+   "races_sampled": 60,
+   "finishers": 869,
+   "rates": {
+    "time": 1.0,
+    "margin": 0.931,
+    "l3f": 1.0,
+    "pass1": 0.4948,
+    "pass2": 0.5432,
+    "pass3": 1.0,
+    "pass4": 1.0,
+    "popularity": 1.0,
+    "win_odds": 1.0,
+    "corrected_time": 0.0,
+    "pci": 1.0,
+    "ave3f": 1.0,
+    "carried": 1.0,
+    "wchg": 0.9586,
+    "hweight": 1.0,
+    "gate": 1.0,
+    "affiliation": 1.0,
+    "prize": 1.0,
+    "added_time": 0.0
+   },
+   "time_parseable_rate": 0.0
+  },
+  "2016": {
+   "races_sampled": 60,
+   "finishers": 886,
+   "rates": {
+    "time": 1.0,
+    "margin": 0.9323,
+    "l3f": 1.0,
+    "pass1": 0.3273,
+    "pass2": 0.4018,
+    "pass3": 1.0,
+    "pass4": 1.0,
+    "popularity": 1.0,
+    "win_odds": 1.0,
+    "corrected_time": 0.0,
+    "pci": 1.0,
+    "ave3f": 1.0,
+    "carried": 1.0,
+    "wchg": 0.9029,
+    "hweight": 1.0,
+    "gate": 1.0,
+    "affiliation": 1.0,
+    "prize": 1.0,
+    "added_time": 0.0
+   },
+   "time_parseable_rate": 0.0
+  },
+  "2018": {
+   "races_sampled": 60,
+   "finishers": 818,
+   "rates": {
+    "time": 1.0,
+    "margin": 0.9267,
+    "l3f": 1.0,
+    "pass1": 0.4046,
+    "pass2": 0.4866,
+    "pass3": 0.9572,
+    "pass4": 1.0,
+    "popularity": 1.0,
+    "win_odds": 1.0,
+    "corrected_time": 0.0,
+    "pci": 1.0,
+    "ave3f": 1.0,
+    "carried": 1.0,
+    "wchg": 0.912,
+    "hweight": 1.0,
+    "gate": 1.0,
+    "affiliation": 1.0,
+    "prize": 1.0,
+    "added_time": 0.0
+   },
+   "time_parseable_rate": 0.0
+  },
+  "2020": {
+   "races_sampled": 60,
+   "finishers": 826,
+   "rates": {
+    "time": 1.0,
+    "margin": 0.9274,
+    "l3f": 1.0,
+    "pass1": 0.3814,
+    "pass2": 0.4843,
+    "pass3": 0.9782,
+    "pass4": 1.0,
+    "popularity": 1.0,
+    "win_odds": 1.0,
+    "corrected_time": 0.0,
+    "pci": 1.0,
+    "ave3f": 1.0,
+    "carried": 1.0,
+    "wchg": 0.9346,
+    "hweight": 1.0,
+    "gate": 1.0,
+    "affiliation": 1.0,
+    "prize": 1.0,
+    "added_time": 0.0
+   },
+   "time_parseable_rate": 0.0
+  },
+  "2022": {
+   "races_sampled": 60,
+   "finishers": 821,
+   "rates": {
+    "time": 1.0,
+    "margin": 0.9269,
+    "l3f": 1.0,
+    "pass1": 0.4068,
+    "pass2": 0.4239,
+    "pass3": 1.0,
+    "pass4": 1.0,
+    "popularity": 1.0,
+    "win_odds": 1.0,
+    "corrected_time": 0.0,
+    "pci": 1.0,
+    "ave3f": 1.0,
+    "carried": 1.0,
+    "wchg": 0.9196,
+    "hweight": 1.0,
+    "gate": 1.0,
+    "affiliation": 1.0,
+    "prize": 1.0,
+    "added_time": 0.0
+   },
+   "time_parseable_rate": 0.0
+  },
+  "2023": {
+   "races_sampled": 60,
+   "finishers": 838,
+   "rates": {
+    "time": 1.0,
+    "margin": 0.9284,
+    "l3f": 1.0,
+    "pass1": 0.4033,
+    "pass2": 0.4964,
+    "pass3": 1.0,
+    "pass4": 1.0,
+    "popularity": 1.0,
+    "win_odds": 1.0,
+    "corrected_time": 0.0,
+    "pci": 1.0,
+    "ave3f": 1.0,
+    "carried": 1.0,
+    "wchg": 0.8783,
+    "hweight": 1.0,
+    "gate": 1.0,
+    "affiliation": 1.0,
+    "prize": 1.0,
+    "added_time": 0.0
+   },
+   "time_parseable_rate": 0.0
+  },
+  "2024": {
+   "races_sampled": 60,
+   "finishers": 833,
+   "rates": {
+    "time": 1.0,
+    "margin": 0.928,
+    "l3f": 1.0,
+    "pass1": 0.419,
+    "pass2": 0.4442,
+    "pass3": 1.0,
+    "pass4": 1.0,
+    "popularity": 1.0,
+    "win_odds": 1.0,
+    "corrected_time": 0.0,
+    "pci": 1.0,
+    "ave3f": 1.0,
+    "carried": 1.0,
+    "wchg": 0.8463,
+    "hweight": 1.0,
+    "gate": 1.0,
+    "affiliation": 1.0,
+    "prize": 1.0,
+    "added_time": 0.0
+   },
+   "time_parseable_rate": 0.0
+  },
+  "2025": {
+   "races_sampled": 60,
+   "finishers": 814,
+   "rates": {
+    "time": 1.0,
+    "margin": 0.9263,
+    "l3f": 1.0,
+    "pass1": 0.4349,
+    "pass2": 0.4742,
+    "pass3": 1.0,
+    "pass4": 1.0,
+    "popularity": 1.0,
+    "win_odds": 1.0,
+    "corrected_time": 0.0,
+    "pci": 1.0,
+    "ave3f": 1.0,
+    "carried": 1.0,
+    "wchg": 0.8821,
+    "hweight": 1.0,
+    "gate": 1.0,
+    "affiliation": 1.0,
+    "prize": 1.0,
+    "added_time": 0.0
+   },
+   "time_parseable_rate": 0.0
+  }
+ },
+ "margin_value_top25": [
+  [
+   "クビ",
+   1198
+  ],
+  [
+   "1/2",
+   663
+  ],
+  [
+   "1 1/4",
+   531
+  ],
+  [
+   "3/4",
+   523
+  ],
+  [
+   "ハナ",
+   435
+  ],
+  [
+   "2 1/2",
+   374
+  ],
+  [
+   "頭",
+   351
+  ],
+  [
+   "1 1/2",
+   312
+  ],
+  [
+   "1 3/4",
+   287
+  ],
+  [
+   "2",
+   274
+  ],
+  [
+   "1",
+   245
+  ],
+  [
+   "3",
+   206
+  ],
+  [
+   "5",
+   175
+  ],
+  [
+   "3 1/2",
+   164
+  ],
+  [
+   "4",
+   136
+  ],
+  [
+   "大差",
+   126
+  ],
+  [
+   "7",
+   77
+  ],
+  [
+   "6",
+   58
+  ],
+  [
+   "8",
+   42
+  ],
+  [
+   "9",
+   20
+  ],
+  [
+   "同着",
+   15
+  ],
+  [
+   "10",
+   13
+  ]
+ ],
+ "cells_2024_venue_surf_dist": {
+  "cells": 99,
+  "races": 3327,
+  "median_races_per_cell": 25,
+  "pct_cells_ge3": 0.879,
+  "pct_cells_ge5": 0.828,
+  "pct_races_in_cells_ge5": 0.99
+ },
+ "cells_2024_venue_surf_dist_going": {
+  "cells": 266,
+  "races": 3327,
+  "median_races_per_cell": 5.0,
+  "pct_cells_ge3": 0.673,
+  "pct_cells_ge5": 0.508,
+  "pct_races_in_cells_ge5": 0.917
+ },
+ "cells_2024_date_venue_surf": {
+  "cells": 576,
+  "races": 3327,
+  "median_races_per_cell": 6.0,
+  "pct_cells_ge3": 1.0,
+  "pct_cells_ge5": 0.91,
+  "pct_races_in_cells_ge5": 0.938
+ },
+ "cells_2024_venue_surf_distband": {
+  "cells": 69,
+  "races": 3327,
+  "median_races_per_cell": 38,
+  "pct_cells_ge3": 0.942,
+  "pct_cells_ge5": 0.913,
+  "pct_races_in_cells_ge5": 0.996
+ },
+ "sparsity_2023_cells": {
+  "jockey_venue": {
+   "cells": 1049,
+   "median": 24,
+   "pct_cells_lt5": 0.192,
+   "pct_cells_lt10": 0.323
+  },
+  "jockey_venue_band": {
+   "cells": 3258,
+   "median": 6,
+   "pct_cells_lt5": 0.423,
+   "pct_cells_lt10": 0.605
+  },
+  "trainer_venue": {
+   "cells": 1891,
+   "median": 15,
+   "pct_cells_lt5": 0.137,
+   "pct_cells_lt10": 0.334
+  }
+ },
+ "sparsity_2024_applied_static2023": {
+  "jockey_venue": {
+   "1-4": 0.0137,
+   "10+": 0.8617,
+   "5-9": 0.0209,
+   "zero": 0.1036
+  },
+  "jockey_venue_band": {
+   "1-4": 0.0645,
+   "10+": 0.7343,
+   "5-9": 0.086,
+   "zero": 0.1152
+  },
+  "trainer_venue": {
+   "1-4": 0.0199,
+   "10+": 0.8828,
+   "5-9": 0.0644,
+   "zero": 0.0329
+  },
+  "note": "static prior-year (2023) counts applied to 2024 entries; approximation for sparsity sizing"
+ },
+ "links_coverage_2014_2025_flat": {
+  "entries": 563744,
+  "linked": 563744
+ },
+ "csv_race_rows_by_year": {
+  "2014": {
+   "races": 3451,
+   "abbr_nonempty": 3451,
+   "classcode_nonempty": 3451
+  },
+  "2015": {
+   "races": 3454,
+   "abbr_nonempty": 3454,
+   "classcode_nonempty": 3454
+  },
+  "2016": {
+   "races": 6908,
+   "abbr_nonempty": 6908,
+   "classcode_nonempty": 6908
+  },
+  "2017": {
+   "races": 3455,
+   "abbr_nonempty": 3455,
+   "classcode_nonempty": 3455
+  },
+  "2018": {
+   "races": 3454,
+   "abbr_nonempty": 3454,
+   "classcode_nonempty": 3454
+  },
+  "2019": {
+   "races": 3452,
+   "abbr_nonempty": 3452,
+   "classcode_nonempty": 3452
+  },
+  "2020": {
+   "races": 3456,
+   "abbr_nonempty": 3456,
+   "classcode_nonempty": 3456
+  },
+  "2021": {
+   "races": 3456,
+   "abbr_nonempty": 3456,
+   "classcode_nonempty": 3456
+  },
+  "2022": {
+   "races": 3456,
+   "abbr_nonempty": 3456,
+   "classcode_nonempty": 3456
+  },
+  "2023": {
+   "races": 3456,
+   "abbr_nonempty": 3456,
+   "classcode_nonempty": 3456
+  },
+  "2024": {
+   "races": 3454,
+   "abbr_nonempty": 3454,
+   "classcode_nonempty": 3454
+  },
+  "2025": {
+   "races": 3455,
+   "abbr_nonempty": 3455,
+   "classcode_nonempty": 3455
+  }
+ },
+ "csv_crosstab_classcode_x_category_top40": [
+  {
+   "code": "7",
+   "category": "maiden",
+   "n": 16020
+  },
+  {
+   "code": "23",
+   "category": "other_named",
+   "n": 6746
+  },
+  {
+   "code": "23",
+   "category": "win1",
+   "n": 6146
+  },
+  {
+   "code": "15",
+   "category": "new",
+   "n": 3820
+  },
+  {
+   "code": "43",
+   "category": "win2",
+   "n": 3083
+  },
+  {
+   "code": "43",
+   "category": "other_named",
+   "n": 2737
+  },
+  {
+   "code": "131",
+   "category": "other_named",
+   "n": 1585
+  },
+  {
+   "code": "67",
+   "category": "win3",
+   "n": 1370
+  },
+  {
+   "code": "67",
+   "category": "other_named",
+   "n": 1157
+  },
+  {
+   "code": "163",
+   "category": "other_named",
+   "n": 948
+  },
+  {
+   "code": "179",
+   "category": "other_named",
+   "n": 511
+  },
+  {
+   "code": "115",
+   "category": "other_named",
+   "n": 442
+  },
+  {
+   "code": "195",
+   "category": "other_named",
+   "n": 333
+  },
+  {
+   "code": "147",
+   "category": "other_named",
+   "n": 9
+  }
+ ],
+ "csv_crosstab_signcode_x_category_top40": [
+  {
+   "code": "003",
+   "category": "maiden",
+   "n": 4794
+  },
+  {
+   "code": "A03",
+   "category": "maiden",
+   "n": 4335
+  },
+  {
+   "code": "A03",
+   "category": "other_named",
+   "n": 4317
+  },
+  {
+   "code": "023",
+   "category": "maiden",
+   "n": 2168
+  },
+  {
+   "code": "A00",
+   "category": "maiden",
+   "n": 2096
+  },
+  {
+   "code": "003",
+   "category": "other_named",
+   "n": 2084
+  },
+  {
+   "code": "A04",
+   "category": "other_named",
+   "n": 1952
+  },
+  {
+   "code": "A03",
+   "category": "new",
+   "n": 1763
+  },
+  {
+   "code": "000",
+   "category": "maiden",
+   "n": 1752
+  },
+  {
+   "code": "N04",
+   "category": "other_named",
+   "n": 1418
+  },
+  {
+   "code": "A03",
+   "category": "win1",
+   "n": 1287
+  },
+  {
+   "code": "003",
+   "category": "win1",
+   "n": 1162
+  },
+  {
+   "code": "A00",
+   "category": "other_named",
+   "n": 1142
+  },
+  {
+   "code": "A03",
+   "category": "win2",
+   "n": 1074
+  },
+  {
+   "code": "023",
+   "category": "other_named",
+   "n": 1052
+  },
+  {
+   "code": "003",
+   "category": "new",
+   "n": 945
+  },
+  {
+   "code": "A04",
+   "category": "win1",
+   "n": 847
+  },
+  {
+   "code": "A00",
+   "category": "win1",
+   "n": 833
+  },
+  {
+   "code": "A04",
+   "category": "win2",
+   "n": 803
+  },
+  {
+   "code": "A04",
+   "category": "win3",
+   "n": 752
+  },
+  {
+   "code": "020",
+   "category": "maiden",
+   "n": 729
+  },
+  {
+   "code": "000",
+   "category": "win1",
+   "n": 717
+  },
+  {
+   "code": "N01",
+   "category": "other_named",
+   "n": 688
+  },
+  {
+   "code": "A00",
+   "category": "win2",
+   "n": 653
+  },
+  {
+   "code": "023",
+   "category": "win1",
+   "n": 575
+  },
+  {
+   "code": "A00",
+   "category": "new",
+   "n": 459
+  },
+  {
+   "code": "020",
+   "category": "win1",
+   "n": 356
+  },
+  {
+   "code": "A03",
+   "category": "win3",
+   "n": 336
+  },
+  {
+   "code": "023",
+   "category": "new",
+   "n": 323
+  },
+  {
+   "code": "000",
+   "category": "other_named",
+   "n": 321
+  },
+  {
+   "code": "000",
+   "category": "new",
+   "n": 234
+  },
+  {
+   "code": "A00",
+   "category": "win3",
+   "n": 230
+  },
+  {
+   "code": "N21",
+   "category": "other_named",
+   "n": 221
+  },
+  {
+   "code": "N03",
+   "category": "other_named",
+   "n": 204
+  },
+  {
+   "code": "020",
+   "category": "other_named",
+   "n": 183
+  },
+  {
+   "code": "023",
+   "category": "win2",
+   "n": 167
+  },
+  {
+   "code": "004",
+   "category": "win1",
+   "n": 144
+  },
+  {
+   "code": "002",
+   "category": "other_named",
+   "n": 142
+  },
+  {
+   "code": "002",
+   "category": "win1",
+   "n": 138
+  },
+  {
+   "code": "002",
+   "category": "maiden",
+   "n": 124
+  }
+ ],
+ "jv_tsv_ra": {
+  "files": 18,
+  "latest_file": "racelab_live_refresh_20261126_210238.tsv",
+  "type_counts": {
+   "O1": 72,
+   "O2": 72,
+   "O3": 72,
+   "O4": 72,
+   "O5": 72,
+   "O6": 72,
+   "RA": 132,
+   "SE": 1884
+  },
+  "ra_record_lengths": [
+   1133,
+   1133,
+   1133
+  ],
+  "ra_first_record": "RA720261124202611210303050110000　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　                                                                                                                                                                                                                                                                                                                                                                        　　　　　　　　　　　　　　　　　　　0000  110233703000000000703　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　170000002400    000590000002400000015000000089000000590000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000009450000151515204071106116126128124126126123000000000000000000000000000000000000000000000000000029341937549911(*3,11,15)(1,5)14(2,4)-(7,8)(10,12)(6,13)9                            21(*3,11)(1,15)(5,14)2(7,4)(10,8,12)(6,9,13)                            31(3,*11)15(1,5)14,12(7,2)4(10,8,13)9,6                                 41(*3,11,15)1,5(7,14,12)-(10,2)(6,8,4,13)9                              2\r\n"
+ },
+ "jvd_cache_sample": {
+  "decoded_lines": 288,
+  "type_prefixes": {
+   "H1": 288
+  },
+  "sample_head": "H152006010520060105060101011616777777730000000000000000000000000000000000000000000001000000169840302"
+ }
+}

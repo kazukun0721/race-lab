@@ -1,0 +1,30 @@
+[     0.0s] loading pedigree + DC grade map ...
+[     0.2s] pedigree rows: 215986, DC races: 140469
+[     0.2s] loading archive races/entries 2014..2026-11-23 (flat only) ...
+[     0.4s] flat races 2014..2026-11-23: 42971
+[     8.0s] entries loaded: 605689
+[     8.5s] entries with last-3F rank: 601619
+[     8.5s] race days: 1403
+[     8.5s] shadow_issue: manifest=C:\keiba-ai\experiments\weekend-load\manifest-jv-20261129.json races=24 dates=['2026-11-29'] train_before=2026-11-28 going_map=0 races
+[     8.5s] building features day by day ...
+[     8.5s] day 0/1403 rows=0
+[     8.8s] day 100/1403 rows=0
+[     9.0s] day 200/1403 rows=0
+[     9.3s] day 300/1403 rows=0
+[     9.5s] day 400/1403 rows=0
+[    11.5s] day 500/1403 rows=27566
+[    14.3s] day 600/1403 rows=69251
+[    17.2s] day 700/1403 rows=111028
+[    20.2s] day 800/1403 rows=154309
+[    22.9s] day 900/1403 rows=196758
+[    26.0s] day 1000/1403 rows=239114
+[    29.2s] day 1100/1403 rows=281980
+[    31.8s] day 1200/1403 rows=324160
+[    35.1s] day 1300/1403 rows=367137
+[    37.7s] day 1400/1403 rows=408825
+[    37.7s] feature rows total: 409500
+[    37.7s] DE load error for 20261129: ValueError('RA: bad framing at 0')
+[    37.7s] target rows: 318 (jump races skipped: 1)
+[    47.8s] WROTE C:\keiba-ai\experiments\nextgen-2026-11-26\shadow_pred_20261129_f_a.json
+[    47.8s] WROTE C:\keiba-ai\experiments\nextgen-2026-11-26\shadow_feat_20261129_f_a.json
+SHADOW DONE

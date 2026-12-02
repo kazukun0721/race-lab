@@ -1,0 +1,83 @@
+{
+ "host": "pfdcfdcosyhbxbdqubjq.supabase.co",
+ "tables": {
+  "ai_predictions": {
+   "status": 200,
+   "body": "[]"
+  },
+  "bet_ai_advice": {
+   "status": 200,
+   "body": "[]"
+  },
+  "group_members": {
+   "status": 401,
+   "body": "{\"code\":\"42501\",\"details\":null,\"hint\":\"Grant the required privileges to the current role with: GRANT SELECT ON public.group_members TO anon;\",\"message\":\"permission denied for table group_members\"}"
+  },
+  "horse_entries": {
+   "status": 200,
+   "body": "[]"
+  },
+  "horse_odds": {
+   "status": 200,
+   "body": "[]"
+  },
+  "horse_races": {
+   "status": 200,
+   "body": "[]"
+  },
+  "prediction_ai_review": {
+   "status": 200,
+   "body": "[]"
+  },
+  "prediction_marks": {
+   "status": 401,
+   "body": "{\"code\":\"42501\",\"details\":null,\"hint\":\"Grant the required privileges to the current role with: GRANT SELECT ON public.prediction_marks TO anon;\",\"message\":\"permission denied for table prediction_marks\"}"
+  },
+  "predictions": {
+   "status": 200,
+   "body": "[]"
+  },
+  "profiles": {
+   "status": 404,
+   "body": "{\"code\":\"PGRST205\",\"details\":null,\"hint\":null,\"message\":\"Could not find the table 'public.profiles' in the schema cache\"}"
+  }
+ },
+ "rpcs": {
+  "admin_invite_member": {
+   "status": 404,
+   "body": "{\"code\":\"PGRST202\",\"details\":\"Searched for the function public.admin_invite_member without parameters or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.\",\"hint\":null,\"message\":\"Could not find the function public.admin_invite_member without parameters in the"
+  },
+  "admin_set_member_status": {
+   "status": 404,
+   "body": "{\"code\":\"PGRST202\",\"details\":\"Searched for the function public.admin_set_member_status without parameters or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.\",\"hint\":null,\"message\":\"Could not find the function public.admin_set_member_status without parameter"
+  },
+  "get_ranking": {
+   "status": 401,
+   "body": "{\"code\":\"42501\",\"details\":null,\"hint\":null,\"message\":\"permission denied for function get_ranking\"}"
+  },
+  "my_real_bets": {
+   "status": 404,
+   "body": "{\"code\":\"PGRST202\",\"details\":\"Searched for the function public.my_real_bets without parameters or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.\",\"hint\":null,\"message\":\"Could not find the function public.my_real_bets without parameters in the schema cache\""
+  },
+  "race_lab_model_metrics": {
+   "status": 401,
+   "body": "{\"code\":\"42501\",\"details\":null,\"hint\":null,\"message\":\"permission denied for function race_lab_model_metrics\"}"
+  },
+  "real_bet_ranking": {
+   "status": 404,
+   "body": "{\"code\":\"PGRST202\",\"details\":\"Searched for the function public.real_bet_ranking without parameters or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.\",\"hint\":null,\"message\":\"Could not find the function public.real_bet_ranking without parameters in the schem"
+  },
+  "record_real_bet": {
+   "status": 404,
+   "body": "{\"code\":\"PGRST202\",\"details\":\"Searched for the function public.record_real_bet without parameters or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.\",\"hint\":null,\"message\":\"Could not find the function public.record_real_bet without parameters in the schema "
+  },
+  "workspace_edit_prediction": {
+   "status": 404,
+   "body": "{\"code\":\"PGRST202\",\"details\":\"Searched for the function public.workspace_edit_prediction without parameters or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.\",\"hint\":null,\"message\":\"Could not find the function public.workspace_edit_prediction without param"
+  }
+ },
+ "auth_settings": {
+  "status": 200,
+  "body": "{\"external\":{\"anonymous_users\":false,\"apple\":false,\"azure\":false,\"bitbucket\":false,\"discord\":false,\"facebook\":false,\"snapchat\":false,\"figma\":false,\"fly\":false,\"github\":false,\"gitlab\":false,\"google\":fa"
+ }
+}

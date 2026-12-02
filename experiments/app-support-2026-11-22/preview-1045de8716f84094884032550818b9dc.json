@@ -1,0 +1,582 @@
+{
+  "mode": "retrospective",
+  "batch_id": "1045de8716f84094884032550818b9dc",
+  "predictions": [
+    {
+      "race_id": "91ee6ce2-112e-55a8-945f-c9c8fd1f45e4",
+      "horse_number": 1,
+      "prediction_mode": "hit",
+      "model_version": "lightgbm-history-sha256:6567407f21de549e6d7f4cc38ad4bdf8e3803323702056b8ad70f8b033f38736",
+      "win_probability": 0.11205141614353861,
+      "created_at": "2026-11-22T11:41:34.787745+00:00",
+      "reason": "実測｜直近30走以内の同場・同馬場種別・距離±200mは0件。\n推定｜SHAP（生スコア） 直近3走の着順比 +0.759、前走距離 +0.453、過去3着以内率 +0.267。\nリスク｜類似条件の観測が10件未満、過去成績の訂正前版は未確認、過去レースでの画面検証用。",
+      "evidence": {
+        "observed": {
+          "recent_starts": 8,
+          "similar_starts": 0,
+          "similar_wins": 0,
+          "similar_win_rate": null
+        },
+        "estimated": [
+          {
+            "feature": "hist_last3_finish_pct",
+            "margin_contribution": 0.7586559364623339
+          },
+          {
+            "feature": "hist_last_distance",
+            "margin_contribution": 0.45270507413402844
+          },
+          {
+            "feature": "hist_top3_rate",
+            "margin_contribution": 0.2671695594169291
+          }
+        ],
+        "risks": [
+          "類似条件の観測が10件未満",
+          "過去成績の訂正前版は未確認",
+          "過去レースでの画面検証用"
+        ]
+      }
+    },
+    {
+      "race_id": "91ee6ce2-112e-55a8-945f-c9c8fd1f45e4",
+      "horse_number": 2,
+      "prediction_mode": "hit",
+      "model_version": "lightgbm-history-sha256:6567407f21de549e6d7f4cc38ad4bdf8e3803323702056b8ad70f8b033f38736",
+      "win_probability": 0.10076678108001774,
+      "created_at": "2026-11-22T11:41:34.787745+00:00",
+      "reason": "実測｜直近30走以内の同場・同馬場種別・距離±200mは0件。\n推定｜SHAP（生スコア） 直近3走の着順比 +0.690、過去3着以内率 +0.341、平均着順比 +0.228。\nリスク｜類似条件の観測が10件未満、過去成績の訂正前版は未確認、過去レースでの画面検証用。",
+      "evidence": {
+        "observed": {
+          "recent_starts": 8,
+          "similar_starts": 0,
+          "similar_wins": 0,
+          "similar_win_rate": null
+        },
+        "estimated": [
+          {
+            "feature": "hist_last3_finish_pct",
+            "margin_contribution": 0.6899942509348554
+          },
+          {
+            "feature": "hist_top3_rate",
+            "margin_contribution": 0.3406458497886582
+          },
+          {
+            "feature": "hist_avg_finish_pct",
+            "margin_contribution": 0.2280446296671899
+          }
+        ],
+        "risks": [
+          "類似条件の観測が10件未満",
+          "過去成績の訂正前版は未確認",
+          "過去レースでの画面検証用"
+        ]
+      }
+    },
+    {
+      "race_id": "91ee6ce2-112e-55a8-945f-c9c8fd1f45e4",
+      "horse_number": 3,
+      "prediction_mode": "hit",
+      "model_version": "lightgbm-history-sha256:6567407f21de549e6d7f4cc38ad4bdf8e3803323702056b8ad70f8b033f38736",
+      "win_probability": 0.058586560211425553,
+      "created_at": "2026-11-22T11:41:34.787745+00:00",
+      "reason": "実測｜直近30走以内の同場・同馬場種別・距離±200mは3件、0勝（0.0%）。\n推定｜SHAP（生スコア） 直近3走の着順比 +0.720、過去3着以内率 +0.188、前走距離 +0.175。\nリスク｜類似条件の観測が10件未満、過去成績の訂正前版は未確認、過去レースでの画面検証用。",
+      "evidence": {
+        "observed": {
+          "recent_starts": 22,
+          "similar_starts": 3,
+          "similar_wins": 0,
+          "similar_win_rate": 0.0
+        },
+        "estimated": [
+          {
+            "feature": "hist_last3_finish_pct",
+            "margin_contribution": 0.7196284326848105
+          },
+          {
+            "feature": "hist_top3_rate",
+            "margin_contribution": 0.18779283461211846
+          },
+          {
+            "feature": "hist_last_distance",
+            "margin_contribution": 0.17486426447046235
+          }
+        ],
+        "risks": [
+          "類似条件の観測が10件未満",
+          "過去成績の訂正前版は未確認",
+          "過去レースでの画面検証用"
+        ]
+      }
+    },
+    {
+      "race_id": "91ee6ce2-112e-55a8-945f-c9c8fd1f45e4",
+      "horse_number": 4,
+      "prediction_mode": "hit",
+      "model_version": "lightgbm-history-sha256:6567407f21de549e6d7f4cc38ad4bdf8e3803323702056b8ad70f8b033f38736",
+      "win_probability": 0.09960477714110501,
+      "created_at": "2026-11-22T11:41:34.787745+00:00",
+      "reason": "実測｜直近30走以内の同場・同馬場種別・距離±200mは0件。\n推定｜SHAP（生スコア） 直近3走の着順比 +0.740、過去3着以内率 +0.360、平均着順比 +0.224。\nリスク｜類似条件の観測が10件未満、過去成績の訂正前版は未確認、過去レースでの画面検証用。",
+      "evidence": {
+        "observed": {
+          "recent_starts": 9,
+          "similar_starts": 0,
+          "similar_wins": 0,
+          "similar_win_rate": null
+        },
+        "estimated": [
+          {
+            "feature": "hist_last3_finish_pct",
+            "margin_contribution": 0.7404927984317407
+          },
+          {
+            "feature": "hist_top3_rate",
+            "margin_contribution": 0.3600050139634302
+          },
+          {
+            "feature": "hist_avg_finish_pct",
+            "margin_contribution": 0.22406747623367795
+          }
+        ],
+        "risks": [
+          "類似条件の観測が10件未満",
+          "過去成績の訂正前版は未確認",
+          "過去レースでの画面検証用"
+        ]
+      }
+    },
+    {
+      "race_id": "91ee6ce2-112e-55a8-945f-c9c8fd1f45e4",
+      "horse_number": 5,
+      "prediction_mode": "hit",
+      "model_version": "lightgbm-history-sha256:6567407f21de549e6d7f4cc38ad4bdf8e3803323702056b8ad70f8b033f38736",
+      "win_probability": 0.07024270202610773,
+      "created_at": "2026-11-22T11:41:34.787745+00:00",
+      "reason": "実測｜直近30走以内の同場・同馬場種別・距離±200mは1件、1勝（100.0%）。\n推定｜SHAP（生スコア） 直近3走の着順比 +0.611、過去3着以内率 +0.239、平均着順比 +0.184。\nリスク｜類似条件の観測が10件未満、過去成績の訂正前版は未確認、過去レースでの画面検証用。",
+      "evidence": {
+        "observed": {
+          "recent_starts": 11,
+          "similar_starts": 1,
+          "similar_wins": 1,
+          "similar_win_rate": 1.0
+        },
+        "estimated": [
+          {
+            "feature": "hist_last3_finish_pct",
+            "margin_contribution": 0.6114738009972392
+          },
+          {
+            "feature": "hist_top3_rate",
+            "margin_contribution": 0.23909617026170488
+          },
+          {
+            "feature": "hist_avg_finish_pct",
+            "margin_contribution": 0.18404665357970124
+          }
+        ],
+        "risks": [
+          "類似条件の観測が10件未満",
+          "過去成績の訂正前版は未確認",
+          "過去レースでの画面検証用"
+        ]
+      }
+    },
+    {
+      "race_id": "91ee6ce2-112e-55a8-945f-c9c8fd1f45e4",
+      "horse_number": 6,
+      "prediction_mode": "hit",
+      "model_version": "lightgbm-history-sha256:6567407f21de549e6d7f4cc38ad4bdf8e3803323702056b8ad70f8b033f38736",
+      "win_probability": 0.041297986676951524,
+      "created_at": "2026-11-22T11:41:34.787745+00:00",
+      "reason": "実測｜直近30走以内の同場・同馬場種別・距離±200mは0件。\n推定｜SHAP（生スコア） 直近3走の着順比 +0.316、過去3着以内率 +0.213、過去走数 +0.064。\nリスク｜類似条件の観測が10件未満、過去成績の訂正前版は未確認、過去レースでの画面検証用。",
+      "evidence": {
+        "observed": {
+          "recent_starts": 11,
+          "similar_starts": 0,
+          "similar_wins": 0,
+          "similar_win_rate": null
+        },
+        "estimated": [
+          {
+            "feature": "hist_last3_finish_pct",
+            "margin_contribution": 0.315824197317845
+          },
+          {
+            "feature": "hist_top3_rate",
+            "margin_contribution": 0.21283538240591604
+          },
+          {
+            "feature": "hist_starts",
+            "margin_contribution": 0.0640414026181547
+          }
+        ],
+        "risks": [
+          "類似条件の観測が10件未満",
+          "過去成績の訂正前版は未確認",
+          "過去レースでの画面検証用"
+        ]
+      }
+    },
+    {
+      "race_id": "91ee6ce2-112e-55a8-945f-c9c8fd1f45e4",
+      "horse_number": 7,
+      "prediction_mode": "hit",
+      "model_version": "lightgbm-history-sha256:6567407f21de549e6d7f4cc38ad4bdf8e3803323702056b8ad70f8b033f38736",
+      "win_probability": 0.06324193163175346,
+      "created_at": "2026-11-22T11:41:34.787745+00:00",
+      "reason": "実測｜直近30走以内の同場・同馬場種別・距離±200mは0件。\n推定｜SHAP（生スコア） 直近3走の着順比 +0.650、過去3着以内率 +0.211、平均着順比 +0.121。\nリスク｜類似条件の観測が10件未満、過去成績の訂正前版は未確認、過去レースでの画面検証用。",
+      "evidence": {
+        "observed": {
+          "recent_starts": 12,
+          "similar_starts": 0,
+          "similar_wins": 0,
+          "similar_win_rate": null
+        },
+        "estimated": [
+          {
+            "feature": "hist_last3_finish_pct",
+            "margin_contribution": 0.6498815894069092
+          },
+          {
+            "feature": "hist_top3_rate",
+            "margin_contribution": 0.21114487027264886
+          },
+          {
+            "feature": "hist_avg_finish_pct",
+            "margin_contribution": 0.12147821976703257
+          }
+        ],
+        "risks": [
+          "類似条件の観測が10件未満",
+          "過去成績の訂正前版は未確認",
+          "過去レースでの画面検証用"
+        ]
+      }
+    },
+    {
+      "race_id": "91ee6ce2-112e-55a8-945f-c9c8fd1f45e4",
+      "horse_number": 8,
+      "prediction_mode": "hit",
+      "model_version": "lightgbm-history-sha256:6567407f21de549e6d7f4cc38ad4bdf8e3803323702056b8ad70f8b033f38736",
+      "win_probability": 0.006264063982737764,
+      "created_at": "2026-11-22T11:41:34.787745+00:00",
+      "reason": "実測｜直近30走以内の同場・同馬場種別・距離±200mは1件、0勝（0.0%）。\n推定｜SHAP（生スコア） 過去走数 -0.674、直近3走の着順比 -0.441、前走からの日数 -0.113。\nリスク｜類似条件の観測が10件未満、過去成績の訂正前版は未確認、過去レースでの画面検証用。",
+      "evidence": {
+        "observed": {
+          "recent_starts": 30,
+          "similar_starts": 1,
+          "similar_wins": 0,
+          "similar_win_rate": 0.0
+        },
+        "estimated": [
+          {
+            "feature": "hist_starts",
+            "margin_contribution": -0.6738854524845098
+          },
+          {
+            "feature": "hist_last3_finish_pct",
+            "margin_contribution": -0.4408317838502518
+          },
+          {
+            "feature": "hist_days_since",
+            "margin_contribution": -0.11274460493013916
+          }
+        ],
+        "risks": [
+          "類似条件の観測が10件未満",
+          "過去成績の訂正前版は未確認",
+          "過去レースでの画面検証用"
+        ]
+      }
+    },
+    {
+      "race_id": "91ee6ce2-112e-55a8-945f-c9c8fd1f45e4",
+      "horse_number": 9,
+      "prediction_mode": "hit",
+      "model_version": "lightgbm-history-sha256:6567407f21de549e6d7f4cc38ad4bdf8e3803323702056b8ad70f8b033f38736",
+      "win_probability": 0.09244138164426201,
+      "created_at": "2026-11-22T11:41:34.787745+00:00",
+      "reason": "実測｜直近30走以内の同場・同馬場種別・距離±200mは1件、0勝（0.0%）。\n推定｜SHAP（生スコア） 直近3走の着順比 +0.763、過去3着以内率 +0.288、平均着順比 +0.196。\nリスク｜類似条件の観測が10件未満、過去成績の訂正前版は未確認、過去レースでの画面検証用。",
+      "evidence": {
+        "observed": {
+          "recent_starts": 9,
+          "similar_starts": 1,
+          "similar_wins": 0,
+          "similar_win_rate": 0.0
+        },
+        "estimated": [
+          {
+            "feature": "hist_last3_finish_pct",
+            "margin_contribution": 0.7627343099947643
+          },
+          {
+            "feature": "hist_top3_rate",
+            "margin_contribution": 0.2882536843165465
+          },
+          {
+            "feature": "hist_avg_finish_pct",
+            "margin_contribution": 0.19552943464044206
+          }
+        ],
+        "risks": [
+          "類似条件の観測が10件未満",
+          "過去成績の訂正前版は未確認",
+          "過去レースでの画面検証用"
+        ]
+      }
+    },
+    {
+      "race_id": "91ee6ce2-112e-55a8-945f-c9c8fd1f45e4",
+      "horse_number": 10,
+      "prediction_mode": "hit",
+      "model_version": "lightgbm-history-sha256:6567407f21de549e6d7f4cc38ad4bdf8e3803323702056b8ad70f8b033f38736",
+      "win_probability": 0.01945829283258344,
+      "created_at": "2026-11-22T11:41:34.787745+00:00",
+      "reason": "実測｜直近30走以内の同場・同馬場種別・距離±200mは0件。\n推定｜SHAP（生スコア） 直近3走の着順比 -0.509、過去3着以内率 +0.275、前走距離 +0.215。\nリスク｜類似条件の観測が10件未満、過去成績の訂正前版は未確認、過去レースでの画面検証用。",
+      "evidence": {
+        "observed": {
+          "recent_starts": 18,
+          "similar_starts": 0,
+          "similar_wins": 0,
+          "similar_win_rate": null
+        },
+        "estimated": [
+          {
+            "feature": "hist_last3_finish_pct",
+            "margin_contribution": -0.5086148580937697
+          },
+          {
+            "feature": "hist_top3_rate",
+            "margin_contribution": 0.2749848154646147
+          },
+          {
+            "feature": "hist_last_distance",
+            "margin_contribution": 0.21501339309917875
+          }
+        ],
+        "risks": [
+          "類似条件の観測が10件未満",
+          "過去成績の訂正前版は未確認",
+          "過去レースでの画面検証用"
+        ]
+      }
+    },
+    {
+      "race_id": "91ee6ce2-112e-55a8-945f-c9c8fd1f45e4",
+      "horse_number": 11,
+      "prediction_mode": "hit",
+      "model_version": "lightgbm-history-sha256:6567407f21de549e6d7f4cc38ad4bdf8e3803323702056b8ad70f8b033f38736",
+      "win_probability": 0.05179202212769966,
+      "created_at": "2026-11-22T11:41:34.787745+00:00",
+      "reason": "実測｜直近30走以内の同場・同馬場種別・距離±200mは2件、0勝（0.0%）。\n推定｜SHAP（生スコア） 直近3走の着順比 +0.792、過去走数 -0.527、前走距離 +0.280。\nリスク｜類似条件の観測が10件未満、過去成績の訂正前版は未確認、過去レースでの画面検証用。",
+      "evidence": {
+        "observed": {
+          "recent_starts": 30,
+          "similar_starts": 2,
+          "similar_wins": 0,
+          "similar_win_rate": 0.0
+        },
+        "estimated": [
+          {
+            "feature": "hist_last3_finish_pct",
+            "margin_contribution": 0.7915102708371051
+          },
+          {
+            "feature": "hist_starts",
+            "margin_contribution": -0.526890425373738
+          },
+          {
+            "feature": "hist_last_distance",
+            "margin_contribution": 0.28003864082148683
+          }
+        ],
+        "risks": [
+          "類似条件の観測が10件未満",
+          "過去成績の訂正前版は未確認",
+          "過去レースでの画面検証用"
+        ]
+      }
+    },
+    {
+      "race_id": "91ee6ce2-112e-55a8-945f-c9c8fd1f45e4",
+      "horse_number": 12,
+      "prediction_mode": "hit",
+      "model_version": "lightgbm-history-sha256:6567407f21de549e6d7f4cc38ad4bdf8e3803323702056b8ad70f8b033f38736",
+      "win_probability": 0.05138813216697793,
+      "created_at": "2026-11-22T11:41:34.787745+00:00",
+      "reason": "実測｜直近30走以内の同場・同馬場種別・距離±200mは1件、1勝（100.0%）。\n推定｜SHAP（生スコア） 直近3走の着順比 +0.734、前走からの日数 -0.531、前走距離 +0.401。\nリスク｜類似条件の観測が10件未満、過去成績の訂正前版は未確認、過去レースでの画面検証用。",
+      "evidence": {
+        "observed": {
+          "recent_starts": 21,
+          "similar_starts": 1,
+          "similar_wins": 1,
+          "similar_win_rate": 1.0
+        },
+        "estimated": [
+          {
+            "feature": "hist_last3_finish_pct",
+            "margin_contribution": 0.7336975633801491
+          },
+          {
+            "feature": "hist_days_since",
+            "margin_contribution": -0.530949928352998
+          },
+          {
+            "feature": "hist_last_distance",
+            "margin_contribution": 0.40057967888491053
+          }
+        ],
+        "risks": [
+          "類似条件の観測が10件未満",
+          "過去成績の訂正前版は未確認",
+          "過去レースでの画面検証用"
+        ]
+      }
+    },
+    {
+      "race_id": "91ee6ce2-112e-55a8-945f-c9c8fd1f45e4",
+      "horse_number": 13,
+      "prediction_mode": "hit",
+      "model_version": "lightgbm-history-sha256:6567407f21de549e6d7f4cc38ad4bdf8e3803323702056b8ad70f8b033f38736",
+      "win_probability": 0.12553918086952726,
+      "created_at": "2026-11-22T11:41:34.787745+00:00",
+      "reason": "実測｜直近30走以内の同場・同馬場種別・距離±200mは0件。\n推定｜SHAP（生スコア） 直近3走の着順比 +0.774、過去3着以内率 +0.293、前走距離 +0.259。\nリスク｜類似条件の観測が10件未満、過去成績の訂正前版は未確認、過去レースでの画面検証用。",
+      "evidence": {
+        "observed": {
+          "recent_starts": 10,
+          "similar_starts": 0,
+          "similar_wins": 0,
+          "similar_win_rate": null
+        },
+        "estimated": [
+          {
+            "feature": "hist_last3_finish_pct",
+            "margin_contribution": 0.7742807134415124
+          },
+          {
+            "feature": "hist_top3_rate",
+            "margin_contribution": 0.29343453861315727
+          },
+          {
+            "feature": "hist_last_distance",
+            "margin_contribution": 0.25939707127763656
+          }
+        ],
+        "risks": [
+          "類似条件の観測が10件未満",
+          "過去成績の訂正前版は未確認",
+          "過去レースでの画面検証用"
+        ]
+      }
+    },
+    {
+      "race_id": "91ee6ce2-112e-55a8-945f-c9c8fd1f45e4",
+      "horse_number": 14,
+      "prediction_mode": "hit",
+      "model_version": "lightgbm-history-sha256:6567407f21de549e6d7f4cc38ad4bdf8e3803323702056b8ad70f8b033f38736",
+      "win_probability": 0.013420169366480583,
+      "created_at": "2026-11-22T11:41:34.787745+00:00",
+      "reason": "実測｜直近30走以内の同場・同馬場種別・距離±200mは1件、0勝（0.0%）。\n推定｜SHAP（生スコア） 過去走数 -0.676、過去3着以内率 +0.172、直近5走の着順比 -0.058。\nリスク｜類似条件の観測が10件未満、過去成績の訂正前版は未確認、過去レースでの画面検証用。",
+      "evidence": {
+        "observed": {
+          "recent_starts": 30,
+          "similar_starts": 1,
+          "similar_wins": 0,
+          "similar_win_rate": 0.0
+        },
+        "estimated": [
+          {
+            "feature": "hist_starts",
+            "margin_contribution": -0.6760971798532519
+          },
+          {
+            "feature": "hist_top3_rate",
+            "margin_contribution": 0.17233004133702623
+          },
+          {
+            "feature": "hist_last5_finish_pct",
+            "margin_contribution": -0.05826608657952258
+          }
+        ],
+        "risks": [
+          "類似条件の観測が10件未満",
+          "過去成績の訂正前版は未確認",
+          "過去レースでの画面検証用"
+        ]
+      }
+    },
+    {
+      "race_id": "91ee6ce2-112e-55a8-945f-c9c8fd1f45e4",
+      "horse_number": 15,
+      "prediction_mode": "hit",
+      "model_version": "lightgbm-history-sha256:6567407f21de549e6d7f4cc38ad4bdf8e3803323702056b8ad70f8b033f38736",
+      "win_probability": 0.03498365784835103,
+      "created_at": "2026-11-22T11:41:34.787745+00:00",
+      "reason": "実測｜直近30走以内の同場・同馬場種別・距離±200mは0件。\n推定｜SHAP（生スコア） 過去3着以内率 +0.360、平均着順比 +0.152、直近5走の着順比 +0.108。\nリスク｜類似条件の観測が10件未満、過去成績の訂正前版は未確認、過去レースでの画面検証用。",
+      "evidence": {
+        "observed": {
+          "recent_starts": 17,
+          "similar_starts": 0,
+          "similar_wins": 0,
+          "similar_win_rate": null
+        },
+        "estimated": [
+          {
+            "feature": "hist_top3_rate",
+            "margin_contribution": 0.35952270684146376
+          },
+          {
+            "feature": "hist_avg_finish_pct",
+            "margin_contribution": 0.15180664275831954
+          },
+          {
+            "feature": "hist_last5_finish_pct",
+            "margin_contribution": 0.10782138657691635
+          }
+        ],
+        "risks": [
+          "類似条件の観測が10件未満",
+          "過去成績の訂正前版は未確認",
+          "過去レースでの画面検証用"
+        ]
+      }
+    },
+    {
+      "race_id": "91ee6ce2-112e-55a8-945f-c9c8fd1f45e4",
+      "horse_number": 16,
+      "prediction_mode": "hit",
+      "model_version": "lightgbm-history-sha256:6567407f21de549e6d7f4cc38ad4bdf8e3803323702056b8ad70f8b033f38736",
+      "win_probability": 0.05892094425048064,
+      "created_at": "2026-11-22T11:41:34.787745+00:00",
+      "reason": "実測｜直近30走以内の同場・同馬場種別・距離±200mは1件、0勝（0.0%）。\n推定｜SHAP（生スコア） 直近3走の着順比 +0.397、過去3着以内率 +0.286、平均着順比 +0.175。\nリスク｜類似条件の観測が10件未満、過去成績の訂正前版は未確認、過去レースでの画面検証用。",
+      "evidence": {
+        "observed": {
+          "recent_starts": 12,
+          "similar_starts": 1,
+          "similar_wins": 0,
+          "similar_win_rate": 0.0
+        },
+        "estimated": [
+          {
+            "feature": "hist_last3_finish_pct",
+            "margin_contribution": 0.39681638618708326
+          },
+          {
+            "feature": "hist_top3_rate",
+            "margin_contribution": 0.28592376117289403
+          },
+          {
+            "feature": "hist_avg_finish_pct",
+            "margin_contribution": 0.17490722485039464
+          }
+        ],
+        "risks": [
+          "類似条件の観測が10件未満",
+          "過去成績の訂正前版は未確認",
+          "過去レースでの画面検証用"
+        ]
+      }
+    }
+  ]
+}

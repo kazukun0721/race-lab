@@ -1,0 +1,5 @@
+frozen: 23 races, 318 horses
+production rows with phase-9 version: 318
+compared=318 missing=0 extra=0
+within-rounding=318 diffs>5e-7=0 max_abs_diff=4.987e-07
+PARITY_OK

@@ -1,0 +1,414 @@
+"use client";
+
+import { useEffect, useState } from "react";
+
+type Race = {
+  race_id: string;
+  race_date: string;
+  venue: string;
+  race_number: number;
+  race_name: string;
+  surface: string;
+  distance_m: number;
+  going: string;
+  declared_horses: number;
+};
+
+type Entry = {
+  horse_number: number;
+  horse_name: string;
+  finish_position: number | null;
+  jockey: string | null;
+  trainer: string | null;
+  win_odds: number | null;
+  horse_id: string | null;
+};
+
+type HorseHistory = {
+  race_id: string;
+  race_date: string;
+  venue: string;
+  race_name: string;
+  horse_number: number;
+  finish_position: number | null;
+  win_odds: number | null;
+};
+
+type HorseDetail = {
+  horse_name: string;
+  horse_id: string;
+  starts: number;
+  wins: number;
+  top3: number;
+  history: HorseHistory[];
+};
+
+type Stats = {
+  races: number;
+  entries: number;
+  linked_entries: number;
+  identified_horses: number;
+  link_rate: number;
+};
+
+const venues = [
+  "札幌", "函館", "福島", "新潟", "東京",
+  "中山", "中京", "京都", "阪神", "小倉",
+];
+
+const buttonStyle: React.CSSProperties = {
+  padding: "9px 14px",
+  borderRadius: 8,
+  border: "1px solid #64748b",
+  cursor: "pointer",
+};
+
+const cardStyle: React.CSSProperties = {
+  background: "#172033",
+  border: "1px solid #334155",
+  borderRadius: 12,
+  padding: 16,
+};
+
+async function getJson<T>(url: string): Promise<T> {
+  const response = await fetch(url, { cache: "no-store" });
+  const json = await response.json();
+
+  if (!response.ok) {
+    throw new Error(json.error || json.detail || "取得に失敗しました");
+  }
+
+  return json as T;
+}
+
+export default function HistoryPage() {
+  const [year, setYear] = useState("2026");
+  const [venue, setVenue] = useState("");
+  const [races, setRaces] = useState<Race[]>([]);
+  const [offset, setOffset] = useState(0);
+  const [selectedRace, setSelectedRace] = useState<Race | null>(null);
+  const [entries, setEntries] = useState<Entry[]>([]);
+  const [selectedHorse, setSelectedHorse] = useState<HorseDetail | null>(null);
+  const [stats, setStats] = useState<Stats | null>(null);
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState("");
+
+  useEffect(() => {
+    getJson<Stats>("/api/history/stats")
+      .then(setStats)
+      .catch(() => {});
+  }, []);
+
+  async function search(nextOffset = 0) {
+    setLoading(true);
+    setError("");
+    setSelectedRace(null);
+    setSelectedHorse(null);
+    setEntries([]);
+
+    try {
+      const params = new URLSearchParams({
+        limit: "50",
+        offset: String(nextOffset),
+      });
+
+      if (year) params.set("year", year);
+      if (venue) params.set("venue", venue);
+
+      const data = await getJson<{ items: Race[] }>(
+        `/api/history/races?${params}`
+      );
+
+      setRaces(data.items);
+      setOffset(nextOffset);
+    } catch (e) {
+      setError(e instanceof Error ? e.message : "検索エラー");
+    } finally {
+      setLoading(false);
+    }
+  }
+
+  async function openRace(race: Race) {
+    setLoading(true);
+    setError("");
+    setSelectedHorse(null);
+
+    try {
+      const data = await getJson<{
+        race: Race;
+        entries: Entry[];
+      }>(`/api/history/races/${race.race_id}`);
+
+      setSelectedRace(data.race);
+      setEntries(data.entries);
+    } catch (e) {
+      setError(e instanceof Error ? e.message : "取得エラー");
+    } finally {
+      setLoading(false);
+    }
+  }
+
+  async function openHorse(horseId: string) {
+    setLoading(true);
+    setError("");
+
+    try {
+      const data = await getJson<HorseDetail>(
+        `/api/history/horses/${horseId}`
+      );
+      setSelectedHorse(data);
+    } catch (e) {
+      setError(e instanceof Error ? e.message : "取得エラー");
+    } finally {
+      setLoading(false);
+    }
+  }
+
+  return (
+    <main
+      style={{
+        minHeight: "100vh",
+        padding: "28px max(16px, 4vw)",
+        background: "#0b1220",
+        color: "#f1f5f9",
+      }}
+    >
+      <div style={{ maxWidth: 1250, margin: "0 auto" }}>
+        <a href="/" style={{ color: "#93c5fd" }}>
+          ← RACE LAB
+        </a>
+
+        <h1 style={{ fontSize: 30, fontWeight: 800, marginTop: 18 }}>
+          過去レースデータベース
+        </h1>
+
+        <p style={{ color: "#94a3b8", marginBottom: 20 }}>
+          1986〜2026年のレース・出走履歴を検索
+        </p>
+
+        {stats && (
+          <div
+            style={{
+              ...cardStyle,
+              marginBottom: 20,
+              display: "flex",
+              flexWrap: "wrap",
+              gap: 22,
+            }}
+          >
+            <span>レース <b>{stats.races.toLocaleString()}</b></span>
+            <span>出走履歴 <b>{stats.entries.toLocaleString()}</b></span>
+            <span>識別済み馬 <b>{stats.identified_horses.toLocaleString()}</b></span>
+            <span>馬ID登録率 <b>{stats.link_rate}%</b></span>
+          </div>
+        )}
+
+        <div style={{ ...cardStyle, marginBottom: 20 }}>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>
+            <select
+              value={year}
+              onChange={(e) => setYear(e.target.value)}
+              style={{ ...buttonStyle, color: "#111827", background: "white" }}
+            >
+              {Array.from({ length: 41 }, (_, i) => 2026 - i).map((y) => (
+                <option key={y} value={y}>{y}年</option>
+              ))}
+            </select>
+
+            <select
+              value={venue}
+              onChange={(e) => setVenue(e.target.value)}
+              style={{ ...buttonStyle, color: "#111827", background: "white" }}
+            >
+              <option value="">全競馬場</option>
+              {venues.map((v) => (
+                <option key={v} value={v}>{v}</option>
+              ))}
+            </select>
+
+            <button
+              onClick={() => search(0)}
+              disabled={loading}
+              style={{
+                ...buttonStyle,
+                background: "#2563eb",
+                color: "white",
+              }}
+            >
+              検索
+            </button>
+          </div>
+        </div>
+
+        {error && (
+          <p style={{ color: "#fca5a5", marginBottom: 16 }}>{error}</p>
+        )}
+
+        {loading && <p>読み込み中...</p>}
+
+        <div style={{ display: "grid", gap: 18 }}>
+          <section style={cardStyle}>
+            <h2 style={{ fontSize: 20, fontWeight: 700, marginBottom: 12 }}>
+              レース一覧
+            </h2>
+
+            <div style={{ display: "grid", gap: 7 }}>
+              {races.map((race) => (
+                <button
+                  key={race.race_id}
+                  onClick={() => openRace(race)}
+                  style={{
+                    ...buttonStyle,
+                    textAlign: "left",
+                    background:
+                      selectedRace?.race_id === race.race_id
+                        ? "#1d4ed8"
+                        : "#1e293b",
+                    color: "white",
+                  }}
+                >
+                  {race.race_date}　{race.venue} {race.race_number}R
+                  {"　"}{race.race_name || "一般競走"}
+                  {"　"}{race.surface}{race.distance_m}m
+                  {"　"}{race.going}
+                </button>
+              ))}
+            </div>
+
+            {races.length > 0 && (
+              <div style={{ display: "flex", gap: 10, marginTop: 16 }}>
+                <button
+                  style={buttonStyle}
+                  disabled={loading || offset === 0}
+                  onClick={() => search(Math.max(0, offset - 50))}
+                >
+                  前へ
+                </button>
+                <button
+                  style={buttonStyle}
+                  disabled={loading || races.length < 50}
+                  onClick={() => search(offset + 50)}
+                >
+                  次へ
+                </button>
+              </div>
+            )}
+          </section>
+
+          {selectedRace && (
+            <section style={cardStyle}>
+              <h2 style={{ fontSize: 20, fontWeight: 700, marginBottom: 12 }}>
+                {selectedRace.venue} {selectedRace.race_number}R
+                {"　"}{selectedRace.race_name}
+              </h2>
+
+              <div style={{ overflowX: "auto" }}>
+                <table style={{ width: "100%", borderCollapse: "collapse" }}>
+                  <thead>
+                    <tr>
+                      {["着順", "馬番", "馬名", "騎手", "調教師", "単勝", "履歴"].map(
+                        (h) => (
+                          <th
+                            key={h}
+                            style={{
+                              padding: 9,
+                              textAlign: "left",
+                              borderBottom: "1px solid #475569",
+                            }}
+                          >
+                            {h}
+                          </th>
+                        )
+                      )}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {entries.map((entry) => (
+                      <tr key={entry.horse_number}>
+                        <td style={{ padding: 9 }}>{entry.finish_position ?? "-"}</td>
+                        <td style={{ padding: 9 }}>{entry.horse_number}</td>
+                        <td style={{ padding: 9 }}>{entry.horse_name}</td>
+                        <td style={{ padding: 9 }}>{entry.jockey || "-"}</td>
+                        <td style={{ padding: 9 }}>{entry.trainer || "-"}</td>
+                        <td style={{ padding: 9 }}>{entry.win_odds ?? "-"}</td>
+                        <td style={{ padding: 9 }}>
+                          {entry.horse_id ? (
+                            <button
+                              style={{
+                                ...buttonStyle,
+                                background: "#0f766e",
+                                color: "white",
+                              }}
+                              onClick={() => openHorse(entry.horse_id!)}
+                            >
+                              成績を見る
+                            </button>
+                          ) : (
+                            <span style={{ color: "#94a3b8" }}>未連携</span>
+                          )}
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </section>
+          )}
+
+          {selectedHorse && (
+            <section style={cardStyle}>
+              <h2 style={{ fontSize: 20, fontWeight: 700 }}>
+                {selectedHorse.horse_name}
+              </h2>
+              <p style={{ color: "#94a3b8", margin: "8px 0 14px" }}>
+                馬ID: {selectedHorse.horse_id}
+                {"　"}紐付け済み {selectedHorse.starts}戦
+                {"　"}{selectedHorse.wins}勝
+                {"　"}3着以内 {selectedHorse.top3}回
+              </p>
+
+              <div style={{ overflowX: "auto" }}>
+                <table style={{ width: "100%", borderCollapse: "collapse" }}>
+                  <thead>
+                    <tr>
+                      {["日付", "競馬場", "レース", "馬番", "着順", "単勝"].map(
+                        (h) => (
+                          <th
+                            key={h}
+                            style={{
+                              padding: 9,
+                              textAlign: "left",
+                              borderBottom: "1px solid #475569",
+                            }}
+                          >
+                            {h}
+                          </th>
+                        )
+                      )}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {selectedHorse.history.map((item) => (
+                      <tr key={`${item.race_id}-${item.horse_number}`}>
+                        <td style={{ padding: 9 }}>{item.race_date}</td>
+                        <td style={{ padding: 9 }}>{item.venue}</td>
+                        <td style={{ padding: 9 }}>{item.race_name || "-"}</td>
+                        <td style={{ padding: 9 }}>{item.horse_number}</td>
+                        <td style={{ padding: 9 }}>{item.finish_position ?? "-"}</td>
+                        <td style={{ padding: 9 }}>{item.win_odds ?? "-"}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+
+              <p style={{ color: "#94a3b8", marginTop: 12, fontSize: 12 }}>
+                ※馬IDが紐付いた出走履歴のみを表示しています。
+              </p>
+            </section>
+          )}
+        </div>
+      </div>
+    </main>
+  );
+}

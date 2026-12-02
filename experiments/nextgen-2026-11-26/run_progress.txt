@@ -1,0 +1,20 @@
+[     0.0s] loading pedigree ...
+[     0.3s] pedigree rows: 215986
+[     0.3s] loading archive races/entries 2014-2025 (flat only) ...
+[     0.4s] flat races 2014-2025: 39942
+[     9.2s] entries loaded: 563744
+[     9.3s] race days: 1303
+[     9.3s] building features day by day ...
+[     9.3s] day 0/1303 rows=0
+[    12.3s] day 500/1303 rows=27566
+[    24.6s] day 1000/1303 rows=239114
+[    32.3s] feature rows total: 367818
+[    32.4s] train rows 276221, test rows 91597
+[    32.4s] train races 19973, test races 6662
+[    32.4s] training B ...
+[    35.4s] B metrics: {"races": 6662, "top1_win_rate": 0.22605824076853798, "top1_top3_rate": 0.5133593515460823, "top1_win_return_rate": 0.7410387271089753, "ev_threshold": 1.2, "ev_bets": 54316, "ev_return_rate": 0.6669416010015468, "logloss": 0.25502443272472647}
+[    35.4s] training C ...
+[    40.8s] C metrics: {"races": 6662, "top1_win_rate": 0.2691383968778145, "top1_top3_rate": 0.5708495947163014, "top1_win_return_rate": 0.8023566496547586, "ev_threshold": 1.2, "ev_bets": 54213, "ev_return_rate": 0.667577887222622, "logloss": 0.2534911815901593}
+[    40.8s] A metrics: {"races": 6662, "top1_win_rate": 0.33803662563794656, "top1_top3_rate": 0.6570099069348544, "top1_win_return_rate": 0.7959171419993986}
+[    40.8s] C importance top5: [{'feature': 'b_last3_pct', 'gain': 57308.948712825775}, {'feature': 'b_last5_pct', 'gain': 36691.74380016327}, {'feature': 'j_top3_1y', 'gain': 25780.86222934723}, {'feature': 'b_top3_rate', 'gain': 11622.851370334625}, {'feature': 'j_win_1y', 'gain': 11289.355387449265}]
+[    40.9s] WROTE results.json

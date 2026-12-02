@@ -1,0 +1,8 @@
+=== alive? ===
+pid 22016 alive=False
+pid 34516 alive=True
+=== check_version stdout ===
+=== check_version stderr tail ===
+=== validate feat stdout ===
+=== validate feat stderr tail ===
+DIAG3_DONE

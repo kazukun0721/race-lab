@@ -1,0 +1,3759 @@
+{
+ "date": "2026-11-30",
+ "races": [
+  {
+   "venue": "東京",
+   "race_number": 1,
+   "race_name": "未勝利",
+   "surface": "ダート",
+   "distance": 1400,
+   "race_id": "60aa0fb2-266e-5808-ab61-010fe1a69be3",
+   "style_counts": {
+    "逃げ": 0,
+    "先行": 1,
+    "差し": 8,
+    "追込": 7
+   },
+   "horses": [
+    {
+     "num": 1,
+     "name": "レオライジング",
+     "ai_rank": 10,
+     "ai_prob": 1.4,
+     "style": "差し",
+     "style_ratio": 0.63,
+     "agari_avg": 9.0,
+     "agari_best": 0,
+     "position_loss": "あり: 11/8福島芝1200 上り3位で8着",
+     "band_record": "1戦0勝・3着内0",
+     "recent_finishes": [
+      8,
+      12,
+      7,
+      9
+     ],
+     "flags": [
+      "距離延長"
+     ]
+    },
+    {
+     "num": 2,
+     "name": "コールドスリープ",
+     "ai_rank": 12,
+     "ai_prob": 1.0,
+     "style": "差し",
+     "style_ratio": 0.52,
+     "agari_avg": 10.7,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [
+      16,
+      12,
+      7
+     ],
+     "flags": [
+      "キャリア浅い",
+      "距離短縮"
+     ]
+    },
+    {
+     "num": 3,
+     "name": "イチゴワタアメ",
+     "ai_rank": 13,
+     "ai_prob": 1.0,
+     "style": "追込",
+     "style_ratio": 0.86,
+     "agari_avg": 5.8,
+     "agari_best": 1,
+     "position_loss": "あり: 11/1東京ダート1400 上り1位で11着",
+     "band_record": "2戦0勝・3着内0",
+     "recent_finishes": [
+      11,
+      7,
+      12,
+      8,
+      7
+     ],
+     "flags": []
+    },
+    {
+     "num": 4,
+     "name": "エコロアリス",
+     "ai_rank": 7,
+     "ai_prob": 3.9,
+     "style": "追込",
+     "style_ratio": 0.73,
+     "agari_avg": 8.0,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [
+      9
+     ],
+     "flags": [
+      "キャリア浅い",
+      "距離短縮"
+     ]
+    },
+    {
+     "num": 5,
+     "name": "アヴァンデセール",
+     "ai_rank": 8,
+     "ai_prob": 2.5,
+     "style": "差し",
+     "style_ratio": 0.51,
+     "agari_avg": 9.8,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [
+      13,
+      9,
+      10,
+      9,
+      6
+     ],
+     "flags": [
+      "距離短縮"
+     ]
+    },
+    {
+     "num": 6,
+     "name": "カシノデスティニー",
+     "ai_rank": 14,
+     "ai_prob": 0.5,
+     "style": "差し",
+     "style_ratio": 0.61,
+     "agari_avg": 9.5,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [
+      16,
+      14,
+      9,
+      8
+     ],
+     "flags": [
+      "距離短縮"
+     ]
+    },
+    {
+     "num": 7,
+     "name": "ウカテンセイ",
+     "ai_rank": 15,
+     "ai_prob": 0.4,
+     "style": "追込",
+     "style_ratio": 0.88,
+     "agari_avg": 8.0,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [
+      11,
+      10,
+      10
+     ],
+     "flags": [
+      "キャリア浅い",
+      "距離短縮"
+     ]
+    },
+    {
+     "num": 8,
+     "name": "エコロブラン",
+     "ai_rank": 1,
+     "ai_prob": 37.3,
+     "style": "差し",
+     "style_ratio": 0.44,
+     "agari_avg": 2.7,
+     "agari_best": 1,
+     "position_loss": "なし",
+     "band_record": "2戦0勝・3着内2",
+     "recent_finishes": [
+      2,
+      3,
+      5
+     ],
+     "flags": [
+      "キャリア浅い"
+     ]
+    },
+    {
+     "num": 9,
+     "name": "ローブリッター",
+     "ai_rank": 6,
+     "ai_prob": 5.8,
+     "style": "追込",
+     "style_ratio": 0.71,
+     "agari_avg": 9.4,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "3戦0勝・3着内0",
+     "recent_finishes": [
+      7,
+      7,
+      18,
+      7,
+      11
+     ],
+     "flags": [
+      "距離短縮"
+     ]
+    },
+    {
+     "num": 10,
+     "name": "サザンヴィターレ",
+     "ai_rank": 2,
+     "ai_prob": 12.7,
+     "style": "差し",
+     "style_ratio": 0.46,
+     "agari_avg": 7.0,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "2戦0勝・3着内1",
+     "recent_finishes": [
+      7,
+      10,
+      3
+     ],
+     "flags": [
+      "キャリア浅い",
+      "距離延長"
+     ]
+    },
+    {
+     "num": 11,
+     "name": "ミーアキース",
+     "ai_rank": 4,
+     "ai_prob": 10.4,
+     "style": "先行",
+     "style_ratio": 0.21,
+     "agari_avg": 6.0,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [
+      5
+     ],
+     "flags": [
+      "キャリア浅い"
+     ]
+    },
+    {
+     "num": 12,
+     "name": "ベールダウン",
+     "ai_rank": 9,
+     "ai_prob": 1.6,
+     "style": "差し",
+     "style_ratio": 0.55,
+     "agari_avg": 9.2,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "1戦0勝・3着内0",
+     "recent_finishes": [
+      4,
+      11,
+      11,
+      9
+     ],
+     "flags": []
+    },
+    {
+     "num": 13,
+     "name": "ワイプユアアイズ",
+     "ai_rank": 16,
+     "ai_prob": 0.4,
+     "style": "追込",
+     "style_ratio": 0.96,
+     "agari_avg": 10.3,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "2戦0勝・3着内0",
+     "recent_finishes": [
+      14,
+      13,
+      10
+     ],
+     "flags": [
+      "キャリア浅い"
+     ]
+    },
+    {
+     "num": 14,
+     "name": "クールランナー",
+     "ai_rank": 3,
+     "ai_prob": 12.6,
+     "style": "追込",
+     "style_ratio": 0.88,
+     "agari_avg": 2.0,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "2戦0勝・3着内0",
+     "recent_finishes": [
+      4,
+      5
+     ],
+     "flags": [
+      "キャリア浅い"
+     ]
+    },
+    {
+     "num": 15,
+     "name": "ヘヴンリーワールド",
+     "ai_rank": 11,
+     "ai_prob": 1.2,
+     "style": "追込",
+     "style_ratio": 0.93,
+     "agari_avg": 12.0,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [
+      13
+     ],
+     "flags": [
+      "キャリア浅い",
+      "距離短縮"
+     ]
+    },
+    {
+     "num": 16,
+     "name": "ジェラシックパーク",
+     "ai_rank": 5,
+     "ai_prob": 7.4,
+     "style": "差し",
+     "style_ratio": 0.56,
+     "agari_avg": 5.0,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "2戦0勝・3着内0",
+     "recent_finishes": [
+      5,
+      8
+     ],
+     "flags": [
+      "キャリア浅い"
+     ]
+    }
+   ]
+  },
+  {
+   "venue": "東京",
+   "race_number": 2,
+   "race_name": "未勝利",
+   "surface": "芝",
+   "distance": 2000,
+   "race_id": "9980772f-3be4-5364-a8d0-37a1d37c18ac",
+   "style_counts": {
+    "逃げ": 0,
+    "先行": 5,
+    "差し": 6,
+    "追込": 5
+   },
+   "horses": [
+    {
+     "num": 1,
+     "name": "オルトゥス",
+     "ai_rank": 12,
+     "ai_prob": 2.7,
+     "style": "先行",
+     "style_ratio": 0.25,
+     "agari_avg": 5.0,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "1戦0勝・3着内0",
+     "recent_finishes": [
+      5
+     ],
+     "flags": [
+      "キャリア浅い"
+     ]
+    },
+    {
+     "num": 2,
+     "name": "マイネルヘルリッヒ",
+     "ai_rank": 13,
+     "ai_prob": 2.0,
+     "style": "先行",
+     "style_ratio": 0.35,
+     "agari_avg": 8.3,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "3戦0勝・3着内0",
+     "recent_finishes": [
+      11,
+      8,
+      6
+     ],
+     "flags": [
+      "キャリア浅い"
+     ]
+    },
+    {
+     "num": 3,
+     "name": "ウィクフォード",
+     "ai_rank": 1,
+     "ai_prob": 16.0,
+     "style": "差し",
+     "style_ratio": 0.41,
+     "agari_avg": 5.0,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "2戦0勝・3着内1",
+     "recent_finishes": [
+      5,
+      2
+     ],
+     "flags": [
+      "キャリア浅い",
+      "距離延長"
+     ]
+    },
+    {
+     "num": 4,
+     "name": "アイビークロノス",
+     "ai_rank": 14,
+     "ai_prob": 1.7,
+     "style": "差し",
+     "style_ratio": 0.58,
+     "agari_avg": 6.8,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [
+      6,
+      9,
+      13,
+      6
+     ],
+     "flags": [
+      "距離延長"
+     ]
+    },
+    {
+     "num": 5,
+     "name": "ラブパンダ",
+     "ai_rank": 5,
+     "ai_prob": 6.9,
+     "style": "追込",
+     "style_ratio": 0.94,
+     "agari_avg": 5.0,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "1戦0勝・3着内0",
+     "recent_finishes": [
+      6
+     ],
+     "flags": [
+      "キャリア浅い"
+     ]
+    },
+    {
+     "num": 6,
+     "name": "ロードムーブオン",
+     "ai_rank": 11,
+     "ai_prob": 3.4,
+     "style": "先行",
+     "style_ratio": 0.14,
+     "agari_avg": 11.0,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "1戦0勝・3着内0",
+     "recent_finishes": [
+      8
+     ],
+     "flags": [
+      "キャリア浅い",
+      "長期休養明け",
+      "距離延長"
+     ]
+    },
+    {
+     "num": 7,
+     "name": "ストロングボイス",
+     "ai_rank": 6,
+     "ai_prob": 5.9,
+     "style": "差し",
+     "style_ratio": 0.55,
+     "agari_avg": 3.0,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "1戦0勝・3着内0",
+     "recent_finishes": [
+      5
+     ],
+     "flags": [
+      "キャリア浅い",
+      "距離延長"
+     ]
+    },
+    {
+     "num": 8,
+     "name": "テンポアニマート",
+     "ai_rank": 2,
+     "ai_prob": 14.6,
+     "style": "先行",
+     "style_ratio": 0.35,
+     "agari_avg": 5.0,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "2戦0勝・3着内1",
+     "recent_finishes": [
+      6,
+      2
+     ],
+     "flags": [
+      "キャリア浅い"
+     ]
+    },
+    {
+     "num": 9,
+     "name": "ツェアシュテーラー",
+     "ai_rank": 8,
+     "ai_prob": 5.5,
+     "style": "先行",
+     "style_ratio": 0.38,
+     "agari_avg": 7.0,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "1戦0勝・3着内0",
+     "recent_finishes": [
+      7
+     ],
+     "flags": [
+      "キャリア浅い"
+     ]
+    },
+    {
+     "num": 10,
+     "name": "ヴィンチェローズ",
+     "ai_rank": 10,
+     "ai_prob": 3.9,
+     "style": "差し",
+     "style_ratio": 0.58,
+     "agari_avg": 7.2,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [
+      8,
+      6,
+      8,
+      4
+     ],
+     "flags": [
+      "距離延長"
+     ]
+    },
+    {
+     "num": 11,
+     "name": "ナックビリーブ",
+     "ai_rank": 9,
+     "ai_prob": 4.3,
+     "style": "追込",
+     "style_ratio": 0.81,
+     "agari_avg": 3.5,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "2戦0勝・3着内0",
+     "recent_finishes": [
+      6,
+      5
+     ],
+     "flags": [
+      "キャリア浅い"
+     ]
+    },
+    {
+     "num": 12,
+     "name": "マイホームパパ",
+     "ai_rank": 16,
+     "ai_prob": 0.5,
+     "style": "差し",
+     "style_ratio": 0.58,
+     "agari_avg": 8.5,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "3戦0勝・3着内0",
+     "recent_finishes": [
+      10,
+      10,
+      12,
+      6
+     ],
+     "flags": [
+      "距離延長"
+     ]
+    },
+    {
+     "num": 13,
+     "name": "サンゴート",
+     "ai_rank": 7,
+     "ai_prob": 5.9,
+     "style": "追込",
+     "style_ratio": 0.8,
+     "agari_avg": 4.7,
+     "agari_best": 0,
+     "position_loss": "あり: 7/18函館芝1800 上り3位で8着",
+     "band_record": "3戦0勝・3着内1",
+     "recent_finishes": [
+      3,
+      7,
+      8
+     ],
+     "flags": [
+      "キャリア浅い"
+     ]
+    },
+    {
+     "num": 14,
+     "name": "ドナズエクリプス",
+     "ai_rank": 4,
+     "ai_prob": 12.7,
+     "style": "差し",
+     "style_ratio": 0.41,
+     "agari_avg": 5.2,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "5戦0勝・3着内2",
+     "recent_finishes": [
+      3,
+      6,
+      2,
+      4,
+      9
+     ],
+     "flags": [
+      "距離延長"
+     ]
+    },
+    {
+     "num": 15,
+     "name": "クラウンフラッグ",
+     "ai_rank": 15,
+     "ai_prob": 0.6,
+     "style": "追込",
+     "style_ratio": 0.85,
+     "agari_avg": 7.0,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "1戦0勝・3着内0",
+     "recent_finishes": [
+      8,
+      9
+     ],
+     "flags": [
+      "キャリア浅い",
+      "距離延長"
+     ]
+    },
+    {
+     "num": 16,
+     "name": "ポルターガイスト",
+     "ai_rank": 3,
+     "ai_prob": 13.3,
+     "style": "追込",
+     "style_ratio": 0.86,
+     "agari_avg": 1.3,
+     "agari_best": 2,
+     "position_loss": "あり: 10/18新潟芝1800 上り1位で6着",
+     "band_record": "3戦0勝・3着内1",
+     "recent_finishes": [
+      2,
+      6,
+      5
+     ],
+     "flags": [
+      "キャリア浅い"
+     ]
+    }
+   ]
+  },
+  {
+   "venue": "東京",
+   "race_number": 3,
+   "race_name": "未勝利",
+   "surface": "ダート",
+   "distance": 1600,
+   "race_id": "4c8ea506-090b-553e-8006-fc932871057e",
+   "style_counts": {
+    "逃げ": 2,
+    "先行": 3,
+    "差し": 5,
+    "追込": 6
+   },
+   "horses": [
+    {
+     "num": 1,
+     "name": "ラマナス",
+     "ai_rank": 7,
+     "ai_prob": 3.8,
+     "style": "追込",
+     "style_ratio": 0.75,
+     "agari_avg": 7.0,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [
+      8
+     ],
+     "flags": [
+      "キャリア浅い",
+      "距離延長"
+     ]
+    },
+    {
+     "num": 2,
+     "name": "タイセイアドーレ",
+     "ai_rank": 9,
+     "ai_prob": 3.2,
+     "style": "先行",
+     "style_ratio": 0.32,
+     "agari_avg": 6.3,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "1戦0勝・3着内0",
+     "recent_finishes": [
+      6,
+      9,
+      4
+     ],
+     "flags": [
+      "キャリア浅い"
+     ]
+    },
+    {
+     "num": 3,
+     "name": "エンドクレジット",
+     "ai_rank": 8,
+     "ai_prob": 3.2,
+     "style": "追込",
+     "style_ratio": 0.8,
+     "agari_avg": 5.0,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "2戦0勝・3着内0",
+     "recent_finishes": [
+      6,
+      10
+     ],
+     "flags": [
+      "キャリア浅い"
+     ]
+    },
+    {
+     "num": 4,
+     "name": "スノーキャップ",
+     "ai_rank": 16,
+     "ai_prob": 0.7,
+     "style": "追込",
+     "style_ratio": 0.72,
+     "agari_avg": 8.2,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [
+      12,
+      9,
+      10,
+      11,
+      9
+     ],
+     "flags": [
+      "距離延長"
+     ]
+    },
+    {
+     "num": 5,
+     "name": "アオイノリプー",
+     "ai_rank": 3,
+     "ai_prob": 8.6,
+     "style": "差し",
+     "style_ratio": 0.5,
+     "agari_avg": 6.8,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "1戦0勝・3着内0",
+     "recent_finishes": [
+      6,
+      4,
+      8,
+      3
+     ],
+     "flags": []
+    },
+    {
+     "num": 6,
+     "name": "ヴィラン",
+     "ai_rank": 11,
+     "ai_prob": 2.5,
+     "style": "逃げ",
+     "style_ratio": 0.08,
+     "agari_avg": 10.0,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [
+      9
+     ],
+     "flags": [
+      "キャリア浅い",
+      "距離短縮"
+     ]
+    },
+    {
+     "num": 7,
+     "name": "シャインフォード",
+     "ai_rank": 5,
+     "ai_prob": 6.4,
+     "style": "差し",
+     "style_ratio": 0.48,
+     "agari_avg": 8.2,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [
+      6,
+      6,
+      4,
+      10,
+      8
+     ],
+     "flags": []
+    },
+    {
+     "num": 8,
+     "name": "サトノフルーク",
+     "ai_rank": 1,
+     "ai_prob": 37.1,
+     "style": "先行",
+     "style_ratio": 0.19,
+     "agari_avg": 4.0,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "1戦0勝・3着内1",
+     "recent_finishes": [
+      2,
+      2
+     ],
+     "flags": [
+      "キャリア浅い"
+     ]
+    },
+    {
+     "num": 9,
+     "name": "クリアストライク",
+     "ai_rank": 14,
+     "ai_prob": 1.6,
+     "style": "先行",
+     "style_ratio": 0.16,
+     "agari_avg": 8.0,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [
+      9,
+      4
+     ],
+     "flags": [
+      "キャリア浅い",
+      "長期休養明け",
+      "距離延長"
+     ]
+    },
+    {
+     "num": 10,
+     "name": "ポッドコーディア",
+     "ai_rank": 2,
+     "ai_prob": 12.3,
+     "style": "差し",
+     "style_ratio": 0.39,
+     "agari_avg": 8.0,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [
+      4
+     ],
+     "flags": [
+      "キャリア浅い",
+      "距離延長"
+     ]
+    },
+    {
+     "num": 11,
+     "name": "アイアムスグレモノ",
+     "ai_rank": 12,
+     "ai_prob": 2.1,
+     "style": "差し",
+     "style_ratio": 0.5,
+     "agari_avg": 7.0,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [
+      6
+     ],
+     "flags": [
+      "キャリア浅い",
+      "距離短縮"
+     ]
+    },
+    {
+     "num": 12,
+     "name": "ナムラダックス",
+     "ai_rank": 4,
+     "ai_prob": 8.2,
+     "style": "追込",
+     "style_ratio": 0.76,
+     "agari_avg": 6.8,
+     "agari_best": 1,
+     "position_loss": "なし",
+     "band_record": "3戦0勝・3着内1",
+     "recent_finishes": [
+      12,
+      3,
+      7,
+      11
+     ],
+     "flags": []
+    },
+    {
+     "num": 13,
+     "name": "ハリケンライズ",
+     "ai_rank": 10,
+     "ai_prob": 3.1,
+     "style": "追込",
+     "style_ratio": 0.69,
+     "agari_avg": 6.0,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "2戦0勝・3着内0",
+     "recent_finishes": [
+      7,
+      6
+     ],
+     "flags": [
+      "キャリア浅い",
+      "距離短縮"
+     ]
+    },
+    {
+     "num": 14,
+     "name": "オウケンマックス",
+     "ai_rank": 15,
+     "ai_prob": 1.1,
+     "style": "差し",
+     "style_ratio": 0.62,
+     "agari_avg": 12.0,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "1戦0勝・3着内0",
+     "recent_finishes": [
+      14
+     ],
+     "flags": [
+      "キャリア浅い"
+     ]
+    },
+    {
+     "num": 15,
+     "name": "オメガダフネ",
+     "ai_rank": 6,
+     "ai_prob": 4.3,
+     "style": "追込",
+     "style_ratio": 0.77,
+     "agari_avg": 6.0,
+     "agari_best": 0,
+     "position_loss": "あり: 11/8京都ダート1400 上り3位で6着",
+     "band_record": "2戦0勝・3着内0",
+     "recent_finishes": [
+      6,
+      7
+     ],
+     "flags": [
+      "キャリア浅い",
+      "距離延長"
+     ]
+    },
+    {
+     "num": 16,
+     "name": "メテオテソーロ",
+     "ai_rank": 13,
+     "ai_prob": 1.8,
+     "style": "逃げ",
+     "style_ratio": 0.1,
+     "agari_avg": 12.0,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "2戦0勝・3着内0",
+     "recent_finishes": [
+      13,
+      9
+     ],
+     "flags": [
+      "キャリア浅い"
+     ]
+    }
+   ]
+  },
+  {
+   "venue": "東京",
+   "race_number": 4,
+   "race_name": "未勝利",
+   "surface": "障害",
+   "distance": 3000,
+   "race_id": "5d0997b8-2f92-5b33-9837-372253c73874",
+   "style_counts": {
+    "逃げ": 0,
+    "先行": 3,
+    "差し": 4,
+    "追込": 2
+   },
+   "horses": [
+    {
+     "num": 1,
+     "name": "ユキノエミリオ",
+     "ai_rank": 5,
+     "ai_prob": 8.6,
+     "style": "差し",
+     "style_ratio": 0.64,
+     "agari_avg": 12.6,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [
+      9,
+      14,
+      3,
+      15,
+      18
+     ],
+     "flags": [
+      "長期休養明け",
+      "距離延長"
+     ]
+    },
+    {
+     "num": 2,
+     "name": "ノーブルクライ",
+     "ai_rank": 1,
+     "ai_prob": 25.7,
+     "style": "差し",
+     "style_ratio": 0.59,
+     "agari_avg": 3.4,
+     "agari_best": 0,
+     "position_loss": "あり: 10/10東京芝2400 上り2位で7着",
+     "band_record": "3戦0勝・3着内1",
+     "recent_finishes": [
+      2,
+      7,
+      5,
+      6,
+      2
+     ],
+     "flags": []
+    },
+    {
+     "num": 3,
+     "name": "ディアスポラ",
+     "ai_rank": 4,
+     "ai_prob": 14.9,
+     "style": "差し",
+     "style_ratio": 0.58,
+     "agari_avg": 8.4,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [
+      7,
+      7,
+      5,
+      8,
+      12
+     ],
+     "flags": [
+      "距離延長"
+     ]
+    },
+    {
+     "num": 4,
+     "name": "パワーホール",
+     "ai_rank": 7,
+     "ai_prob": 4.0,
+     "style": "先行",
+     "style_ratio": 0.23,
+     "agari_avg": 12.0,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [
+      0,
+      13,
+      8,
+      7,
+      15
+     ],
+     "flags": []
+    },
+    {
+     "num": 5,
+     "name": "ロンパイア",
+     "ai_rank": 6,
+     "ai_prob": 5.3,
+     "style": "追込",
+     "style_ratio": 0.75,
+     "agari_avg": 10.6,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [
+      10,
+      14,
+      11,
+      10,
+      12
+     ],
+     "flags": [
+      "長期休養明け",
+      "距離延長"
+     ]
+    },
+    {
+     "num": 6,
+     "name": "オーキーベルセルク",
+     "ai_rank": 9,
+     "ai_prob": 0.7,
+     "style": "差し",
+     "style_ratio": 0.63,
+     "agari_avg": 11.6,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [
+      12,
+      13,
+      14,
+      12,
+      7
+     ],
+     "flags": [
+      "距離延長"
+     ]
+    },
+    {
+     "num": 7,
+     "name": "サルヴァトーレ",
+     "ai_rank": 2,
+     "ai_prob": 22.5,
+     "style": "先行",
+     "style_ratio": 0.36,
+     "agari_avg": 6.8,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [
+      2,
+      4,
+      10,
+      2,
+      9
+     ],
+     "flags": [
+      "長期休養明け"
+     ]
+    },
+    {
+     "num": 8,
+     "name": "ヘイマー",
+     "ai_rank": 8,
+     "ai_prob": 2.9,
+     "style": "追込",
+     "style_ratio": 0.73,
+     "agari_avg": 7.6,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [
+      7,
+      12,
+      6,
+      12,
+      6
+     ],
+     "flags": []
+    },
+    {
+     "num": 9,
+     "name": "ダスク",
+     "ai_rank": 3,
+     "ai_prob": 15.4,
+     "style": "先行",
+     "style_ratio": 0.23,
+     "agari_avg": 4.2,
+     "agari_best": 0,
+     "position_loss": "あり: 3/8中山障害(直線ダ)2880 上り3位で6着",
+     "band_record": "2戦0勝・3着内1",
+     "recent_finishes": [
+      3,
+      3,
+      6,
+      5,
+      6
+     ],
+     "flags": [
+      "長期休養明け"
+     ]
+    }
+   ]
+  },
+  {
+   "venue": "東京",
+   "race_number": 5,
+   "race_name": "新馬",
+   "surface": "芝",
+   "distance": 1800,
+   "race_id": "6ad88def-7304-5d01-b1e3-a4b570e644f1",
+   "style_counts": {
+    "逃げ": 0,
+    "先行": 0,
+    "差し": 0,
+    "追込": 1
+   },
+   "horses": [
+    {
+     "num": 1,
+     "name": "ピクニックデー",
+     "ai_rank": 1,
+     "ai_prob": 5.9,
+     "style": null,
+     "style_ratio": null,
+     "agari_avg": null,
+     "agari_best": null,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [],
+     "flags": [
+      "初出走"
+     ]
+    },
+    {
+     "num": 2,
+     "name": "ブルーマーブル",
+     "ai_rank": 2,
+     "ai_prob": 5.9,
+     "style": null,
+     "style_ratio": null,
+     "agari_avg": null,
+     "agari_best": null,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [],
+     "flags": [
+      "初出走"
+     ]
+    },
+    {
+     "num": 3,
+     "name": "リテラルヴァース",
+     "ai_rank": 3,
+     "ai_prob": 5.9,
+     "style": null,
+     "style_ratio": null,
+     "agari_avg": null,
+     "agari_best": null,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [],
+     "flags": [
+      "初出走"
+     ]
+    },
+    {
+     "num": 4,
+     "name": "モズプルスウルトラ",
+     "ai_rank": 4,
+     "ai_prob": 5.9,
+     "style": null,
+     "style_ratio": null,
+     "agari_avg": null,
+     "agari_best": null,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [],
+     "flags": [
+      "初出走"
+     ]
+    },
+    {
+     "num": 5,
+     "name": "マイネルオレオル",
+     "ai_rank": 5,
+     "ai_prob": 5.9,
+     "style": null,
+     "style_ratio": null,
+     "agari_avg": null,
+     "agari_best": null,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [],
+     "flags": [
+      "初出走"
+     ]
+    },
+    {
+     "num": 6,
+     "name": "アルコデラルーナ",
+     "ai_rank": 6,
+     "ai_prob": 5.9,
+     "style": null,
+     "style_ratio": null,
+     "agari_avg": null,
+     "agari_best": null,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [],
+     "flags": [
+      "初出走"
+     ]
+    },
+    {
+     "num": 7,
+     "name": "フィアーラ",
+     "ai_rank": 7,
+     "ai_prob": 5.9,
+     "style": null,
+     "style_ratio": null,
+     "agari_avg": null,
+     "agari_best": null,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [],
+     "flags": [
+      "初出走"
+     ]
+    },
+    {
+     "num": 8,
+     "name": "エスゴールド",
+     "ai_rank": 8,
+     "ai_prob": 5.9,
+     "style": null,
+     "style_ratio": null,
+     "agari_avg": null,
+     "agari_best": null,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [],
+     "flags": [
+      "初出走"
+     ]
+    },
+    {
+     "num": 9,
+     "name": "エコロディオ",
+     "ai_rank": 9,
+     "ai_prob": 5.9,
+     "style": null,
+     "style_ratio": null,
+     "agari_avg": null,
+     "agari_best": null,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [],
+     "flags": [
+      "初出走"
+     ]
+    },
+    {
+     "num": 10,
+     "name": "ブルーコメット",
+     "ai_rank": 10,
+     "ai_prob": 5.9,
+     "style": "追込",
+     "style_ratio": 0.71,
+     "agari_avg": 10.0,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "3戦0勝・3着内0",
+     "recent_finishes": [
+      14,
+      10,
+      12,
+      7,
+      8
+     ],
+     "flags": [
+      "長期休養明け",
+      "距離短縮"
+     ]
+    },
+    {
+     "num": 11,
+     "name": "ニジイロバタフライ",
+     "ai_rank": 11,
+     "ai_prob": 5.9,
+     "style": null,
+     "style_ratio": null,
+     "agari_avg": null,
+     "agari_best": null,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [],
+     "flags": [
+      "初出走"
+     ]
+    },
+    {
+     "num": 12,
+     "name": "ラブリイトーン",
+     "ai_rank": 12,
+     "ai_prob": 5.9,
+     "style": null,
+     "style_ratio": null,
+     "agari_avg": null,
+     "agari_best": null,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [],
+     "flags": [
+      "初出走"
+     ]
+    },
+    {
+     "num": 13,
+     "name": "アリソウミ",
+     "ai_rank": 13,
+     "ai_prob": 5.9,
+     "style": null,
+     "style_ratio": null,
+     "agari_avg": null,
+     "agari_best": null,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [],
+     "flags": [
+      "初出走"
+     ]
+    },
+    {
+     "num": 14,
+     "name": "ケイツーコルドバ",
+     "ai_rank": 14,
+     "ai_prob": 5.9,
+     "style": null,
+     "style_ratio": null,
+     "agari_avg": null,
+     "agari_best": null,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [],
+     "flags": [
+      "初出走"
+     ]
+    },
+    {
+     "num": 15,
+     "name": "インディゴアワー",
+     "ai_rank": 15,
+     "ai_prob": 5.9,
+     "style": null,
+     "style_ratio": null,
+     "agari_avg": null,
+     "agari_best": null,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [],
+     "flags": [
+      "初出走"
+     ]
+    },
+    {
+     "num": 16,
+     "name": "シーアンドパールズ",
+     "ai_rank": 16,
+     "ai_prob": 5.9,
+     "style": null,
+     "style_ratio": null,
+     "agari_avg": null,
+     "agari_best": null,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [],
+     "flags": [
+      "初出走"
+     ]
+    },
+    {
+     "num": 17,
+     "name": "マイネルカエルラ",
+     "ai_rank": 17,
+     "ai_prob": 5.9,
+     "style": null,
+     "style_ratio": null,
+     "agari_avg": null,
+     "agari_best": null,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [],
+     "flags": [
+      "初出走"
+     ]
+    }
+   ]
+  },
+  {
+   "venue": "東京",
+   "race_number": 6,
+   "race_name": "新馬",
+   "surface": "ダート",
+   "distance": 1400,
+   "race_id": "75007761-2590-599d-bc81-0ce6e0b1b153",
+   "style_counts": {
+    "逃げ": 0,
+    "先行": 0,
+    "差し": 0,
+    "追込": 1
+   },
+   "horses": [
+    {
+     "num": 1,
+     "name": "イタリアンキッス",
+     "ai_rank": 1,
+     "ai_prob": 9.1,
+     "style": null,
+     "style_ratio": null,
+     "agari_avg": null,
+     "agari_best": null,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [],
+     "flags": [
+      "初出走"
+     ]
+    },
+    {
+     "num": 2,
+     "name": "ホウオウテンノージ",
+     "ai_rank": 2,
+     "ai_prob": 9.1,
+     "style": null,
+     "style_ratio": null,
+     "agari_avg": null,
+     "agari_best": null,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [],
+     "flags": [
+      "初出走"
+     ]
+    },
+    {
+     "num": 3,
+     "name": "キタノメアリー",
+     "ai_rank": 3,
+     "ai_prob": 9.1,
+     "style": null,
+     "style_ratio": null,
+     "agari_avg": null,
+     "agari_best": null,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [],
+     "flags": [
+      "初出走"
+     ]
+    },
+    {
+     "num": 4,
+     "name": "ウォークライ",
+     "ai_rank": 4,
+     "ai_prob": 9.1,
+     "style": "追込",
+     "style_ratio": 0.81,
+     "agari_avg": 4.8,
+     "agari_best": 1,
+     "position_loss": "あり: 8/9函館ダート1700 上り1位で7着",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [
+      4,
+      3,
+      3,
+      7,
+      8
+     ],
+     "flags": [
+      "長期休養明け",
+      "距離短縮"
+     ]
+    },
+    {
+     "num": 5,
+     "name": "キャンディデイト",
+     "ai_rank": 5,
+     "ai_prob": 9.1,
+     "style": null,
+     "style_ratio": null,
+     "agari_avg": null,
+     "agari_best": null,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [],
+     "flags": [
+      "初出走"
+     ]
+    },
+    {
+     "num": 6,
+     "name": "ノエルドネージュ",
+     "ai_rank": 6,
+     "ai_prob": 9.1,
+     "style": null,
+     "style_ratio": null,
+     "agari_avg": null,
+     "agari_best": null,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [],
+     "flags": [
+      "初出走"
+     ]
+    },
+    {
+     "num": 7,
+     "name": "イチネンハナグミ",
+     "ai_rank": 7,
+     "ai_prob": 9.1,
+     "style": null,
+     "style_ratio": null,
+     "agari_avg": null,
+     "agari_best": null,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [],
+     "flags": [
+      "初出走"
+     ]
+    },
+    {
+     "num": 8,
+     "name": "ミツカネブレイブ",
+     "ai_rank": 8,
+     "ai_prob": 9.1,
+     "style": null,
+     "style_ratio": null,
+     "agari_avg": null,
+     "agari_best": null,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [],
+     "flags": [
+      "初出走"
+     ]
+    },
+    {
+     "num": 9,
+     "name": "アルキラ",
+     "ai_rank": 9,
+     "ai_prob": 9.1,
+     "style": null,
+     "style_ratio": null,
+     "agari_avg": null,
+     "agari_best": null,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [],
+     "flags": [
+      "初出走"
+     ]
+    },
+    {
+     "num": 10,
+     "name": "ブリガディア",
+     "ai_rank": 10,
+     "ai_prob": 9.1,
+     "style": null,
+     "style_ratio": null,
+     "agari_avg": null,
+     "agari_best": null,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [],
+     "flags": [
+      "初出走"
+     ]
+    },
+    {
+     "num": 11,
+     "name": "オフピステ",
+     "ai_rank": 11,
+     "ai_prob": 9.1,
+     "style": null,
+     "style_ratio": null,
+     "agari_avg": null,
+     "agari_best": null,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [],
+     "flags": [
+      "初出走"
+     ]
+    }
+   ]
+  },
+  {
+   "venue": "東京",
+   "race_number": 7,
+   "race_name": "1勝クラス",
+   "surface": "ダート",
+   "distance": 1600,
+   "race_id": "d4bf56b9-d983-5c55-a55e-c4d0da3016ab",
+   "style_counts": {
+    "逃げ": 0,
+    "先行": 2,
+    "差し": 8,
+    "追込": 6
+   },
+   "horses": [
+    {
+     "num": 1,
+     "name": "コスモシェルベット",
+     "ai_rank": 16,
+     "ai_prob": 2.7,
+     "style": "差し",
+     "style_ratio": 0.48,
+     "agari_avg": 7.8,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "5戦0勝・3着内1",
+     "recent_finishes": [
+      5,
+      10,
+      12,
+      6,
+      3
+     ],
+     "flags": []
+    },
+    {
+     "num": 2,
+     "name": "インディヴァイン",
+     "ai_rank": 4,
+     "ai_prob": 9.2,
+     "style": "差し",
+     "style_ratio": 0.4,
+     "agari_avg": 6.8,
+     "agari_best": 1,
+     "position_loss": "なし",
+     "band_record": "5戦1勝・3着内2",
+     "recent_finishes": [
+      10,
+      6,
+      7,
+      1,
+      2
+     ],
+     "flags": []
+    },
+    {
+     "num": 3,
+     "name": "シンギュラリティ",
+     "ai_rank": 9,
+     "ai_prob": 5.8,
+     "style": "差し",
+     "style_ratio": 0.61,
+     "agari_avg": 5.6,
+     "agari_best": 1,
+     "position_loss": "あり: 5/17東京ダート1400 上り3位で9着",
+     "band_record": "4戦1勝・3着内1",
+     "recent_finishes": [
+      4,
+      15,
+      1,
+      9,
+      5
+     ],
+     "flags": []
+    },
+    {
+     "num": 4,
+     "name": "ヘインズポイント",
+     "ai_rank": 2,
+     "ai_prob": 10.2,
+     "style": "先行",
+     "style_ratio": 0.23,
+     "agari_avg": 10.0,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "5戦0勝・3着内2",
+     "recent_finishes": [
+      3,
+      10,
+      10,
+      2,
+      8
+     ],
+     "flags": [
+      "距離延長"
+     ]
+    },
+    {
+     "num": 5,
+     "name": "ピースサイン",
+     "ai_rank": 10,
+     "ai_prob": 5.5,
+     "style": "先行",
+     "style_ratio": 0.34,
+     "agari_avg": 9.4,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "4戦0勝・3着内0",
+     "recent_finishes": [
+      5,
+      4,
+      10,
+      10,
+      9
+     ],
+     "flags": []
+    },
+    {
+     "num": 6,
+     "name": "ロスパレドネス",
+     "ai_rank": 7,
+     "ai_prob": 5.8,
+     "style": "差し",
+     "style_ratio": 0.61,
+     "agari_avg": 6.5,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [
+      10,
+      12,
+      5,
+      1
+     ],
+     "flags": [
+      "距離短縮"
+     ]
+    },
+    {
+     "num": 7,
+     "name": "ファイアリービート",
+     "ai_rank": 3,
+     "ai_prob": 9.6,
+     "style": "追込",
+     "style_ratio": 0.7,
+     "agari_avg": 4.8,
+     "agari_best": 1,
+     "position_loss": "なし",
+     "band_record": "5戦1勝・3着内2",
+     "recent_finishes": [
+      7,
+      10,
+      1,
+      3,
+      4
+     ],
+     "flags": []
+    },
+    {
+     "num": 8,
+     "name": "コパノエイダン",
+     "ai_rank": 1,
+     "ai_prob": 10.2,
+     "style": "差し",
+     "style_ratio": 0.62,
+     "agari_avg": 5.4,
+     "agari_best": 1,
+     "position_loss": "なし",
+     "band_record": "4戦1勝・3着内1",
+     "recent_finishes": [
+      4,
+      4,
+      1,
+      5,
+      5
+     ],
+     "flags": [
+      "長期休養明け"
+     ]
+    },
+    {
+     "num": 9,
+     "name": "コッレヴェッキオ",
+     "ai_rank": 8,
+     "ai_prob": 5.8,
+     "style": "差し",
+     "style_ratio": 0.51,
+     "agari_avg": 10.2,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "5戦0勝・3着内2",
+     "recent_finishes": [
+      2,
+      13,
+      9,
+      2,
+      13
+     ],
+     "flags": []
+    },
+    {
+     "num": 10,
+     "name": "サンデーパーティー",
+     "ai_rank": 15,
+     "ai_prob": 3.9,
+     "style": "差し",
+     "style_ratio": 0.57,
+     "agari_avg": 11.0,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "5戦0勝・3着内1",
+     "recent_finishes": [
+      14,
+      2,
+      16,
+      14,
+      8
+     ],
+     "flags": [
+      "長期休養明け"
+     ]
+    },
+    {
+     "num": 11,
+     "name": "スターエンブレム",
+     "ai_rank": 12,
+     "ai_prob": 4.7,
+     "style": "差し",
+     "style_ratio": 0.43,
+     "agari_avg": 8.8,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "2戦0勝・3着内1",
+     "recent_finishes": [
+      2,
+      12,
+      10,
+      12,
+      7
+     ],
+     "flags": []
+    },
+    {
+     "num": 12,
+     "name": "ヴァイオパイシーズ",
+     "ai_rank": 6,
+     "ai_prob": 6.2,
+     "style": "追込",
+     "style_ratio": 0.71,
+     "agari_avg": 4.8,
+     "agari_best": 0,
+     "position_loss": "あり: 11/14福島ダート1700 上り3位で7着",
+     "band_record": "5戦0勝・3着内0",
+     "recent_finishes": [
+      7,
+      6,
+      7,
+      4,
+      4
+     ],
+     "flags": []
+    },
+    {
+     "num": 13,
+     "name": "カルネヴァーレ",
+     "ai_rank": 11,
+     "ai_prob": 5.0,
+     "style": "追込",
+     "style_ratio": 0.76,
+     "agari_avg": 4.4,
+     "agari_best": 1,
+     "position_loss": "なし",
+     "band_record": "5戦0勝・3着内1",
+     "recent_finishes": [
+      6,
+      2,
+      12,
+      4,
+      9
+     ],
+     "flags": []
+    },
+    {
+     "num": 14,
+     "name": "ステラデルークス",
+     "ai_rank": 13,
+     "ai_prob": 4.2,
+     "style": "追込",
+     "style_ratio": 0.76,
+     "agari_avg": 5.4,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "5戦0勝・3着内0",
+     "recent_finishes": [
+      5,
+      6,
+      8,
+      7,
+      12
+     ],
+     "flags": [
+      "距離短縮"
+     ]
+    },
+    {
+     "num": 15,
+     "name": "サトノフェンサー",
+     "ai_rank": 5,
+     "ai_prob": 7.3,
+     "style": "追込",
+     "style_ratio": 0.73,
+     "agari_avg": 6.0,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "3戦1勝・3着内1",
+     "recent_finishes": [
+      13,
+      1,
+      6
+     ],
+     "flags": [
+      "キャリア浅い",
+      "長期休養明け",
+      "距離短縮"
+     ]
+    },
+    {
+     "num": 16,
+     "name": "サトノラポール",
+     "ai_rank": 14,
+     "ai_prob": 3.9,
+     "style": "追込",
+     "style_ratio": 0.7,
+     "agari_avg": 6.8,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "2戦0勝・3着内0",
+     "recent_finishes": [
+      9,
+      4,
+      11,
+      8,
+      3
+     ],
+     "flags": [
+      "長期休養明け",
+      "距離短縮"
+     ]
+    }
+   ]
+  },
+  {
+   "venue": "東京",
+   "race_number": 8,
+   "race_name": "1勝クラス",
+   "surface": "ダート",
+   "distance": 1400,
+   "race_id": "1e090496-7a40-5b53-9deb-2c139af2d2a8",
+   "style_counts": {
+    "逃げ": 0,
+    "先行": 5,
+    "差し": 7,
+    "追込": 4
+   },
+   "horses": [
+    {
+     "num": 1,
+     "name": "ノボリフジ",
+     "ai_rank": 4,
+     "ai_prob": 8.2,
+     "style": "差し",
+     "style_ratio": 0.67,
+     "agari_avg": 7.2,
+     "agari_best": 1,
+     "position_loss": "なし",
+     "band_record": "4戦0勝・3着内2",
+     "recent_finishes": [
+      2,
+      3,
+      15,
+      15,
+      11
+     ],
+     "flags": []
+    },
+    {
+     "num": 2,
+     "name": "タイセイモノリス",
+     "ai_rank": 11,
+     "ai_prob": 4.3,
+     "style": "差し",
+     "style_ratio": 0.54,
+     "agari_avg": 7.6,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "3戦0勝・3着内0",
+     "recent_finishes": [
+      5,
+      6,
+      10,
+      9,
+      14
+     ],
+     "flags": []
+    },
+    {
+     "num": 3,
+     "name": "ゲームカレンダー",
+     "ai_rank": 7,
+     "ai_prob": 6.0,
+     "style": "追込",
+     "style_ratio": 0.69,
+     "agari_avg": 4.8,
+     "agari_best": 1,
+     "position_loss": "あり: 12/21中京ダート1400 上り1位で7着",
+     "band_record": "4戦1勝・3着内1",
+     "recent_finishes": [
+      4,
+      11,
+      7,
+      1
+     ],
+     "flags": [
+      "長期休養明け"
+     ]
+    },
+    {
+     "num": 4,
+     "name": "コーシューパンジャ",
+     "ai_rank": 14,
+     "ai_prob": 3.9,
+     "style": "追込",
+     "style_ratio": 0.73,
+     "agari_avg": 3.6,
+     "agari_best": 1,
+     "position_loss": "あり: 11/15東京ダート1600 上り3位で7着",
+     "band_record": "5戦0勝・3着内1",
+     "recent_finishes": [
+      7,
+      11,
+      9,
+      2,
+      5
+     ],
+     "flags": [
+      "距離短縮"
+     ]
+    },
+    {
+     "num": 5,
+     "name": "ハウリングウィンド",
+     "ai_rank": 8,
+     "ai_prob": 5.9,
+     "style": "差し",
+     "style_ratio": 0.46,
+     "agari_avg": 5.8,
+     "agari_best": 0,
+     "position_loss": "あり: 11/8東京ダート1300 上り3位で8着",
+     "band_record": "5戦0勝・3着内1",
+     "recent_finishes": [
+      8,
+      10,
+      4,
+      6,
+      3
+     ],
+     "flags": []
+    },
+    {
+     "num": 6,
+     "name": "ペロ",
+     "ai_rank": 15,
+     "ai_prob": 3.2,
+     "style": "追込",
+     "style_ratio": 0.72,
+     "agari_avg": 6.6,
+     "agari_best": 1,
+     "position_loss": "なし",
+     "band_record": "4戦0勝・3着内2",
+     "recent_finishes": [
+      2,
+      4,
+      15,
+      2,
+      14
+     ],
+     "flags": []
+    },
+    {
+     "num": 7,
+     "name": "ユイノカタリベ",
+     "ai_rank": 6,
+     "ai_prob": 7.4,
+     "style": "追込",
+     "style_ratio": 0.77,
+     "agari_avg": 4.8,
+     "agari_best": 1,
+     "position_loss": "あり: 11/8東京ダート1300 上り2位で7着",
+     "band_record": "5戦1勝・3着内1",
+     "recent_finishes": [
+      5,
+      7,
+      8,
+      11,
+      1
+     ],
+     "flags": []
+    },
+    {
+     "num": 8,
+     "name": "コンヴァージョン",
+     "ai_rank": 12,
+     "ai_prob": 4.2,
+     "style": "差し",
+     "style_ratio": 0.46,
+     "agari_avg": 7.6,
+     "agari_best": 0,
+     "position_loss": "あり: 8/2新潟芝1600 上り3位で9着",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [
+      7,
+      15,
+      7,
+      9,
+      5
+     ],
+     "flags": [
+      "距離短縮"
+     ]
+    },
+    {
+     "num": 9,
+     "name": "パータリプトラ",
+     "ai_rank": 9,
+     "ai_prob": 5.0,
+     "style": "差し",
+     "style_ratio": 0.44,
+     "agari_avg": 8.4,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "4戦0勝・3着内0",
+     "recent_finishes": [
+      6,
+      4,
+      14,
+      10,
+      5
+     ],
+     "flags": []
+    },
+    {
+     "num": 10,
+     "name": "アームズレジェンド",
+     "ai_rank": 5,
+     "ai_prob": 7.6,
+     "style": "先行",
+     "style_ratio": 0.19,
+     "agari_avg": 9.4,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "5戦1勝・3着内3",
+     "recent_finishes": [
+      16,
+      8,
+      2,
+      1,
+      3
+     ],
+     "flags": [
+      "距離延長"
+     ]
+    },
+    {
+     "num": 11,
+     "name": "レイズレガシー",
+     "ai_rank": 2,
+     "ai_prob": 11.1,
+     "style": "差し",
+     "style_ratio": 0.49,
+     "agari_avg": 2.8,
+     "agari_best": 1,
+     "position_loss": "なし",
+     "band_record": "5戦1勝・3着内4",
+     "recent_finishes": [
+      10,
+      1,
+      3,
+      3,
+      2
+     ],
+     "flags": [
+      "距離延長"
+     ]
+    },
+    {
+     "num": 12,
+     "name": "キイチムーブメント",
+     "ai_rank": 10,
+     "ai_prob": 4.9,
+     "style": "差し",
+     "style_ratio": 0.65,
+     "agari_avg": 4.0,
+     "agari_best": 2,
+     "position_loss": "あり: 9/22中山ダート1200 上り1位で8着",
+     "band_record": "5戦0勝・3着内0",
+     "recent_finishes": [
+      6,
+      8,
+      6,
+      5,
+      6
+     ],
+     "flags": []
+    },
+    {
+     "num": 13,
+     "name": "フルミネブル",
+     "ai_rank": 13,
+     "ai_prob": 4.1,
+     "style": "先行",
+     "style_ratio": 0.35,
+     "agari_avg": 9.8,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "4戦1勝・3着内2",
+     "recent_finishes": [
+      16,
+      16,
+      2,
+      1
+     ],
+     "flags": [
+      "長期休養明け",
+      "距離短縮"
+     ]
+    },
+    {
+     "num": 14,
+     "name": "スーパーガール",
+     "ai_rank": 3,
+     "ai_prob": 9.4,
+     "style": "先行",
+     "style_ratio": 0.3,
+     "agari_avg": 6.8,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "5戦0勝・3着内1",
+     "recent_finishes": [
+      4,
+      4,
+      7,
+      2,
+      6
+     ],
+     "flags": []
+    },
+    {
+     "num": 15,
+     "name": "リドルトリガー",
+     "ai_rank": 16,
+     "ai_prob": 1.5,
+     "style": "先行",
+     "style_ratio": 0.33,
+     "agari_avg": 11.4,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "3戦0勝・3着内0",
+     "recent_finishes": [
+      11,
+      11,
+      6,
+      9,
+      14
+     ],
+     "flags": []
+    },
+    {
+     "num": 16,
+     "name": "モノポリオ",
+     "ai_rank": 1,
+     "ai_prob": 13.3,
+     "style": "先行",
+     "style_ratio": 0.37,
+     "agari_avg": 5.6,
+     "agari_best": 1,
+     "position_loss": "なし",
+     "band_record": "1戦0勝・3着内1",
+     "recent_finishes": [
+      2,
+      8,
+      5,
+      3,
+      1
+     ],
+     "flags": [
+      "距離短縮"
+     ]
+    }
+   ]
+  },
+  {
+   "venue": "東京",
+   "race_number": 9,
+   "race_name": "ベゴニア賞",
+   "surface": "芝",
+   "distance": 1600,
+   "race_id": "656a42dc-b2d9-50e0-a170-29b37446a912",
+   "style_counts": {
+    "逃げ": 0,
+    "先行": 6,
+    "差し": 3,
+    "追込": 4
+   },
+   "horses": [
+    {
+     "num": 1,
+     "name": "メモリーブック",
+     "ai_rank": 12,
+     "ai_prob": 3.7,
+     "style": "追込",
+     "style_ratio": 0.73,
+     "agari_avg": 3.5,
+     "agari_best": 1,
+     "position_loss": "なし",
+     "band_record": "2戦1勝・3着内1",
+     "recent_finishes": [
+      6,
+      1
+     ],
+     "flags": [
+      "キャリア浅い",
+      "距離延長"
+     ]
+    },
+    {
+     "num": 2,
+     "name": "ベルウッドディープ",
+     "ai_rank": 9,
+     "ai_prob": 6.1,
+     "style": "差し",
+     "style_ratio": 0.48,
+     "agari_avg": 4.0,
+     "agari_best": 1,
+     "position_loss": "なし",
+     "band_record": "2戦1勝・3着内1",
+     "recent_finishes": [
+      5,
+      1
+     ],
+     "flags": [
+      "キャリア浅い"
+     ]
+    },
+    {
+     "num": 3,
+     "name": "イッソス",
+     "ai_rank": 4,
+     "ai_prob": 10.0,
+     "style": "先行",
+     "style_ratio": 0.33,
+     "agari_avg": 2.0,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "1戦1勝・3着内1",
+     "recent_finishes": [
+      1
+     ],
+     "flags": [
+      "キャリア浅い",
+      "距離延長"
+     ]
+    },
+    {
+     "num": 4,
+     "name": "ハンサム",
+     "ai_rank": 11,
+     "ai_prob": 5.5,
+     "style": "先行",
+     "style_ratio": 0.3,
+     "agari_avg": 5.3,
+     "agari_best": 1,
+     "position_loss": "なし",
+     "band_record": "3戦1勝・3着内2",
+     "recent_finishes": [
+      11,
+      1,
+      3
+     ],
+     "flags": [
+      "キャリア浅い"
+     ]
+    },
+    {
+     "num": 5,
+     "name": "イデアブチャラティ",
+     "ai_rank": 5,
+     "ai_prob": 9.4,
+     "style": "追込",
+     "style_ratio": 0.71,
+     "agari_avg": 1.0,
+     "agari_best": 1,
+     "position_loss": "なし",
+     "band_record": "1戦1勝・3着内1",
+     "recent_finishes": [
+      1
+     ],
+     "flags": [
+      "キャリア浅い"
+     ]
+    },
+    {
+     "num": 6,
+     "name": "アメリカンソウル",
+     "ai_rank": 7,
+     "ai_prob": 7.7,
+     "style": "先行",
+     "style_ratio": 0.16,
+     "agari_avg": 5.0,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [
+      5,
+      1
+     ],
+     "flags": [
+      "キャリア浅い",
+      "距離短縮"
+     ]
+    },
+    {
+     "num": 7,
+     "name": "モーモーゼロ",
+     "ai_rank": 13,
+     "ai_prob": 2.7,
+     "style": "差し",
+     "style_ratio": 0.66,
+     "agari_avg": 5.2,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "4戦0勝・3着内0",
+     "recent_finishes": [
+      11,
+      4,
+      4,
+      7,
+      7
+     ],
+     "flags": [
+      "距離短縮"
+     ]
+    },
+    {
+     "num": 8,
+     "name": "ブレイクソロ",
+     "ai_rank": 3,
+     "ai_prob": 10.2,
+     "style": "差し",
+     "style_ratio": 0.43,
+     "agari_avg": 3.0,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "1戦1勝・3着内1",
+     "recent_finishes": [
+      1
+     ],
+     "flags": [
+      "キャリア浅い"
+     ]
+    },
+    {
+     "num": 9,
+     "name": "エクラドリオン",
+     "ai_rank": 6,
+     "ai_prob": 8.7,
+     "style": "先行",
+     "style_ratio": 0.22,
+     "agari_avg": 1.0,
+     "agari_best": 1,
+     "position_loss": "なし",
+     "band_record": "1戦1勝・3着内1",
+     "recent_finishes": [
+      1
+     ],
+     "flags": [
+      "キャリア浅い",
+      "長期休養明け",
+      "距離延長"
+     ]
+    },
+    {
+     "num": 10,
+     "name": "ステラトップガン",
+     "ai_rank": 8,
+     "ai_prob": 7.5,
+     "style": "追込",
+     "style_ratio": 0.88,
+     "agari_avg": 1.3,
+     "agari_best": 2,
+     "position_loss": "あり: 8/22札幌芝1500 上り2位で7着",
+     "band_record": "1戦0勝・3着内0",
+     "recent_finishes": [
+      7,
+      1,
+      2
+     ],
+     "flags": [
+      "キャリア浅い",
+      "長期休養明け"
+     ]
+    },
+    {
+     "num": 11,
+     "name": "アイムオンアロール",
+     "ai_rank": 2,
+     "ai_prob": 10.7,
+     "style": "先行",
+     "style_ratio": 0.2,
+     "agari_avg": 2.0,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "1戦1勝・3着内1",
+     "recent_finishes": [
+      1
+     ],
+     "flags": [
+      "キャリア浅い"
+     ]
+    },
+    {
+     "num": 12,
+     "name": "トルタパスカリーナ",
+     "ai_rank": 1,
+     "ai_prob": 12.0,
+     "style": "先行",
+     "style_ratio": 0.27,
+     "agari_avg": 3.5,
+     "agari_best": 1,
+     "position_loss": "なし",
+     "band_record": "2戦1勝・3着内2",
+     "recent_finishes": [
+      1,
+      2
+     ],
+     "flags": [
+      "キャリア浅い"
+     ]
+    },
+    {
+     "num": 13,
+     "name": "ヴァンクライ",
+     "ai_rank": 10,
+     "ai_prob": 5.7,
+     "style": "追込",
+     "style_ratio": 0.76,
+     "agari_avg": 2.0,
+     "agari_best": 1,
+     "position_loss": "なし",
+     "band_record": "2戦1勝・3着内1",
+     "recent_finishes": [
+      5,
+      1
+     ],
+     "flags": [
+      "キャリア浅い",
+      "距離短縮"
+     ]
+    }
+   ]
+  },
+  {
+   "venue": "東京",
+   "race_number": 10,
+   "race_name": "河口湖特別",
+   "surface": "ダート",
+   "distance": 1600,
+   "race_id": "0f289a57-499e-5f47-b91e-22986e0d7e15",
+   "style_counts": {
+    "逃げ": 0,
+    "先行": 2,
+    "差し": 12,
+    "追込": 1
+   },
+   "horses": [
+    {
+     "num": 1,
+     "name": "ショウナンパトス",
+     "ai_rank": 8,
+     "ai_prob": 7.0,
+     "style": "差し",
+     "style_ratio": 0.4,
+     "agari_avg": 3.8,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "5戦2勝・3着内3",
+     "recent_finishes": [
+      1,
+      3,
+      6,
+      4,
+      1
+     ],
+     "flags": [
+      "長期休養明け"
+     ]
+    },
+    {
+     "num": 2,
+     "name": "サマーマッドネス",
+     "ai_rank": 2,
+     "ai_prob": 12.1,
+     "style": "先行",
+     "style_ratio": 0.38,
+     "agari_avg": 4.6,
+     "agari_best": 1,
+     "position_loss": "なし",
+     "band_record": "5戦1勝・3着内3",
+     "recent_finishes": [
+      2,
+      1,
+      4,
+      9,
+      2
+     ],
+     "flags": []
+    },
+    {
+     "num": 3,
+     "name": "テイクオンミー",
+     "ai_rank": 4,
+     "ai_prob": 8.5,
+     "style": "差し",
+     "style_ratio": 0.39,
+     "agari_avg": 3.2,
+     "agari_best": 0,
+     "position_loss": "あり: 6/21函館ダート1700 上り2位で8着",
+     "band_record": "5戦1勝・3着内3",
+     "recent_finishes": [
+      1,
+      3,
+      2,
+      8,
+      6
+     ],
+     "flags": []
+    },
+    {
+     "num": 4,
+     "name": "フィーチャリング",
+     "ai_rank": 15,
+     "ai_prob": 1.8,
+     "style": "追込",
+     "style_ratio": 0.9,
+     "agari_avg": 4.4,
+     "agari_best": 0,
+     "position_loss": "あり: 9/20中山ダート1200 上り3位で15着",
+     "band_record": "2戦0勝・3着内0",
+     "recent_finishes": [
+      8,
+      15,
+      10,
+      4,
+      10
+     ],
+     "flags": [
+      "距離延長"
+     ]
+    },
+    {
+     "num": 5,
+     "name": "パイシャオピン",
+     "ai_rank": 9,
+     "ai_prob": 6.5,
+     "style": "差し",
+     "style_ratio": 0.65,
+     "agari_avg": 4.8,
+     "agari_best": 1,
+     "position_loss": "あり: 6/7東京ダート1600 上り3位で6着",
+     "band_record": "5戦0勝・3着内2",
+     "recent_finishes": [
+      2,
+      3,
+      13,
+      6,
+      4
+     ],
+     "flags": []
+    },
+    {
+     "num": 6,
+     "name": "セントラルヴァレー",
+     "ai_rank": 14,
+     "ai_prob": 2.3,
+     "style": "差し",
+     "style_ratio": 0.39,
+     "agari_avg": 7.8,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "4戦0勝・3着内1",
+     "recent_finishes": [
+      4,
+      9,
+      12,
+      2,
+      2
+     ],
+     "flags": [
+      "距離延長"
+     ]
+    },
+    {
+     "num": 7,
+     "name": "テイエムキハク",
+     "ai_rank": 5,
+     "ai_prob": 8.1,
+     "style": "差し",
+     "style_ratio": 0.47,
+     "agari_avg": 3.7,
+     "agari_best": 2,
+     "position_loss": "なし",
+     "band_record": "3戦2勝・3着内2",
+     "recent_finishes": [
+      8,
+      1,
+      1
+     ],
+     "flags": [
+      "キャリア浅い",
+      "長期休養明け"
+     ]
+    },
+    {
+     "num": 8,
+     "name": "エルフェニックス",
+     "ai_rank": 12,
+     "ai_prob": 3.6,
+     "style": "差し",
+     "style_ratio": 0.46,
+     "agari_avg": 4.4,
+     "agari_best": 0,
+     "position_loss": "あり: 11/21京都ダート1400 上り2位で6着",
+     "band_record": "5戦1勝・3着内1",
+     "recent_finishes": [
+      6,
+      1,
+      8,
+      6,
+      5
+     ],
+     "flags": [
+      "距離延長"
+     ]
+    },
+    {
+     "num": 9,
+     "name": "ブルックリンダンス",
+     "ai_rank": 13,
+     "ai_prob": 3.3,
+     "style": "差し",
+     "style_ratio": 0.45,
+     "agari_avg": 8.2,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "5戦0勝・3着内1",
+     "recent_finishes": [
+      14,
+      3,
+      6,
+      4,
+      10
+     ],
+     "flags": [
+      "長期休養明け",
+      "距離短縮"
+     ]
+    },
+    {
+     "num": 10,
+     "name": "ファンタイムギフト",
+     "ai_rank": 11,
+     "ai_prob": 4.3,
+     "style": "差し",
+     "style_ratio": 0.39,
+     "agari_avg": 5.2,
+     "agari_best": 0,
+     "position_loss": "あり: 9/5札幌ダート1700 上り3位で6着",
+     "band_record": "5戦1勝・3着内2",
+     "recent_finishes": [
+      1,
+      6,
+      4,
+      10,
+      3
+     ],
+     "flags": []
+    },
+    {
+     "num": 11,
+     "name": "ニシノジェダイ",
+     "ai_rank": 10,
+     "ai_prob": 5.2,
+     "style": "差し",
+     "style_ratio": 0.63,
+     "agari_avg": 5.0,
+     "agari_best": 0,
+     "position_loss": "あり: 9/20阪神ダート1800 上り3位で8着",
+     "band_record": "5戦1勝・3着内1",
+     "recent_finishes": [
+      8,
+      4,
+      1,
+      5,
+      12
+     ],
+     "flags": [
+      "距離短縮"
+     ]
+    },
+    {
+     "num": 12,
+     "name": "ロケットパンチ",
+     "ai_rank": 3,
+     "ai_prob": 8.9,
+     "style": "差し",
+     "style_ratio": 0.42,
+     "agari_avg": 5.4,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "5戦2勝・3着内3",
+     "recent_finishes": [
+      7,
+      1,
+      1,
+      7,
+      2
+     ],
+     "flags": []
+    },
+    {
+     "num": 13,
+     "name": "ハッコウイチウ",
+     "ai_rank": 7,
+     "ai_prob": 7.1,
+     "style": "先行",
+     "style_ratio": 0.36,
+     "agari_avg": 8.8,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "4戦1勝・3着内2",
+     "recent_finishes": [
+      13,
+      3,
+      1,
+      2,
+      9
+     ],
+     "flags": [
+      "距離延長"
+     ]
+    },
+    {
+     "num": 14,
+     "name": "ハクシンブライアン",
+     "ai_rank": 1,
+     "ai_prob": 13.6,
+     "style": "差し",
+     "style_ratio": 0.41,
+     "agari_avg": 3.2,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "5戦1勝・3着内5",
+     "recent_finishes": [
+      1,
+      3,
+      3,
+      3,
+      2
+     ],
+     "flags": []
+    },
+    {
+     "num": 15,
+     "name": "タケルハーロック",
+     "ai_rank": 6,
+     "ai_prob": 7.7,
+     "style": "差し",
+     "style_ratio": 0.65,
+     "agari_avg": 3.0,
+     "agari_best": 0,
+     "position_loss": "あり: 6/27福島ダート1150 上り3位で7着",
+     "band_record": "2戦0勝・3着内0",
+     "recent_finishes": [
+      4,
+      4,
+      7,
+      1,
+      3
+     ],
+     "flags": [
+      "距離延長"
+     ]
+    }
+   ]
+  },
+  {
+   "venue": "東京",
+   "race_number": 11,
+   "race_name": "初冬ステークス",
+   "surface": "ダート",
+   "distance": 1600,
+   "race_id": "d2d97342-ee7f-5145-8c23-6d78b579aa04",
+   "style_counts": {
+    "逃げ": 0,
+    "先行": 7,
+    "差し": 6,
+    "追込": 3
+   },
+   "horses": [
+    {
+     "num": 1,
+     "name": "ヴァンドーム",
+     "ai_rank": 9,
+     "ai_prob": 6.3,
+     "style": "追込",
+     "style_ratio": 0.9,
+     "agari_avg": 1.2,
+     "agari_best": 4,
+     "position_loss": "なし",
+     "band_record": "4戦0勝・3着内1",
+     "recent_finishes": [
+      4,
+      5,
+      3,
+      5,
+      4
+     ],
+     "flags": [
+      "距離短縮"
+     ]
+    },
+    {
+     "num": 2,
+     "name": "エブリーポッシブル",
+     "ai_rank": 11,
+     "ai_prob": 6.2,
+     "style": "差し",
+     "style_ratio": 0.4,
+     "agari_avg": 4.2,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "5戦2勝・3着内2",
+     "recent_finishes": [
+      6,
+      1,
+      4,
+      1,
+      4
+     ],
+     "flags": [
+      "距離延長"
+     ]
+    },
+    {
+     "num": 3,
+     "name": "オンザムービー",
+     "ai_rank": 2,
+     "ai_prob": 8.3,
+     "style": "差し",
+     "style_ratio": 0.59,
+     "agari_avg": 3.0,
+     "agari_best": 3,
+     "position_loss": "なし",
+     "band_record": "4戦3勝・3着内4",
+     "recent_finishes": [
+      2,
+      1,
+      1,
+      1,
+      4
+     ],
+     "flags": []
+    },
+    {
+     "num": 4,
+     "name": "ザーフィル",
+     "ai_rank": 1,
+     "ai_prob": 10.6,
+     "style": "先行",
+     "style_ratio": 0.32,
+     "agari_avg": 4.0,
+     "agari_best": 2,
+     "position_loss": "なし",
+     "band_record": "4戦2勝・3着内4",
+     "recent_finishes": [
+      1,
+      1,
+      2,
+      2,
+      8
+     ],
+     "flags": []
+    },
+    {
+     "num": 5,
+     "name": "ジュワネング",
+     "ai_rank": 8,
+     "ai_prob": 6.8,
+     "style": "先行",
+     "style_ratio": 0.25,
+     "agari_avg": 4.5,
+     "agari_best": 1,
+     "position_loss": "なし",
+     "band_record": "4戦2勝・3着内3",
+     "recent_finishes": [
+      1,
+      7,
+      1,
+      3
+     ],
+     "flags": [
+      "長期休養明け"
+     ]
+    },
+    {
+     "num": 6,
+     "name": "シャパリュ",
+     "ai_rank": 15,
+     "ai_prob": 2.4,
+     "style": "先行",
+     "style_ratio": 0.25,
+     "agari_avg": 8.8,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "5戦1勝・3着内2",
+     "recent_finishes": [
+      7,
+      11,
+      10,
+      1,
+      2
+     ],
+     "flags": [
+      "距離延長"
+     ]
+    },
+    {
+     "num": 7,
+     "name": "ジェイエルマスター",
+     "ai_rank": 10,
+     "ai_prob": 6.2,
+     "style": "追込",
+     "style_ratio": 0.88,
+     "agari_avg": 4.0,
+     "agari_best": 1,
+     "position_loss": "あり: 1/31東京ダート1600 上り2位で7着",
+     "band_record": "4戦1勝・3着内2",
+     "recent_finishes": [
+      2,
+      6,
+      9,
+      7,
+      1
+     ],
+     "flags": []
+    },
+    {
+     "num": 8,
+     "name": "ヘリオトロープ",
+     "ai_rank": 6,
+     "ai_prob": 7.2,
+     "style": "差し",
+     "style_ratio": 0.47,
+     "agari_avg": 3.6,
+     "agari_best": 1,
+     "position_loss": "なし",
+     "band_record": "5戦1勝・3着内3",
+     "recent_finishes": [
+      1,
+      5,
+      7,
+      2,
+      3
+     ],
+     "flags": []
+    },
+    {
+     "num": 9,
+     "name": "コスモストーム",
+     "ai_rank": 4,
+     "ai_prob": 7.8,
+     "style": "差し",
+     "style_ratio": 0.66,
+     "agari_avg": 1.6,
+     "agari_best": 3,
+     "position_loss": "なし",
+     "band_record": "5戦1勝・3着内5",
+     "recent_finishes": [
+      1,
+      3,
+      2,
+      2,
+      3
+     ],
+     "flags": []
+    },
+    {
+     "num": 10,
+     "name": "オクトーバーナイン",
+     "ai_rank": 13,
+     "ai_prob": 4.1,
+     "style": "先行",
+     "style_ratio": 0.34,
+     "agari_avg": 5.2,
+     "agari_best": 1,
+     "position_loss": "なし",
+     "band_record": "5戦2勝・3着内2",
+     "recent_finishes": [
+      1,
+      13,
+      1,
+      4,
+      9
+     ],
+     "flags": []
+    },
+    {
+     "num": 11,
+     "name": "ザックザク",
+     "ai_rank": 3,
+     "ai_prob": 8.2,
+     "style": "差し",
+     "style_ratio": 0.5,
+     "agari_avg": 2.8,
+     "agari_best": 2,
+     "position_loss": "あり: 9/6阪神ダート1400 上り3位で6着",
+     "band_record": "5戦2勝・3着内4",
+     "recent_finishes": [
+      1,
+      6,
+      3,
+      3,
+      1
+     ],
+     "flags": [
+      "距離延長"
+     ]
+    },
+    {
+     "num": 12,
+     "name": "スマートスピア",
+     "ai_rank": 7,
+     "ai_prob": 7.0,
+     "style": "差し",
+     "style_ratio": 0.53,
+     "agari_avg": 3.2,
+     "agari_best": 1,
+     "position_loss": "なし",
+     "band_record": "5戦1勝・3着内3",
+     "recent_finishes": [
+      1,
+      5,
+      2,
+      8,
+      2
+     ],
+     "flags": []
+    },
+    {
+     "num": 13,
+     "name": "エイブラムス",
+     "ai_rank": 16,
+     "ai_prob": 2.2,
+     "style": "先行",
+     "style_ratio": 0.35,
+     "agari_avg": 8.8,
+     "agari_best": 1,
+     "position_loss": "なし",
+     "band_record": "4戦0勝・3着内0",
+     "recent_finishes": [
+      4,
+      7,
+      6,
+      7,
+      9
+     ],
+     "flags": []
+    },
+    {
+     "num": 14,
+     "name": "リバートゥルー",
+     "ai_rank": 14,
+     "ai_prob": 3.3,
+     "style": "追込",
+     "style_ratio": 0.69,
+     "agari_avg": 4.8,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "5戦0勝・3着内2",
+     "recent_finishes": [
+      3,
+      6,
+      4,
+      3,
+      8
+     ],
+     "flags": []
+    },
+    {
+     "num": 15,
+     "name": "タイセイレスポンス",
+     "ai_rank": 5,
+     "ai_prob": 7.3,
+     "style": "先行",
+     "style_ratio": 0.34,
+     "agari_avg": 9.0,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [
+      7,
+      4,
+      5,
+      8,
+      12
+     ],
+     "flags": [
+      "長期休養明け",
+      "距離短縮"
+     ]
+    },
+    {
+     "num": 16,
+     "name": "ジューンエオス",
+     "ai_rank": 12,
+     "ai_prob": 5.9,
+     "style": "先行",
+     "style_ratio": 0.26,
+     "agari_avg": 5.8,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "5戦1勝・3着内4",
+     "recent_finishes": [
+      2,
+      2,
+      3,
+      11,
+      1
+     ],
+     "flags": [
+      "距離短縮"
+     ]
+    }
+   ]
+  },
+  {
+   "venue": "東京",
+   "race_number": 12,
+   "race_name": "1勝クラス",
+   "surface": "芝",
+   "distance": 1400,
+   "race_id": "6120c9d9-e586-5c49-aaac-039905cb5fce",
+   "style_counts": {
+    "逃げ": 0,
+    "先行": 7,
+    "差し": 7,
+    "追込": 4
+   },
+   "horses": [
+    {
+     "num": 1,
+     "name": "ピエドゥラパン",
+     "ai_rank": 10,
+     "ai_prob": 4.6,
+     "style": "差し",
+     "style_ratio": 0.6,
+     "agari_avg": 5.2,
+     "agari_best": 2,
+     "position_loss": "あり: 5/2東京芝1400 上り3位で14着",
+     "band_record": "5戦1勝・3着内2",
+     "recent_finishes": [
+      3,
+      14,
+      9,
+      10,
+      1
+     ],
+     "flags": []
+    },
+    {
+     "num": 2,
+     "name": "ヤマニンアレシス",
+     "ai_rank": 2,
+     "ai_prob": 17.9,
+     "style": "差し",
+     "style_ratio": 0.61,
+     "agari_avg": 3.0,
+     "agari_best": 2,
+     "position_loss": "あり: 8/1新潟芝1200 上り2位で6着",
+     "band_record": "5戦1勝・3着内3",
+     "recent_finishes": [
+      2,
+      1,
+      6,
+      7,
+      2
+     ],
+     "flags": [
+      "距離短縮"
+     ]
+    },
+    {
+     "num": 3,
+     "name": "ワディアルリヤハ",
+     "ai_rank": 1,
+     "ai_prob": 18.6,
+     "style": "先行",
+     "style_ratio": 0.12,
+     "agari_avg": 12.2,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "5戦1勝・3着内5",
+     "recent_finishes": [
+      2,
+      3,
+      1,
+      3,
+      2
+     ],
+     "flags": []
+    },
+    {
+     "num": 4,
+     "name": "ラヴノー",
+     "ai_rank": 5,
+     "ai_prob": 6.2,
+     "style": "先行",
+     "style_ratio": 0.36,
+     "agari_avg": 9.4,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "5戦0勝・3着内2",
+     "recent_finishes": [
+      2,
+      3,
+      10,
+      12,
+      11
+     ],
+     "flags": [
+      "距離延長"
+     ]
+    },
+    {
+     "num": 5,
+     "name": "シャンクス",
+     "ai_rank": 7,
+     "ai_prob": 5.7,
+     "style": "追込",
+     "style_ratio": 0.91,
+     "agari_avg": 2.2,
+     "agari_best": 2,
+     "position_loss": "あり: 10/24新潟芝1000 上り1位で9着",
+     "band_record": "2戦0勝・3着内0",
+     "recent_finishes": [
+      9,
+      7,
+      3,
+      9,
+      6
+     ],
+     "flags": [
+      "距離延長"
+     ]
+    },
+    {
+     "num": 6,
+     "name": "ホットゥトロット",
+     "ai_rank": 14,
+     "ai_prob": 2.3,
+     "style": "追込",
+     "style_ratio": 0.81,
+     "agari_avg": 5.4,
+     "agari_best": 2,
+     "position_loss": "あり: 8/29新潟芝1400 上り1位で6着",
+     "band_record": "5戦0勝・3着内0",
+     "recent_finishes": [
+      14,
+      6,
+      13,
+      8,
+      8
+     ],
+     "flags": [
+      "距離短縮"
+     ]
+    },
+    {
+     "num": 7,
+     "name": "ルクスアドラー",
+     "ai_rank": 4,
+     "ai_prob": 6.3,
+     "style": "差し",
+     "style_ratio": 0.54,
+     "agari_avg": 5.8,
+     "agari_best": 1,
+     "position_loss": "なし",
+     "band_record": "5戦0勝・3着内2",
+     "recent_finishes": [
+      10,
+      2,
+      3,
+      4,
+      10
+     ],
+     "flags": [
+      "距離短縮"
+     ]
+    },
+    {
+     "num": 8,
+     "name": "ペールノエル",
+     "ai_rank": 3,
+     "ai_prob": 7.8,
+     "style": "差し",
+     "style_ratio": 0.6,
+     "agari_avg": 4.0,
+     "agari_best": 1,
+     "position_loss": "あり: 8/23中京芝1400 上り3位で6着",
+     "band_record": "5戦1勝・3着内2",
+     "recent_finishes": [
+      5,
+      6,
+      1,
+      6,
+      2
+     ],
+     "flags": []
+    },
+    {
+     "num": 9,
+     "name": "カフェラバー",
+     "ai_rank": 11,
+     "ai_prob": 3.4,
+     "style": "差し",
+     "style_ratio": 0.48,
+     "agari_avg": 6.6,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "5戦1勝・3着内1",
+     "recent_finishes": [
+      10,
+      4,
+      8,
+      12,
+      1
+     ],
+     "flags": []
+    },
+    {
+     "num": 10,
+     "name": "ペプチドドリーム",
+     "ai_rank": 9,
+     "ai_prob": 4.8,
+     "style": "先行",
+     "style_ratio": 0.18,
+     "agari_avg": 8.8,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [
+      14,
+      15,
+      1,
+      2
+     ],
+     "flags": [
+      "距離短縮"
+     ]
+    },
+    {
+     "num": 11,
+     "name": "ユキノグラス",
+     "ai_rank": 13,
+     "ai_prob": 2.6,
+     "style": "先行",
+     "style_ratio": 0.38,
+     "agari_avg": 10.0,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "1戦0勝・3着内0",
+     "recent_finishes": [
+      7,
+      14,
+      8,
+      11,
+      1
+     ],
+     "flags": [
+      "距離延長"
+     ]
+    },
+    {
+     "num": 12,
+     "name": "カズノダイジョウ",
+     "ai_rank": 6,
+     "ai_prob": 6.1,
+     "style": "差し",
+     "style_ratio": 0.53,
+     "agari_avg": 5.4,
+     "agari_best": 2,
+     "position_loss": "なし",
+     "band_record": "5戦1勝・3着内2",
+     "recent_finishes": [
+      12,
+      5,
+      1,
+      3,
+      9
+     ],
+     "flags": [
+      "距離短縮"
+     ]
+    },
+    {
+     "num": 13,
+     "name": "ホウオウギンガ",
+     "ai_rank": 8,
+     "ai_prob": 5.3,
+     "style": "差し",
+     "style_ratio": 0.66,
+     "agari_avg": 7.0,
+     "agari_best": 1,
+     "position_loss": "なし",
+     "band_record": "1戦1勝・3着内1",
+     "recent_finishes": [
+      12,
+      1
+     ],
+     "flags": [
+      "キャリア浅い",
+      "距離短縮"
+     ]
+    },
+    {
+     "num": 14,
+     "name": "ディーズメンフィス",
+     "ai_rank": 12,
+     "ai_prob": 2.9,
+     "style": "先行",
+     "style_ratio": 0.17,
+     "agari_avg": 12.4,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "5戦0勝・3着内1",
+     "recent_finishes": [
+      5,
+      13,
+      12,
+      6,
+      3
+     ],
+     "flags": [
+      "距離延長"
+     ]
+    },
+    {
+     "num": 15,
+     "name": "クレセントウイング",
+     "ai_rank": 15,
+     "ai_prob": 2.2,
+     "style": "追込",
+     "style_ratio": 0.81,
+     "agari_avg": 3.0,
+     "agari_best": 2,
+     "position_loss": "あり: 11/23福島芝1200 上り1位で10着",
+     "band_record": "5戦0勝・3着内0",
+     "recent_finishes": [
+      10,
+      9,
+      8,
+      5,
+      4
+     ],
+     "flags": [
+      "距離延長"
+     ]
+    },
+    {
+     "num": 16,
+     "name": "ベルヴィヴァン",
+     "ai_rank": 16,
+     "ai_prob": 1.8,
+     "style": "先行",
+     "style_ratio": 0.22,
+     "agari_avg": 10.8,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "3戦0勝・3着内0",
+     "recent_finishes": [
+      10,
+      8,
+      8,
+      9,
+      6
+     ],
+     "flags": []
+    },
+    {
+     "num": 17,
+     "name": "テキサスツイスター",
+     "ai_rank": 17,
+     "ai_prob": 1.4,
+     "style": "先行",
+     "style_ratio": 0.35,
+     "agari_avg": 10.5,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "4戦0勝・3着内1",
+     "recent_finishes": [
+      3,
+      12,
+      7,
+      9
+     ],
+     "flags": [
+      "長期休養明け",
+      "距離延長"
+     ]
+    },
+    {
+     "num": 18,
+     "name": "カップッチョ",
+     "ai_rank": 18,
+     "ai_prob": 0.1,
+     "style": "追込",
+     "style_ratio": 0.82,
+     "agari_avg": 8.2,
+     "agari_best": 0,
+     "position_loss": "なし",
+     "band_record": "0戦0勝・3着内0",
+     "recent_finishes": [
+      16,
+      12,
+      9,
+      12,
+      7
+     ],
+     "flags": [
+      "距離延長"
+     ]
+    }
+   ]
+  }
+ ]
+}

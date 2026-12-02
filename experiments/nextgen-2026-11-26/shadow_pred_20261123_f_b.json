@@ -1,0 +1,2339 @@
+{
+  "meta": {
+    "tool": "shadow_issue.py (next-gen stage 4, isolated)",
+    "model": "D (60 features) x LambdaRank - stage-3 variant (d) specification, retrained on the rows below",
+    "manifest": "C:\\keiba-ai\\experiments\\weekend-load\\manifest-20261123.json",
+    "train_rows": 408508,
+    "train_window": "2018-01-01 .. 2026-11-21 (exclusive)",
+    "history_sources": "history archive + DATA CENTER (through 2026-11-23)",
+    "going_known": true,
+    "jump_races_skipped": 1,
+    "warnings": [],
+    "generated_at": "2026-11-26T20:51:14+09:00"
+  },
+  "races": [
+    {
+      "race_key": "2026112303030601",
+      "race_id": "99ec169a-1ce9-5c21-a6bb-814202705e44",
+      "race_date": "2026-11-23",
+      "venue": "福島",
+      "race_number": 1,
+      "surface": "dirt",
+      "distance_m": 1150,
+      "entries": [
+        {
+          "horse_number": 12,
+          "horse_id": "2024101054",
+          "score": 0.9690312103011907,
+          "win_probability": 0.25335625576647736
+        },
+        {
+          "horse_number": 5,
+          "horse_id": "2024101608",
+          "score": 0.6687267164293331,
+          "win_probability": 0.18763378855747614
+        },
+        {
+          "horse_number": 13,
+          "horse_id": "2024105970",
+          "score": 0.32303264120000985,
+          "win_probability": 0.13279386712741056
+        },
+        {
+          "horse_number": 1,
+          "horse_id": "2024100209",
+          "score": 0.24321698667211292,
+          "win_probability": 0.122606789368516
+        },
+        {
+          "horse_number": 3,
+          "horse_id": "2024100402",
+          "score": -0.06724617713169648,
+          "win_probability": 0.08988393584667105
+        },
+        {
+          "horse_number": 10,
+          "horse_id": "2024100733",
+          "score": -0.4611341010573111,
+          "win_probability": 0.060620390443733595
+        },
+        {
+          "horse_number": 11,
+          "horse_id": "2024108319",
+          "score": -0.9549436828248247,
+          "win_probability": 0.03699644143852082
+        },
+        {
+          "horse_number": 7,
+          "horse_id": "2024100736",
+          "score": -1.2571563793408733,
+          "win_probability": 0.02734706017789912
+        },
+        {
+          "horse_number": 4,
+          "horse_id": "2024108316",
+          "score": -1.4713873695881137,
+          "win_probability": 0.02207350551632048
+        },
+        {
+          "horse_number": 9,
+          "horse_id": "2024105250",
+          "score": -1.790960134609987,
+          "win_probability": 0.016035504240550676
+        },
+        {
+          "horse_number": 2,
+          "horse_id": "2024104106",
+          "score": -1.8733789014971272,
+          "win_probability": 0.01476687522702161
+        },
+        {
+          "horse_number": 8,
+          "horse_id": "2024104146",
+          "score": -2.1167427606309297,
+          "win_probability": 0.01157702641471437
+        },
+        {
+          "horse_number": 6,
+          "horse_id": "2024109106",
+          "score": -2.2967520196810245,
+          "win_probability": 0.009669855766838893
+        },
+        {
+          "horse_number": 15,
+          "horse_id": "2024102190",
+          "score": -2.5870977172256944,
+          "win_probability": 0.007233099876945133
+        },
+        {
+          "horse_number": 16,
+          "horse_id": "2024105553",
+          "score": -3.135286039603781,
+          "win_probability": 0.00418070283147079
+        },
+        {
+          "horse_number": 14,
+          "horse_id": "2024109052",
+          "score": -3.394863037545198,
+          "win_probability": 0.003224901399433376
+        }
+      ]
+    },
+    {
+      "race_key": "2026112303030602",
+      "race_id": "a3d1f9d7-1c23-5af4-a8b8-baf057bbb387",
+      "race_date": "2026-11-23",
+      "venue": "福島",
+      "race_number": 2,
+      "surface": "dirt",
+      "distance_m": 1700,
+      "entries": [
+        {
+          "horse_number": 5,
+          "horse_id": "2023106623",
+          "score": 1.0268919981122933,
+          "win_probability": 0.321333723280151
+        },
+        {
+          "horse_number": 6,
+          "horse_id": "2023102641",
+          "score": 0.11339780316840159,
+          "win_probability": 0.12889344103625502
+        },
+        {
+          "horse_number": 7,
+          "horse_id": "2023107211",
+          "score": -0.19910750435057317,
+          "win_probability": 0.09429995543070563
+        },
+        {
+          "horse_number": 11,
+          "horse_id": "2023103815",
+          "score": -0.3223378444947366,
+          "win_probability": 0.08336681903161469
+        },
+        {
+          "horse_number": 14,
+          "horse_id": "2023103191",
+          "score": -0.6215758005655333,
+          "win_probability": 0.06180674004856572
+        },
+        {
+          "horse_number": 10,
+          "horse_id": "2022105267",
+          "score": -1.0313153779281332,
+          "win_probability": 0.041028741915357055
+        },
+        {
+          "horse_number": 4,
+          "horse_id": "2021102531",
+          "score": -1.0336879781972774,
+          "win_probability": 0.040931512500124986
+        },
+        {
+          "horse_number": 8,
+          "horse_id": "2023107064",
+          "score": -1.0520930463126017,
+          "win_probability": 0.040185055591146206
+        },
+        {
+          "horse_number": 9,
+          "horse_id": "2022101404",
+          "score": -1.1051050889433305,
+          "win_probability": 0.038110244572767245
+        },
+        {
+          "horse_number": 3,
+          "horse_id": "2022105516",
+          "score": -1.1441452464433746,
+          "win_probability": 0.03665108289818465
+        },
+        {
+          "horse_number": 12,
+          "horse_id": "2020101341",
+          "score": -1.3770896395877332,
+          "win_probability": 0.029034900785980512
+        },
+        {
+          "horse_number": 15,
+          "horse_id": "2023105126",
+          "score": -1.471772663147061,
+          "win_probability": 0.02641192356054612
+        },
+        {
+          "horse_number": 2,
+          "horse_id": "2022101599",
+          "score": -1.4879749957708117,
+          "win_probability": 0.025987436912871052
+        },
+        {
+          "horse_number": 1,
+          "horse_id": "2022104089",
+          "score": -1.878736276899758,
+          "win_probability": 0.017581583188960775
+        },
+        {
+          "horse_number": 13,
+          "horse_id": "2021103512",
+          "score": -2.0799696952566835,
+          "win_probability": 0.014376839246769343
+        }
+      ]
+    },
+    {
+      "race_key": "2026112303030603",
+      "race_id": "fc4b851f-35ac-5dc4-be0c-2e30190d2c26",
+      "race_date": "2026-11-23",
+      "venue": "福島",
+      "race_number": 3,
+      "surface": "dirt",
+      "distance_m": 1700,
+      "entries": [
+        {
+          "horse_number": 11,
+          "horse_id": "2023103163",
+          "score": 0.5331118289834026,
+          "win_probability": 0.17709044498311494
+        },
+        {
+          "horse_number": 12,
+          "horse_id": "2023102398",
+          "score": 0.2119431525604075,
+          "win_probability": 0.12844385904091518
+        },
+        {
+          "horse_number": 9,
+          "horse_id": "2023103168",
+          "score": 0.19848184424800003,
+          "win_probability": 0.12672642206206608
+        },
+        {
+          "horse_number": 5,
+          "horse_id": "2023102364",
+          "score": 0.19753115456435477,
+          "win_probability": 0.12660600181018172
+        },
+        {
+          "horse_number": 13,
+          "horse_id": "2023105342",
+          "score": -0.3987934808320253,
+          "win_probability": 0.06973869166238418
+        },
+        {
+          "horse_number": 15,
+          "horse_id": "2023102400",
+          "score": -0.4773939137677578,
+          "win_probability": 0.06446708915464029
+        },
+        {
+          "horse_number": 10,
+          "horse_id": "2023104674",
+          "score": -0.6951808429089924,
+          "win_probability": 0.05185067322999956
+        },
+        {
+          "horse_number": 7,
+          "horse_id": "2022105011",
+          "score": -0.7182179093094705,
+          "win_probability": 0.050669839522693494
+        },
+        {
+          "horse_number": 8,
+          "horse_id": "2023103232",
+          "score": -0.7706817794543768,
+          "win_probability": 0.04808003327156609
+        },
+        {
+          "horse_number": 14,
+          "horse_id": "2023103016",
+          "score": -0.778086678791287,
+          "win_probability": 0.047725320392472154
+        },
+        {
+          "horse_number": 1,
+          "horse_id": "2023103032",
+          "score": -0.9210317941375996,
+          "win_probability": 0.0413683860667526
+        },
+        {
+          "horse_number": 2,
+          "horse_id": "2022105241",
+          "score": -1.3023321654687288,
+          "win_probability": 0.028253478880321443
+        },
+        {
+          "horse_number": 6,
+          "horse_id": "2023100741",
+          "score": -1.3895684799873007,
+          "win_probability": 0.02589319730003747
+        },
+        {
+          "horse_number": 4,
+          "horse_id": "2020103673",
+          "score": -2.318981773163796,
+          "win_probability": 0.010222252774535192
+        },
+        {
+          "horse_number": 3,
+          "horse_id": "2022103336",
+          "score": -3.5912213311763277,
+          "win_probability": 0.002864309848319712
+        }
+      ]
+    },
+    {
+      "race_key": "2026112303030605",
+      "race_id": "6afa0405-0af6-5c20-b261-5dc6b0dfa296",
+      "race_date": "2026-11-23",
+      "venue": "福島",
+      "race_number": 5,
+      "surface": "turf",
+      "distance_m": 1800,
+      "entries": [
+        {
+          "horse_number": 8,
+          "horse_id": "2024103909",
+          "score": 9.776343107369752e-05,
+          "win_probability": 0.19213355822127526
+        },
+        {
+          "horse_number": 16,
+          "horse_id": "2024100672",
+          "score": -0.29557591767542457,
+          "win_probability": 0.14295316581437278
+        },
+        {
+          "horse_number": 10,
+          "horse_id": "2024106637",
+          "score": -0.7956137580194197,
+          "win_probability": 0.08670219706636402
+        },
+        {
+          "horse_number": 7,
+          "horse_id": "2024102909",
+          "score": -0.8026332453837808,
+          "win_probability": 0.08609572314783893
+        },
+        {
+          "horse_number": 6,
+          "horse_id": "2024103451",
+          "score": -0.9770628041805239,
+          "win_probability": 0.07231489888907941
+        },
+        {
+          "horse_number": 2,
+          "horse_id": "2024104970",
+          "score": -1.0306901281805956,
+          "win_probability": 0.06853899506545492
+        },
+        {
+          "horse_number": 15,
+          "horse_id": "2024103065",
+          "score": -1.321088571828073,
+          "win_probability": 0.05126480276105527
+        },
+        {
+          "horse_number": 5,
+          "horse_id": "2024101969",
+          "score": -1.4275120269642665,
+          "win_probability": 0.04608930629575118
+        },
+        {
+          "horse_number": 11,
+          "horse_id": "2024101314",
+          "score": -1.54238037444797,
+          "win_probability": 0.0410878561917818
+        },
+        {
+          "horse_number": 13,
+          "horse_id": "2024106336",
+          "score": -1.576559905411978,
+          "win_probability": 0.039707221665888956
+        },
+        {
+          "horse_number": 4,
+          "horse_id": "2024104726",
+          "score": -1.6462809266203098,
+          "win_probability": 0.03703309809487511
+        },
+        {
+          "horse_number": 3,
+          "horse_id": "2024103821",
+          "score": -1.6464883075340127,
+          "win_probability": 0.03702541893343822
+        },
+        {
+          "horse_number": 12,
+          "horse_id": "2024103216",
+          "score": -1.822562864925784,
+          "win_probability": 0.031047867223873347
+        },
+        {
+          "horse_number": 1,
+          "horse_id": "2024103073",
+          "score": -1.9718428834454655,
+          "win_probability": 0.02674239406943448
+        },
+        {
+          "horse_number": 9,
+          "horse_id": "2024100803",
+          "score": -2.209739629140571,
+          "win_probability": 0.021080603522510767
+        },
+        {
+          "horse_number": 14,
+          "horse_id": "2024100916",
+          "score": -2.253257616257946,
+          "win_probability": 0.020182893037005524
+        }
+      ]
+    },
+    {
+      "race_key": "2026112303030606",
+      "race_id": "5781fb76-5909-528d-b9f0-713b4f8ce287",
+      "race_date": "2026-11-23",
+      "venue": "福島",
+      "race_number": 6,
+      "surface": "turf",
+      "distance_m": 1200,
+      "entries": [
+        {
+          "horse_number": 3,
+          "horse_id": "2024105183",
+          "score": 0.5910159966334516,
+          "win_probability": 0.25597214524785084
+        },
+        {
+          "horse_number": 11,
+          "horse_id": "2024106005",
+          "score": -0.17189794394974137,
+          "win_probability": 0.11936125971959727
+        },
+        {
+          "horse_number": 13,
+          "horse_id": "2024100834",
+          "score": -0.19884451158666072,
+          "win_probability": 0.11618783197514347
+        },
+        {
+          "horse_number": 12,
+          "horse_id": "2024106857",
+          "score": -0.20215251311341467,
+          "win_probability": 0.11580411746358606
+        },
+        {
+          "horse_number": 15,
+          "horse_id": "2024105752",
+          "score": -0.599835387939854,
+          "win_probability": 0.07780589864432051
+        },
+        {
+          "horse_number": 1,
+          "horse_id": "2024101223",
+          "score": -0.7340850491159185,
+          "win_probability": 0.06803127903232918
+        },
+        {
+          "horse_number": 4,
+          "horse_id": "2024104777",
+          "score": -1.0006324746358386,
+          "win_probability": 0.052113298185019516
+        },
+        {
+          "horse_number": 16,
+          "horse_id": "2024100678",
+          "score": -1.0354274674044137,
+          "win_probability": 0.05033120018891878
+        },
+        {
+          "horse_number": 14,
+          "horse_id": "2024104063",
+          "score": -1.2847546390849418,
+          "win_probability": 0.03922436050421113
+        },
+        {
+          "horse_number": 6,
+          "horse_id": "2024102843",
+          "score": -1.4987396918481208,
+          "win_probability": 0.03166819745513173
+        },
+        {
+          "horse_number": 10,
+          "horse_id": "2024102094",
+          "score": -1.8508225301728005,
+          "win_probability": 0.022269768902257243
+        },
+        {
+          "horse_number": 8,
+          "horse_id": "2024109023",
+          "score": -1.8956765512329694,
+          "win_probability": 0.021292951087124805
+        },
+        {
+          "horse_number": 2,
+          "horse_id": "2024103147",
+          "score": -2.5302123792721716,
+          "win_probability": 0.011289129313401716
+        },
+        {
+          "horse_number": 9,
+          "horse_id": "2024102067",
+          "score": -2.9600189455651056,
+          "win_probability": 0.00734510194276747
+        },
+        {
+          "horse_number": 7,
+          "horse_id": "2024101750",
+          "score": -2.9792522258813694,
+          "win_probability": 0.0072051814167461686
+        },
+        {
+          "horse_number": 5,
+          "horse_id": "2024100140",
+          "score": -3.5434855239415257,
+          "win_probability": 0.004098278921594079
+        }
+      ]
+    },
+    {
+      "race_key": "2026112303030607",
+      "race_id": "2e3d93a8-2379-553c-ae48-5bf5025e9384",
+      "race_date": "2026-11-23",
+      "venue": "福島",
+      "race_number": 7,
+      "surface": "dirt",
+      "distance_m": 1150,
+      "entries": [
+        {
+          "horse_number": 13,
+          "horse_id": "2023107532",
+          "score": 0.3199622527281019,
+          "win_probability": 0.17532135692483605
+        },
+        {
+          "horse_number": 10,
+          "horse_id": "2023101676",
+          "score": 0.15443177066814978,
+          "win_probability": 0.14857503742776856
+        },
+        {
+          "horse_number": 12,
+          "horse_id": "2023106968",
+          "score": 0.1538113251466452,
+          "win_probability": 0.14848288330245257
+        },
+        {
+          "horse_number": 6,
+          "horse_id": "2018103293",
+          "score": -0.29291417849000867,
+          "win_probability": 0.09498739361503304
+        },
+        {
+          "horse_number": 7,
+          "horse_id": "2023105377",
+          "score": -0.3785652003964065,
+          "win_probability": 0.08719030661812717
+        },
+        {
+          "horse_number": 8,
+          "horse_id": "2021107097",
+          "score": -0.49860799474197043,
+          "win_probability": 0.07732755557030938
+        },
+        {
+          "horse_number": 2,
+          "horse_id": "2023110098",
+          "score": -0.8361197011782968,
+          "win_probability": 0.055176584051472424
+        },
+        {
+          "horse_number": 9,
+          "horse_id": "2023107539",
+          "score": -0.8443174429002308,
+          "win_probability": 0.054726109625583184
+        },
+        {
+          "horse_number": 11,
+          "horse_id": "2023100479",
+          "score": -0.9298990952366988,
+          "win_probability": 0.05023737478239065
+        },
+        {
+          "horse_number": 4,
+          "horse_id": "2021104404",
+          "score": -1.3551683848508853,
+          "win_probability": 0.03283483444642417
+        },
+        {
+          "horse_number": 14,
+          "horse_id": "2021103918",
+          "score": -1.3646217571943202,
+          "win_probability": 0.03252589708124999
+        },
+        {
+          "horse_number": 1,
+          "horse_id": "2022103011",
+          "score": -2.083860980104681,
+          "win_probability": 0.015844103028033362
+        },
+        {
+          "horse_number": 3,
+          "horse_id": "2019101233",
+          "score": -2.567866608761536,
+          "win_probability": 0.009764874905350688
+        },
+        {
+          "horse_number": 15,
+          "horse_id": "2022103018",
+          "score": -2.798049079518354,
+          "win_probability": 0.007757105662455228
+        },
+        {
+          "horse_number": 16,
+          "horse_id": "2019107007",
+          "score": -3.0001777694134377,
+          "win_probability": 0.006337476070693533
+        },
+        {
+          "horse_number": 5,
+          "horse_id": "2017104266",
+          "score": -3.7781249798153014,
+          "win_probability": 0.0029111068878198082
+        }
+      ]
+    },
+    {
+      "race_key": "2026112303030608",
+      "race_id": "6a257923-9bce-52b4-8ab8-3c4677b2de24",
+      "race_date": "2026-11-23",
+      "venue": "福島",
+      "race_number": 8,
+      "surface": "turf",
+      "distance_m": 1200,
+      "entries": [
+        {
+          "horse_number": 14,
+          "horse_id": "2023101171",
+          "score": 0.6442383184846954,
+          "win_probability": 0.20129028081985312
+        },
+        {
+          "horse_number": 9,
+          "horse_id": "2023101501",
+          "score": 0.6438644359112216,
+          "win_probability": 0.20121503595889256
+        },
+        {
+          "horse_number": 11,
+          "horse_id": "2023105300",
+          "score": 0.02065954100715825,
+          "win_probability": 0.10789615879289767
+        },
+        {
+          "horse_number": 1,
+          "horse_id": "2021104137",
+          "score": 0.020397978596267102,
+          "win_probability": 0.10786794090400831
+        },
+        {
+          "horse_number": 16,
+          "horse_id": "2022104663",
+          "score": -0.4523897333812902,
+          "win_probability": 0.0672300283082665
+        },
+        {
+          "horse_number": 5,
+          "horse_id": "2021103322",
+          "score": -0.5460580876494464,
+          "win_probability": 0.06121863540680298
+        },
+        {
+          "horse_number": 13,
+          "horse_id": "2023100631",
+          "score": -0.6331294135644449,
+          "win_probability": 0.05611371839828483
+        },
+        {
+          "horse_number": 6,
+          "horse_id": "2023103611",
+          "score": -1.015741284666416,
+          "win_probability": 0.03827390935861957
+        },
+        {
+          "horse_number": 7,
+          "horse_id": "2022102878",
+          "score": -1.1806481608281476,
+          "win_probability": 0.032455228990778295
+        },
+        {
+          "horse_number": 15,
+          "horse_id": "2020100707",
+          "score": -1.3859678633603398,
+          "win_probability": 0.026431113755956855
+        },
+        {
+          "horse_number": 2,
+          "horse_id": "2023105102",
+          "score": -1.637527232569953,
+          "win_probability": 0.020552498156729236
+        },
+        {
+          "horse_number": 10,
+          "horse_id": "2020106587",
+          "score": -1.6465573760316186,
+          "win_probability": 0.02036774159448252
+        },
+        {
+          "horse_number": 8,
+          "horse_id": "2023106184",
+          "score": -1.6751073522336044,
+          "win_probability": 0.01979446550532701
+        },
+        {
+          "horse_number": 4,
+          "horse_id": "2023104991",
+          "score": -1.9390677383229558,
+          "win_probability": 0.015202227947510142
+        },
+        {
+          "horse_number": 12,
+          "horse_id": "2023102235",
+          "score": -1.9889408242938043,
+          "win_probability": 0.014462641937327997
+        },
+        {
+          "horse_number": 3,
+          "horse_id": "2023102872",
+          "score": -2.3957953496661952,
+          "win_probability": 0.009628374164262482
+        }
+      ]
+    },
+    {
+      "race_key": "2026112303030609",
+      "race_id": "113a854b-01cb-50c1-b1d7-b19f9fe69db4",
+      "race_date": "2026-11-23",
+      "venue": "福島",
+      "race_number": 9,
+      "surface": "turf",
+      "distance_m": 2600,
+      "entries": [
+        {
+          "horse_number": 15,
+          "horse_id": "2023105335",
+          "score": 0.44088823520786824,
+          "win_probability": 0.14086139689515845
+        },
+        {
+          "horse_number": 7,
+          "horse_id": "2023107050",
+          "score": 0.4303753962773006,
+          "win_probability": 0.13938830049780826
+        },
+        {
+          "horse_number": 10,
+          "horse_id": "2023103897",
+          "score": 0.407667805008002,
+          "win_probability": 0.136258794189789
+        },
+        {
+          "horse_number": 8,
+          "horse_id": "2023107254",
+          "score": 0.09427605865574011,
+          "win_probability": 0.09960020567718487
+        },
+        {
+          "horse_number": 1,
+          "horse_id": "2023106817",
+          "score": -0.042021588422772586,
+          "win_probability": 0.08690943353050663
+        },
+        {
+          "horse_number": 2,
+          "horse_id": "2023106079",
+          "score": -0.09179406291308607,
+          "win_probability": 0.08268962229919631
+        },
+        {
+          "horse_number": 13,
+          "horse_id": "2023105371",
+          "score": -0.3531040158060693,
+          "win_probability": 0.0636744991530808
+        },
+        {
+          "horse_number": 5,
+          "horse_id": "2023103686",
+          "score": -0.38977484786270017,
+          "win_probability": 0.06138179685891872
+        },
+        {
+          "horse_number": 14,
+          "horse_id": "2023100812",
+          "score": -0.5379741054199503,
+          "win_probability": 0.05292702434183474
+        },
+        {
+          "horse_number": 4,
+          "horse_id": "2022105543",
+          "score": -0.9127673285543847,
+          "win_probability": 0.03638369891790242
+        },
+        {
+          "horse_number": 6,
+          "horse_id": "2021103845",
+          "score": -1.1852323775944047,
+          "win_probability": 0.02770618832205028
+        },
+        {
+          "horse_number": 12,
+          "horse_id": "2021106972",
+          "score": -1.4492147577612042,
+          "win_probability": 0.021277994427489958
+        },
+        {
+          "horse_number": 11,
+          "horse_id": "2020105796",
+          "score": -1.6471198951170543,
+          "win_probability": 0.017457481147822633
+        },
+        {
+          "horse_number": 3,
+          "horse_id": "2021104927",
+          "score": -1.7247153032463003,
+          "win_probability": 0.016154083527675518
+        },
+        {
+          "horse_number": 16,
+          "horse_id": "2021105418",
+          "score": -1.880797821720238,
+          "win_probability": 0.013819634201946842
+        },
+        {
+          "horse_number": 9,
+          "horse_id": "2023104348",
+          "score": -3.251316005778466,
+          "win_probability": 0.0035098460116344777
+        }
+      ]
+    },
+    {
+      "race_key": "2026112303030610",
+      "race_id": "2810f2d1-2b14-52e7-b54a-d53061e5803c",
+      "race_date": "2026-11-23",
+      "venue": "福島",
+      "race_number": 10,
+      "surface": "turf",
+      "distance_m": 2000,
+      "entries": [
+        {
+          "horse_number": 3,
+          "horse_id": "2023101591",
+          "score": 0.9432839327298752,
+          "win_probability": 0.21483987406938074
+        },
+        {
+          "horse_number": 15,
+          "horse_id": "2022106618",
+          "score": 0.33420610855119065,
+          "win_probability": 0.11684113068704652
+        },
+        {
+          "horse_number": 14,
+          "horse_id": "2023103446",
+          "score": 0.058282522086101546,
+          "win_probability": 0.08866733593580603
+        },
+        {
+          "horse_number": 9,
+          "horse_id": "2022106645",
+          "score": -0.03131513029386547,
+          "win_probability": 0.08106845456546057
+        },
+        {
+          "horse_number": 12,
+          "horse_id": "2021105600",
+          "score": -0.1595645505498534,
+          "win_probability": 0.07131056517371813
+        },
+        {
+          "horse_number": 8,
+          "horse_id": "2023103996",
+          "score": -0.2516264530282611,
+          "win_probability": 0.06503870753011651
+        },
+        {
+          "horse_number": 10,
+          "horse_id": "2023103797",
+          "score": -0.2987633162950234,
+          "win_probability": 0.06204411906811319
+        },
+        {
+          "horse_number": 4,
+          "horse_id": "2023104487",
+          "score": -0.4433539727451773,
+          "win_probability": 0.0536915199299806
+        },
+        {
+          "horse_number": 16,
+          "horse_id": "2022106825",
+          "score": -0.5163814594870633,
+          "win_probability": 0.04991030960160458
+        },
+        {
+          "horse_number": 6,
+          "horse_id": "2021105144",
+          "score": -0.6526080356782307,
+          "win_probability": 0.04355397660881663
+        },
+        {
+          "horse_number": 11,
+          "horse_id": "2022105977",
+          "score": -0.6908020196548679,
+          "win_probability": 0.0419218439537763
+        },
+        {
+          "horse_number": 5,
+          "horse_id": "2022106667",
+          "score": -0.9238936590698088,
+          "win_probability": 0.03320549542510845
+        },
+        {
+          "horse_number": 1,
+          "horse_id": "2023106808",
+          "score": -0.9331996801891503,
+          "win_probability": 0.03289791776523774
+        },
+        {
+          "horse_number": 13,
+          "horse_id": "2021103533",
+          "score": -1.1341040512894371,
+          "win_probability": 0.026910189181165594
+        },
+        {
+          "horse_number": 7,
+          "horse_id": "2021104421",
+          "score": -1.9011225396925675,
+          "win_probability": 0.012496973643242128
+        },
+        {
+          "horse_number": 2,
+          "horse_id": "2021106826",
+          "score": -2.7035591204354144,
+          "win_probability": 0.005601586861426257
+        }
+      ]
+    },
+    {
+      "race_key": "2026112303030611",
+      "race_id": "bf05a35d-6fcf-5fb1-9014-7f457a817ad5",
+      "race_date": "2026-11-23",
+      "venue": "福島",
+      "race_number": 11,
+      "surface": "dirt",
+      "distance_m": 1700,
+      "entries": [
+        {
+          "horse_number": 8,
+          "horse_id": "2022105847",
+          "score": 0.9485082594396639,
+          "win_probability": 0.18129658205070437
+        },
+        {
+          "horse_number": 4,
+          "horse_id": "2022101572",
+          "score": 0.6751002394551311,
+          "win_probability": 0.13792723247066335
+        },
+        {
+          "horse_number": 3,
+          "horse_id": "2023106313",
+          "score": 0.6095100542943905,
+          "win_probability": 0.12917086463371433
+        },
+        {
+          "horse_number": 11,
+          "horse_id": "2022106924",
+          "score": 0.2293050526524615,
+          "win_probability": 0.08831686255984092
+        },
+        {
+          "horse_number": 12,
+          "horse_id": "2022106328",
+          "score": 0.16224427274920206,
+          "win_probability": 0.08258848619032973
+        },
+        {
+          "horse_number": 15,
+          "horse_id": "2021106054",
+          "score": 0.07084788765522558,
+          "win_probability": 0.07537486721203204
+        },
+        {
+          "horse_number": 14,
+          "horse_id": "2022102885",
+          "score": -0.21157698278735643,
+          "win_probability": 0.056829128666185245
+        },
+        {
+          "horse_number": 5,
+          "horse_id": "2021100752",
+          "score": -0.268774692668204,
+          "win_probability": 0.05366984579750322
+        },
+        {
+          "horse_number": 2,
+          "horse_id": "2021103154",
+          "score": -0.2960598128770921,
+          "win_probability": 0.05222525513923337
+        },
+        {
+          "horse_number": 13,
+          "horse_id": "2019104632",
+          "score": -0.5370908817465558,
+          "win_probability": 0.04103950436635004
+        },
+        {
+          "horse_number": 6,
+          "horse_id": "2021104514",
+          "score": -0.7892275733759121,
+          "win_probability": 0.031893378965795485
+        },
+        {
+          "horse_number": 10,
+          "horse_id": "2021103073",
+          "score": -0.9711278977936231,
+          "win_probability": 0.026589013599607678
+        },
+        {
+          "horse_number": 9,
+          "horse_id": "2022101677",
+          "score": -1.0302588197355937,
+          "win_probability": 0.025062361677698358
+        },
+        {
+          "horse_number": 7,
+          "horse_id": "2019105188",
+          "score": -1.6304346210684815,
+          "win_probability": 0.013752097867058466
+        },
+        {
+          "horse_number": 1,
+          "horse_id": "2020104099",
+          "score": -2.8012966556668935,
+          "win_probability": 0.004264518803283392
+        }
+      ]
+    },
+    {
+      "race_key": "2026112303030612",
+      "race_id": "8d54300c-3cf6-525d-893c-3ac631e2308d",
+      "race_date": "2026-11-23",
+      "venue": "福島",
+      "race_number": 12,
+      "surface": "turf",
+      "distance_m": 2000,
+      "entries": [
+        {
+          "horse_number": 6,
+          "horse_id": "2023103668",
+          "score": 0.15924391138666652,
+          "win_probability": 0.1556886189114047
+        },
+        {
+          "horse_number": 4,
+          "horse_id": "2023103468",
+          "score": 0.15390565605717135,
+          "win_probability": 0.15485972769663797
+        },
+        {
+          "horse_number": 14,
+          "horse_id": "2022100860",
+          "score": -0.13906938488720888,
+          "win_probability": 0.11553166908940411
+        },
+        {
+          "horse_number": 11,
+          "horse_id": "2023100771",
+          "score": -0.27292614795718867,
+          "win_probability": 0.10105732403684618
+        },
+        {
+          "horse_number": 8,
+          "horse_id": "2022101889",
+          "score": -0.38332837055439356,
+          "win_probability": 0.09049419436284709
+        },
+        {
+          "horse_number": 10,
+          "horse_id": "2023106617",
+          "score": -0.502423194061017,
+          "win_probability": 0.08033383378201187
+        },
+        {
+          "horse_number": 13,
+          "horse_id": "2023107317",
+          "score": -0.5175016256685555,
+          "win_probability": 0.07913161214980363
+        },
+        {
+          "horse_number": 3,
+          "horse_id": "2022101102",
+          "score": -0.9796564336255724,
+          "win_probability": 0.04984696614566799
+        },
+        {
+          "horse_number": 7,
+          "horse_id": "2022105131",
+          "score": -1.1824992166747739,
+          "win_probability": 0.04069539136821916
+        },
+        {
+          "horse_number": 9,
+          "horse_id": "2021101453",
+          "score": -1.2425994621137983,
+          "win_probability": 0.038321634509287536
+        },
+        {
+          "horse_number": 12,
+          "horse_id": "2018102142",
+          "score": -1.2607822844383327,
+          "win_probability": 0.03763113567067124
+        },
+        {
+          "horse_number": 16,
+          "horse_id": "2022105209",
+          "score": -2.0837308072029477,
+          "win_probability": 0.01652514666952876
+        },
+        {
+          "horse_number": 1,
+          "horse_id": "2020101029",
+          "score": -2.3722324458352477,
+          "win_probability": 0.01238370657491384
+        },
+        {
+          "horse_number": 5,
+          "horse_id": "2022102286",
+          "score": -2.550803439291955,
+          "win_probability": 0.010358533049054108
+        },
+        {
+          "horse_number": 15,
+          "horse_id": "2021107012",
+          "score": -2.5900651378018873,
+          "win_probability": 0.009959719720752616
+        },
+        {
+          "horse_number": 2,
+          "horse_id": "2021107279",
+          "score": -2.9172051840765847,
+          "win_probability": 0.007180786262949164
+        }
+      ]
+    },
+    {
+      "race_key": "2026112305050601",
+      "race_id": "bf9fef49-310c-5aca-ac99-66885ae09c94",
+      "race_date": "2026-11-23",
+      "venue": "東京",
+      "race_number": 1,
+      "surface": "dirt",
+      "distance_m": 1600,
+      "entries": [
+        {
+          "horse_number": 7,
+          "horse_id": "2024105845",
+          "score": 1.1341107123461451,
+          "win_probability": 0.3045474184777984
+        },
+        {
+          "horse_number": 4,
+          "horse_id": "2024106108",
+          "score": 0.8208115933204263,
+          "win_probability": 0.22263366920798888
+        },
+        {
+          "horse_number": 12,
+          "horse_id": "2024102763",
+          "score": 0.15914585599813266,
+          "win_probability": 0.11487699467340655
+        },
+        {
+          "horse_number": 10,
+          "horse_id": "2024108219",
+          "score": 0.10468107754569267,
+          "win_probability": 0.10878757917741347
+        },
+        {
+          "horse_number": 13,
+          "horse_id": "2024108276",
+          "score": -0.2609063474665461,
+          "win_probability": 0.07547562382816543
+        },
+        {
+          "horse_number": 5,
+          "horse_id": "2024106095",
+          "score": -0.658701464655365,
+          "win_probability": 0.0507044979554235
+        },
+        {
+          "horse_number": 1,
+          "horse_id": "2024103729",
+          "score": -1.1476198851491324,
+          "win_probability": 0.03109652893775092
+        },
+        {
+          "horse_number": 6,
+          "horse_id": "2024105391",
+          "score": -1.4071810945786558,
+          "win_probability": 0.023987551152784184
+        },
+        {
+          "horse_number": 2,
+          "horse_id": "2024107226",
+          "score": -1.4446482264145641,
+          "win_probability": 0.02310543478589589
+        },
+        {
+          "horse_number": 9,
+          "horse_id": "2024100170",
+          "score": -1.64813362771369,
+          "win_probability": 0.018851311002374697
+        },
+        {
+          "horse_number": 11,
+          "horse_id": "2024105115",
+          "score": -1.712975301173297,
+          "win_probability": 0.0176677472342003
+        },
+        {
+          "horse_number": 3,
+          "horse_id": "2024107373",
+          "score": -2.9920418525798205,
+          "win_probability": 0.004916880259611941
+        },
+        {
+          "horse_number": 8,
+          "horse_id": "2024102495",
+          "score": -3.3761249727410245,
+          "win_probability": 0.003348763307185937
+        }
+      ]
+    },
+    {
+      "race_key": "2026112305050602",
+      "race_id": "14641dff-668e-581a-bb75-efc84f2be207",
+      "race_date": "2026-11-23",
+      "venue": "東京",
+      "race_number": 2,
+      "surface": "turf",
+      "distance_m": 1600,
+      "entries": [
+        {
+          "horse_number": 12,
+          "horse_id": "2024106215",
+          "score": 1.7132459748461435,
+          "win_probability": 0.4366410682110971
+        },
+        {
+          "horse_number": 1,
+          "horse_id": "2024100800",
+          "score": 0.0016890061026318048,
+          "win_probability": 0.07885056939673782
+        },
+        {
+          "horse_number": 2,
+          "horse_id": "2024106551",
+          "score": -0.17515518951999,
+          "win_probability": 0.06606970618627074
+        },
+        {
+          "horse_number": 7,
+          "horse_id": "2024104658",
+          "score": -0.20337327034485306,
+          "win_probability": 0.06423140452831477
+        },
+        {
+          "horse_number": 11,
+          "horse_id": "2024107051",
+          "score": -0.2170494538071889,
+          "win_probability": 0.06335894362221887
+        },
+        {
+          "horse_number": 9,
+          "horse_id": "2024106865",
+          "score": -0.38212124681956877,
+          "win_probability": 0.053717792694344235
+        },
+        {
+          "horse_number": 13,
+          "horse_id": "2024100019",
+          "score": -0.5024714917929608,
+          "win_probability": 0.04762672421363166
+        },
+        {
+          "horse_number": 5,
+          "horse_id": "2024105138",
+          "score": -0.5951828897674118,
+          "win_probability": 0.0434096878600558
+        },
+        {
+          "horse_number": 3,
+          "horse_id": "2024106809",
+          "score": -0.6160815485323627,
+          "win_probability": 0.04251189758852098
+        },
+        {
+          "horse_number": 6,
+          "horse_id": "2024102714",
+          "score": -0.966398983984767,
+          "win_probability": 0.029948119797990898
+        },
+        {
+          "horse_number": 10,
+          "horse_id": "2024104083",
+          "score": -1.7341571853035673,
+          "win_probability": 0.013897491319571308
+        },
+        {
+          "horse_number": 16,
+          "horse_id": "2024103627",
+          "score": -1.8983494696066867,
+          "win_probability": 0.011793117032316482
+        },
+        {
+          "horse_number": 17,
+          "horse_id": "2024101295",
+          "score": -1.9085498797987972,
+          "win_probability": 0.011673433847666427
+        },
+        {
+          "horse_number": 4,
+          "horse_id": "2024103622",
+          "score": -1.9311316110602477,
+          "win_probability": 0.011412781567696505
+        },
+        {
+          "horse_number": 15,
+          "horse_id": "2024109093",
+          "score": -1.9461447200089692,
+          "win_probability": 0.011242720005213546
+        },
+        {
+          "horse_number": 8,
+          "horse_id": "2024102853",
+          "score": -2.2973406574960045,
+          "win_probability": 0.007913141599829684
+        },
+        {
+          "horse_number": 14,
+          "horse_id": "2024104501",
+          "score": -2.6251536771272517,
+          "win_probability": 0.005701400528523188
+        }
+      ]
+    },
+    {
+      "race_key": "2026112305050603",
+      "race_id": "017a9c84-4071-5eca-bcbe-805d37ce59c4",
+      "race_date": "2026-11-23",
+      "venue": "東京",
+      "race_number": 3,
+      "surface": "turf",
+      "distance_m": 2000,
+      "entries": [
+        {
+          "horse_number": 2,
+          "horse_id": "2024106369",
+          "score": 1.7522578389510384,
+          "win_probability": 0.38034173196234133
+        },
+        {
+          "horse_number": 10,
+          "horse_id": "2024105741",
+          "score": 1.0024548272714875,
+          "win_probability": 0.17969610733870334
+        },
+        {
+          "horse_number": 5,
+          "horse_id": "2024106087",
+          "score": 0.5650553985045281,
+          "win_probability": 0.11603219582228001
+        },
+        {
+          "horse_number": 8,
+          "horse_id": "2024102669",
+          "score": 0.47676621624539794,
+          "win_probability": 0.10622702196203329
+        },
+        {
+          "horse_number": 9,
+          "horse_id": "2024103406",
+          "score": 0.07437189854473816,
+          "win_probability": 0.07103581616165315
+        },
+        {
+          "horse_number": 7,
+          "horse_id": "2024101268",
+          "score": -0.4202758224446995,
+          "win_probability": 0.04331662375805938
+        },
+        {
+          "horse_number": 1,
+          "horse_id": "2024106823",
+          "score": -0.4841641317849867,
+          "win_probability": 0.040635748027904386
+        },
+        {
+          "horse_number": 3,
+          "horse_id": "2024103644",
+          "score": -0.6385040333464538,
+          "win_probability": 0.03482405107596386
+        },
+        {
+          "horse_number": 6,
+          "horse_id": "2024103354",
+          "score": -1.2262553005313828,
+          "win_probability": 0.019347379883162645
+        },
+        {
+          "horse_number": 11,
+          "horse_id": "2024103585",
+          "score": -2.2600531658621197,
+          "win_probability": 0.0068809666148556044
+        },
+        {
+          "horse_number": 4,
+          "horse_id": "2024101785",
+          "score": -3.680575593036016,
+          "win_probability": 0.00166235739304306
+        }
+      ]
+    },
+    {
+      "race_key": "2026112305050604",
+      "race_id": "04246afa-b302-5aa1-beae-27a2bf36b8bf",
+      "race_date": "2026-11-23",
+      "venue": "東京",
+      "race_number": 4,
+      "surface": "dirt",
+      "distance_m": 1600,
+      "entries": [
+        {
+          "horse_number": 5,
+          "horse_id": "2024105334",
+          "score": 1.284831198696659,
+          "win_probability": 0.376587666352783
+        },
+        {
+          "horse_number": 8,
+          "horse_id": "2024103358",
+          "score": 0.8376627658338248,
+          "win_probability": 0.24080378526046403
+        },
+        {
+          "horse_number": 4,
+          "horse_id": "2024106532",
+          "score": 0.5704456106272813,
+          "win_probability": 0.18433693980798385
+        },
+        {
+          "horse_number": 9,
+          "horse_id": "2024102686",
+          "score": -0.3827223581984031,
+          "win_probability": 0.07106516754361797
+        },
+        {
+          "horse_number": 14,
+          "horse_id": "2024102409",
+          "score": -0.7333886493869408,
+          "win_probability": 0.05004542122751335
+        },
+        {
+          "horse_number": 3,
+          "horse_id": "2024106436",
+          "score": -1.0837575825823225,
+          "win_probability": 0.035253403733601744
+        },
+        {
+          "horse_number": 2,
+          "horse_id": "2024105919",
+          "score": -2.362762990354651,
+          "win_probability": 0.009811514811015935
+        },
+        {
+          "horse_number": 12,
+          "horse_id": "2024105983",
+          "score": -2.38054408744418,
+          "win_probability": 0.00963859720184988
+        },
+        {
+          "horse_number": 6,
+          "horse_id": "2024102832",
+          "score": -2.670307423231543,
+          "win_probability": 0.00721391820297084
+        },
+        {
+          "horse_number": 10,
+          "horse_id": "2024100942",
+          "score": -3.0654059408906678,
+          "win_probability": 0.004859393938417185
+        },
+        {
+          "horse_number": 1,
+          "horse_id": "2024106932",
+          "score": -3.440102133861277,
+          "win_probability": 0.0033408241670005914
+        },
+        {
+          "horse_number": 13,
+          "horse_id": "2024105454",
+          "score": -3.6934909258365978,
+          "win_probability": 0.002593034317556207
+        },
+        {
+          "horse_number": 7,
+          "horse_id": "2024101392",
+          "score": -3.7319723038891497,
+          "win_probability": 0.002495146295881529
+        },
+        {
+          "horse_number": 11,
+          "horse_id": "2024102125",
+          "score": -3.9758337546916627,
+          "win_probability": 0.0019551871393441553
+        }
+      ]
+    },
+    {
+      "race_key": "2026112305050605",
+      "race_id": "23961989-4593-548c-86ba-d46d895e54aa",
+      "race_date": "2026-11-23",
+      "venue": "東京",
+      "race_number": 5,
+      "surface": "turf",
+      "distance_m": 1600,
+      "entries": [
+        {
+          "horse_number": 12,
+          "horse_id": "2024106665",
+          "score": 0.4214485153901665,
+          "win_probability": 0.14350062806475203
+        },
+        {
+          "horse_number": 6,
+          "horse_id": "2024106526",
+          "score": 0.40374831101351505,
+          "win_probability": 0.14098298475097626
+        },
+        {
+          "horse_number": 11,
+          "horse_id": "2024105689",
+          "score": 0.3094312411017394,
+          "win_probability": 0.12829369626753187
+        },
+        {
+          "horse_number": 14,
+          "horse_id": "2024105914",
+          "score": 0.05139747434851589,
+          "win_probability": 0.09911575117205289
+        },
+        {
+          "horse_number": 1,
+          "horse_id": "2024107374",
+          "score": 0.01811999030854963,
+          "win_probability": 0.09587170456241549
+        },
+        {
+          "horse_number": 8,
+          "horse_id": "2024105756",
+          "score": -0.156226368394627,
+          "win_probability": 0.08053279785050659
+        },
+        {
+          "horse_number": 4,
+          "horse_id": "2024106057",
+          "score": -0.3709482944954636,
+          "win_probability": 0.06497110301609024
+        },
+        {
+          "horse_number": 5,
+          "horse_id": "2024106707",
+          "score": -0.38650466157702995,
+          "win_probability": 0.06396820960190719
+        },
+        {
+          "horse_number": 2,
+          "horse_id": "2024107236",
+          "score": -0.43443445492845534,
+          "win_probability": 0.06097454253844596
+        },
+        {
+          "horse_number": 3,
+          "horse_id": "2024100728",
+          "score": -0.6949254837513092,
+          "win_probability": 0.04699143790151497
+        },
+        {
+          "horse_number": 7,
+          "horse_id": "2024103866",
+          "score": -0.8362272373382159,
+          "win_probability": 0.04079924838154894
+        },
+        {
+          "horse_number": 10,
+          "horse_id": "2024100302",
+          "score": -1.8613014991941954,
+          "win_probability": 0.014637539059339014
+        },
+        {
+          "horse_number": 13,
+          "horse_id": "2024103182",
+          "score": -2.088819099519848,
+          "win_probability": 0.01165892285366404
+        },
+        {
+          "horse_number": 9,
+          "horse_id": "2024100790",
+          "score": -2.503484353964982,
+          "win_probability": 0.007701433979254543
+        }
+      ]
+    },
+    {
+      "race_key": "2026112305050606",
+      "race_id": "29e1f32c-6348-58eb-80eb-123185325213",
+      "race_date": "2026-11-23",
+      "venue": "東京",
+      "race_number": 6,
+      "surface": "turf",
+      "distance_m": 1400,
+      "entries": [
+        {
+          "horse_number": 5,
+          "horse_id": "2024102221",
+          "score": 0.4874630935330332,
+          "win_probability": 0.232619963948054
+        },
+        {
+          "horse_number": 3,
+          "horse_id": "2024106339",
+          "score": 0.41612844704513563,
+          "win_probability": 0.2166041338231443
+        },
+        {
+          "horse_number": 12,
+          "horse_id": "2024108274",
+          "score": 0.0935552641925134,
+          "win_probability": 0.15688267556417143
+        },
+        {
+          "horse_number": 4,
+          "horse_id": "2024102713",
+          "score": -0.10594084588214615,
+          "win_probability": 0.12850940939439354
+        },
+        {
+          "horse_number": 11,
+          "horse_id": "2024105877",
+          "score": -0.5460566067280304,
+          "win_probability": 0.08275515974007595
+        },
+        {
+          "horse_number": 10,
+          "horse_id": "2024101422",
+          "score": -1.1730972412060119,
+          "win_probability": 0.044205345964356574
+        },
+        {
+          "horse_number": 8,
+          "horse_id": "2024100264",
+          "score": -1.6287941142657951,
+          "win_probability": 0.028026454231765623
+        },
+        {
+          "horse_number": 2,
+          "horse_id": "2024100183",
+          "score": -1.7671723795521674,
+          "win_probability": 0.024404574466035455
+        },
+        {
+          "horse_number": 6,
+          "horse_id": "2024100552",
+          "score": -1.816463587419797,
+          "win_probability": 0.023230809305334388
+        },
+        {
+          "horse_number": 1,
+          "horse_id": "2024104598",
+          "score": -2.121104090421646,
+          "win_probability": 0.017130129668390233
+        },
+        {
+          "horse_number": 7,
+          "horse_id": "2024100282",
+          "score": -2.2217837547738033,
+          "win_probability": 0.0154894510935873
+        },
+        {
+          "horse_number": 13,
+          "horse_id": "2024101031",
+          "score": -2.2353467938862175,
+          "win_probability": 0.015280785332283421
+        },
+        {
+          "horse_number": 9,
+          "horse_id": "2024103727",
+          "score": -2.2631954090723276,
+          "win_probability": 0.01486110746840773
+        }
+      ]
+    },
+    {
+      "race_key": "2026112305050607",
+      "race_id": "79573b2a-1b81-561b-934f-1cee08039c7e",
+      "race_date": "2026-11-23",
+      "venue": "東京",
+      "race_number": 7,
+      "surface": "dirt",
+      "distance_m": 1400,
+      "entries": [
+        {
+          "horse_number": 15,
+          "horse_id": "2023101085",
+          "score": 0.7739088915626575,
+          "win_probability": 0.2373119312373311
+        },
+        {
+          "horse_number": 14,
+          "horse_id": "2023107095",
+          "score": 0.6460789795829425,
+          "win_probability": 0.20883522195935256
+        },
+        {
+          "horse_number": 12,
+          "horse_id": "2023105841",
+          "score": 0.25272993576187625,
+          "win_probability": 0.14092058228729737
+        },
+        {
+          "horse_number": 6,
+          "horse_id": "2023105474",
+          "score": 0.1137236151632549,
+          "win_probability": 0.12263226538128652
+        },
+        {
+          "horse_number": 2,
+          "horse_id": "2023103061",
+          "score": -0.5614487024630203,
+          "win_probability": 0.06242824687831075
+        },
+        {
+          "horse_number": 9,
+          "horse_id": "2022105993",
+          "score": -0.5908373851677233,
+          "win_probability": 0.06062026023899414
+        },
+        {
+          "horse_number": 10,
+          "horse_id": "2022105223",
+          "score": -0.7979100947607968,
+          "win_probability": 0.04928187936599584
+        },
+        {
+          "horse_number": 1,
+          "horse_id": "2023103873",
+          "score": -0.8317279782270215,
+          "win_probability": 0.04764313610293149
+        },
+        {
+          "horse_number": 16,
+          "horse_id": "2023106577",
+          "score": -1.3205216932474975,
+          "win_probability": 0.029222672296277435
+        },
+        {
+          "horse_number": 13,
+          "horse_id": "2022102681",
+          "score": -1.961822312998304,
+          "win_probability": 0.015388865627903972
+        },
+        {
+          "horse_number": 11,
+          "horse_id": "2021103135",
+          "score": -2.3688185143286753,
+          "win_probability": 0.010243547912325488
+        },
+        {
+          "horse_number": 4,
+          "horse_id": "2020101920",
+          "score": -3.164405407797019,
+          "win_probability": 0.004623079964450188
+        },
+        {
+          "horse_number": 5,
+          "horse_id": "2020100555",
+          "score": -3.2332313190004,
+          "win_probability": 0.0043155951063227225
+        },
+        {
+          "horse_number": 3,
+          "horse_id": "2020100307",
+          "score": -3.5859318519209706,
+          "win_probability": 0.0030329468292972415
+        },
+        {
+          "horse_number": 7,
+          "horse_id": "2023101930",
+          "score": -4.1330456106602265,
+          "win_probability": 0.0017549159062163757
+        },
+        {
+          "horse_number": 8,
+          "horse_id": "2021101179",
+          "score": -4.138796292366765,
+          "win_probability": 0.0017448529057066797
+        }
+      ]
+    },
+    {
+      "race_key": "2026112305050608",
+      "race_id": "1f5427a0-4d9a-5c9b-b47f-231f1638f745",
+      "race_date": "2026-11-23",
+      "venue": "東京",
+      "race_number": 8,
+      "surface": "dirt",
+      "distance_m": 1400,
+      "entries": [
+        {
+          "horse_number": 15,
+          "horse_id": "2022103781",
+          "score": 1.3873681086850393,
+          "win_probability": 0.2091538586382515
+        },
+        {
+          "horse_number": 3,
+          "horse_id": "2023102592",
+          "score": 0.8273775292831193,
+          "win_probability": 0.11947170528273898
+        },
+        {
+          "horse_number": 2,
+          "horse_id": "2023103751",
+          "score": 0.8201376041877112,
+          "win_probability": 0.11860986268794864
+        },
+        {
+          "horse_number": 1,
+          "horse_id": "2023103696",
+          "score": 0.398799954897805,
+          "win_probability": 0.07782805677279368
+        },
+        {
+          "horse_number": 13,
+          "horse_id": "2023104852",
+          "score": 0.20847895121482776,
+          "win_probability": 0.06433996574409982
+        },
+        {
+          "horse_number": 16,
+          "horse_id": "2023105792",
+          "score": 0.09335201360133083,
+          "win_probability": 0.05734318769501011
+        },
+        {
+          "horse_number": 11,
+          "horse_id": "2021103776",
+          "score": 0.012058437355295885,
+          "win_probability": 0.0528660034584198
+        },
+        {
+          "horse_number": 12,
+          "horse_id": "2022102088",
+          "score": -0.06284920465327921,
+          "win_probability": 0.0490506203643523
+        },
+        {
+          "horse_number": 7,
+          "horse_id": "2021105540",
+          "score": -0.15965955509155177,
+          "win_probability": 0.044524628391834464
+        },
+        {
+          "horse_number": 10,
+          "horse_id": "2022105364",
+          "score": -0.22043495741666916,
+          "win_probability": 0.04189921454288906
+        },
+        {
+          "horse_number": 14,
+          "horse_id": "2022103619",
+          "score": -0.3009740744964785,
+          "win_probability": 0.03865700357563455
+        },
+        {
+          "horse_number": 5,
+          "horse_id": "2022104758",
+          "score": -0.44651230762555055,
+          "win_probability": 0.033421176651458266
+        },
+        {
+          "horse_number": 9,
+          "horse_id": "2022106851",
+          "score": -0.5406006731924085,
+          "win_probability": 0.030420032797413576
+        },
+        {
+          "horse_number": 8,
+          "horse_id": "2022102380",
+          "score": -0.5926343191654618,
+          "win_probability": 0.028877643632127
+        },
+        {
+          "horse_number": 4,
+          "horse_id": "2021104856",
+          "score": -0.8726277295452828,
+          "win_probability": 0.02182539736931911
+        },
+        {
+          "horse_number": 6,
+          "horse_id": "2021105619",
+          "score": -1.4951186145763922,
+          "win_probability": 0.011711642395709137
+        }
+      ]
+    },
+    {
+      "race_key": "2026112305050609",
+      "race_id": "c164c0b0-74ee-50ae-afb4-fe0d8bffad7b",
+      "race_date": "2026-11-23",
+      "venue": "東京",
+      "race_number": 9,
+      "surface": "turf",
+      "distance_m": 2400,
+      "entries": [
+        {
+          "horse_number": 2,
+          "horse_id": "2022104635",
+          "score": 1.2561565403998103,
+          "win_probability": 0.22784896508581706
+        },
+        {
+          "horse_number": 5,
+          "horse_id": "2023103908",
+          "score": 1.0769005122376523,
+          "win_probability": 0.1904570952568882
+        },
+        {
+          "horse_number": 6,
+          "horse_id": "2022105338",
+          "score": 0.43299132988548444,
+          "win_probability": 0.10003476395242698
+        },
+        {
+          "horse_number": 4,
+          "horse_id": "2023103907",
+          "score": 0.3221403539282043,
+          "win_probability": 0.08953832887055098
+        },
+        {
+          "horse_number": 11,
+          "horse_id": "2021105427",
+          "score": 0.036908453424876426,
+          "win_probability": 0.06731848661739977
+        },
+        {
+          "horse_number": 1,
+          "horse_id": "2021104831",
+          "score": -0.045186407479317216,
+          "win_probability": 0.062012751157816924
+        },
+        {
+          "horse_number": 8,
+          "horse_id": "2023103472",
+          "score": -0.04734621245874367,
+          "win_probability": 0.06187896024222969
+        },
+        {
+          "horse_number": 7,
+          "horse_id": "2022101601",
+          "score": -0.21661663707780635,
+          "win_probability": 0.05224320309810579
+        },
+        {
+          "horse_number": 9,
+          "horse_id": "2022104723",
+          "score": -0.24490899359780993,
+          "win_probability": 0.050785833196970595
+        },
+        {
+          "horse_number": 3,
+          "horse_id": "2021105475",
+          "score": -0.294230672562687,
+          "win_probability": 0.048341758997769636
+        },
+        {
+          "horse_number": 12,
+          "horse_id": "2023105259",
+          "score": -0.9131002647262494,
+          "win_probability": 0.026034593437311834
+        },
+        {
+          "horse_number": 10,
+          "horse_id": "2021105838",
+          "score": -1.0153022056339924,
+          "win_probability": 0.023505260086712502
+        }
+      ]
+    },
+    {
+      "race_key": "2026112305050610",
+      "race_id": "91d4a6a0-d8f8-5bdc-92b3-1162aa54ff12",
+      "race_date": "2026-11-23",
+      "venue": "東京",
+      "race_number": 10,
+      "surface": "dirt",
+      "distance_m": 2100,
+      "entries": [
+        {
+          "horse_number": 7,
+          "horse_id": "2023106494",
+          "score": 1.1166766708716387,
+          "win_probability": 0.17606564802805483
+        },
+        {
+          "horse_number": 6,
+          "horse_id": "2022104740",
+          "score": 1.0572274950582212,
+          "win_probability": 0.16590374152524479
+        },
+        {
+          "horse_number": 14,
+          "horse_id": "2022101634",
+          "score": 0.7905160600251123,
+          "win_probability": 0.12706468846903982
+        },
+        {
+          "horse_number": 1,
+          "horse_id": "2021104092",
+          "score": 0.5562931114895956,
+          "win_probability": 0.10053172670312138
+        },
+        {
+          "horse_number": 15,
+          "horse_id": "2022102965",
+          "score": 0.35271413702800314,
+          "win_probability": 0.08201436311025023
+        },
+        {
+          "horse_number": 3,
+          "horse_id": "2023106129",
+          "score": 0.18827742483161264,
+          "win_probability": 0.06957864389111572
+        },
+        {
+          "horse_number": 13,
+          "horse_id": "2020106919",
+          "score": -0.07752036928525322,
+          "win_probability": 0.05333857940080411
+        },
+        {
+          "horse_number": 4,
+          "horse_id": "2022102882",
+          "score": -0.1354831588161663,
+          "win_probability": 0.05033482059536122
+        },
+        {
+          "horse_number": 10,
+          "horse_id": "2019106030",
+          "score": -0.389194921429613,
+          "win_probability": 0.039055563344582954
+        },
+        {
+          "horse_number": 9,
+          "horse_id": "2021105796",
+          "score": -0.41985800771654114,
+          "win_probability": 0.03787617350811323
+        },
+        {
+          "horse_number": 5,
+          "horse_id": "2019104953",
+          "score": -0.6241618879015175,
+          "win_probability": 0.0308772098623887
+        },
+        {
+          "horse_number": 11,
+          "horse_id": "2022104745",
+          "score": -1.036065132439204,
+          "win_probability": 0.020452704483761807
+        },
+        {
+          "horse_number": 8,
+          "horse_id": "2020104738",
+          "score": -1.250905868787834,
+          "win_probability": 0.016498581144898668
+        },
+        {
+          "horse_number": 16,
+          "horse_id": "2020102793",
+          "score": -1.452506802924165,
+          "win_probability": 0.013486287815107884
+        },
+        {
+          "horse_number": 2,
+          "horse_id": "2021103574",
+          "score": -1.748377028685933,
+          "win_probability": 0.010032233168481652
+        },
+        {
+          "horse_number": 12,
+          "horse_id": "2022104596",
+          "score": -2.124249244922665,
+          "win_probability": 0.006889034949672947
+        }
+      ]
+    },
+    {
+      "race_key": "2026112305050611",
+      "race_id": "aec54d8c-bca2-54df-886a-a543e984d246",
+      "race_date": "2026-11-23",
+      "venue": "東京",
+      "race_number": 11,
+      "surface": "turf",
+      "distance_m": 1800,
+      "entries": [
+        {
+          "horse_number": 1,
+          "horse_id": "2024106662",
+          "score": 2.0556399044679345,
+          "win_probability": 0.17563946681913942
+        },
+        {
+          "horse_number": 4,
+          "horse_id": "2024106684",
+          "score": 2.03133492554876,
+          "win_probability": 0.1714220134516643
+        },
+        {
+          "horse_number": 10,
+          "horse_id": "2024106438",
+          "score": 1.5755981642910748,
+          "win_probability": 0.10867824866937571
+        },
+        {
+          "horse_number": 5,
+          "horse_id": "2024106161",
+          "score": 1.4406139824969098,
+          "win_probability": 0.0949554171292762
+        },
+        {
+          "horse_number": 2,
+          "horse_id": "2024101851",
+          "score": 1.4373915389599117,
+          "win_probability": 0.09464992114518421
+        },
+        {
+          "horse_number": 12,
+          "horse_id": "2024104698",
+          "score": 1.2195893967862068,
+          "win_probability": 0.07612547017465975
+        },
+        {
+          "horse_number": 11,
+          "horse_id": "2024107180",
+          "score": 1.1306197964906353,
+          "win_probability": 0.06964516658585983
+        },
+        {
+          "horse_number": 8,
+          "horse_id": "2024106471",
+          "score": 0.9663427278610593,
+          "win_probability": 0.05909440402826646
+        },
+        {
+          "horse_number": 7,
+          "horse_id": "2024105964",
+          "score": 0.7997174474465054,
+          "win_probability": 0.05002440333295711
+        },
+        {
+          "horse_number": 3,
+          "horse_id": "2024106851",
+          "score": 0.5417060221231859,
+          "win_probability": 0.03864817393363115
+        },
+        {
+          "horse_number": 9,
+          "horse_id": "2024107189",
+          "score": 0.3445958403313964,
+          "win_probability": 0.031734021724928965
+        },
+        {
+          "horse_number": 6,
+          "horse_id": "2024103816",
+          "score": 0.2676327421116993,
+          "win_probability": 0.02938329300505689
+        }
+      ]
+    },
+    {
+      "race_key": "2026112305050612",
+      "race_id": "c2a43a0e-ee0d-5e51-9940-87a1d7f27f56",
+      "race_date": "2026-11-23",
+      "venue": "東京",
+      "race_number": 12,
+      "surface": "turf",
+      "distance_m": 1600,
+      "entries": [
+        {
+          "horse_number": 1,
+          "horse_id": "2022104875",
+          "score": 1.3021319279118622,
+          "win_probability": 0.15353549938397854
+        },
+        {
+          "horse_number": 4,
+          "horse_id": "2023103917",
+          "score": 1.1204652724427435,
+          "win_probability": 0.12803006909873707
+        },
+        {
+          "horse_number": 12,
+          "horse_id": "2023106836",
+          "score": 0.6439931523298194,
+          "win_probability": 0.07950286279821712
+        },
+        {
+          "horse_number": 18,
+          "horse_id": "2023103413",
+          "score": 0.566884212273058,
+          "win_probability": 0.07360287525935702
+        },
+        {
+          "horse_number": 6,
+          "horse_id": "2023101102",
+          "score": 0.5276241417050574,
+          "win_probability": 0.07076921009372675
+        },
+        {
+          "horse_number": 14,
+          "horse_id": "2023103584",
+          "score": 0.4176332559956253,
+          "win_probability": 0.06339805195556575
+        },
+        {
+          "horse_number": 7,
+          "horse_id": "2022104953",
+          "score": 0.41305554604282796,
+          "win_probability": 0.06310849731636263
+        },
+        {
+          "horse_number": 8,
+          "horse_id": "2023106620",
+          "score": 0.3773420972405605,
+          "win_probability": 0.06089444624921181
+        },
+        {
+          "horse_number": 17,
+          "horse_id": "2023105650",
+          "score": 0.3414624040138792,
+          "win_probability": 0.05874830389507531
+        },
+        {
+          "horse_number": 9,
+          "horse_id": "2022102305",
+          "score": 0.29912863871823425,
+          "win_probability": 0.05631317474448687
+        },
+        {
+          "horse_number": 2,
+          "horse_id": "2023107285",
+          "score": 0.004109328144950358,
+          "win_probability": 0.041926127762378154
+        },
+        {
+          "horse_number": 10,
+          "horse_id": "2021101100",
+          "score": -0.03386318405221483,
+          "win_probability": 0.04036393525894434
+        },
+        {
+          "horse_number": 15,
+          "horse_id": "2023105820",
+          "score": -0.11695733631214468,
+          "win_probability": 0.03714549662478877
+        },
+        {
+          "horse_number": 5,
+          "horse_id": "2023106829",
+          "score": -0.2227751075998651,
+          "win_probability": 0.03341566396798257
+        },
+        {
+          "horse_number": 3,
+          "horse_id": "2022104869",
+          "score": -0.6607009919027976,
+          "win_probability": 0.021565587799177156
+        },
+        {
+          "horse_number": 16,
+          "horse_id": "2021105611",
+          "score": -1.3571244925720944,
+          "win_probability": 0.010747523824678086
+        },
+        {
+          "horse_number": 11,
+          "horse_id": "2023107220",
+          "score": -2.4484979116421224,
+          "win_probability": 0.003608535340199219
+        },
+        {
+          "horse_number": 13,
+          "horse_id": "2022101749",
+          "score": -2.5305892976853874,
+          "win_probability": 0.003324138627132887
+        }
+      ]
+    }
+  ]
+}

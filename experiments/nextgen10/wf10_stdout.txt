@@ -1,0 +1,75 @@
+[     1.1s] store rows=1033576 XD (1033576, 80)
+[    23.9s] base fold 2019: ll=0.21861 win=0.2800 top3=0.6051 roi=0.7572 (train rows=712478)
+[    43.8s] base fold 2020: ll=0.21956 win=0.2834 top3=0.5917 roi=0.7780 (train rows=758113)
+[    69.6s] base fold 2021: ll=0.21879 win=0.2752 top3=0.5789 roi=0.7685 (train rows=804512)
+[    97.6s] base fold 2022: ll=0.21811 win=0.2840 top3=0.6007 roi=0.7697 (train rows=850557)
+[   120.4s] base fold 2023: ll=0.21705 win=0.2794 top3=0.5870 roi=0.7497 (train rows=896076)
+[   120.4s] base: pooled ll=0.21843 mean-fold ll=0.21842
+[   154.5s] lr03 fold 2019: ll=0.21834 win=0.2821 top3=0.6051 roi=0.7713 (train rows=712478)
+[   190.1s] lr03 fold 2020: ll=0.21937 win=0.2771 top3=0.5887 roi=0.7536 (train rows=758113)
+[   221.1s] lr03 fold 2021: ll=0.21880 win=0.2773 top3=0.5789 roi=0.7719 (train rows=804512)
+[   254.1s] lr03 fold 2022: ll=0.21816 win=0.2855 top3=0.6010 roi=0.7625 (train rows=850557)
+[   287.9s] lr03 fold 2023: ll=0.21673 win=0.2803 top3=0.5900 roi=0.7488 (train rows=896076)
+[   287.9s] lr03: pooled ll=0.21828 mean-fold ll=0.21828
+[   301.8s] lr08 fold 2019: ll=0.21810 win=0.2824 top3=0.5988 roi=0.7762 (train rows=712478)
+[   316.4s] lr08 fold 2020: ll=0.21966 win=0.2792 top3=0.5881 roi=0.7813 (train rows=758113)
+[   329.3s] lr08 fold 2021: ll=0.21872 win=0.2767 top3=0.5825 roi=0.7689 (train rows=804512)
+[   343.3s] lr08 fold 2022: ll=0.21869 win=0.2891 top3=0.5953 roi=0.7856 (train rows=850557)
+[   361.2s] lr08 fold 2023: ll=0.21698 win=0.2821 top3=0.5894 roi=0.7756 (train rows=896076)
+[   361.2s] lr08: pooled ll=0.21843 mean-fold ll=0.21843
+[   384.1s] leaves63 fold 2019: ll=0.21853 win=0.2866 top3=0.6051 roi=0.7975 (train rows=712478)
+[   404.4s] leaves63 fold 2020: ll=0.21962 win=0.2753 top3=0.5848 roi=0.7656 (train rows=758113)
+[   431.3s] leaves63 fold 2021: ll=0.21895 win=0.2746 top3=0.5783 roi=0.7717 (train rows=804512)
+[   461.3s] leaves63 fold 2022: ll=0.21879 win=0.2840 top3=0.6019 roi=0.7844 (train rows=850557)
+[   492.9s] leaves63 fold 2023: ll=0.21760 win=0.2827 top3=0.5900 roi=0.7919 (train rows=896076)
+[   492.9s] leaves63: pooled ll=0.21870 mean-fold ll=0.21870
+[   512.5s] leaves15 fold 2019: ll=0.21861 win=0.2803 top3=0.6027 roi=0.7538 (train rows=712478)
+[   531.5s] leaves15 fold 2020: ll=0.21976 win=0.2804 top3=0.5920 roi=0.7707 (train rows=758113)
+[   553.9s] leaves15 fold 2021: ll=0.21899 win=0.2725 top3=0.5807 roi=0.7549 (train rows=804512)
+[   577.7s] leaves15 fold 2022: ll=0.21854 win=0.2861 top3=0.5974 roi=0.7640 (train rows=850557)
+[   602.2s] leaves15 fold 2023: ll=0.21683 win=0.2848 top3=0.5927 roi=0.7615 (train rows=896076)
+[   602.2s] leaves15: pooled ll=0.21855 mean-fold ll=0.21855
+[   623.8s] min20 fold 2019: ll=0.21833 win=0.2782 top3=0.6045 roi=0.7729 (train rows=712478)
+[   646.4s] min20 fold 2020: ll=0.21965 win=0.2783 top3=0.5890 roi=0.7680 (train rows=758113)
+[   671.0s] min20 fold 2021: ll=0.21888 win=0.2719 top3=0.5804 roi=0.7509 (train rows=804512)
+[   691.8s] min20 fold 2022: ll=0.21842 win=0.2888 top3=0.6040 roi=0.7734 (train rows=850557)
+[   712.8s] min20 fold 2023: ll=0.21709 win=0.2851 top3=0.5933 roi=0.7760 (train rows=896076)
+[   712.8s] min20: pooled ll=0.21848 mean-fold ll=0.21847
+[   734.0s] min120 fold 2019: ll=0.21854 win=0.2857 top3=0.6030 roi=0.7898 (train rows=712478)
+[   752.5s] min120 fold 2020: ll=0.21981 win=0.2768 top3=0.5881 roi=0.7651 (train rows=758113)
+[   772.6s] min120 fold 2021: ll=0.21882 win=0.2710 top3=0.5749 roi=0.7499 (train rows=804512)
+[   798.8s] min120 fold 2022: ll=0.21831 win=0.2861 top3=0.5971 roi=0.7667 (train rows=850557)
+[   820.9s] min120 fold 2023: ll=0.21693 win=0.2800 top3=0.5912 roi=0.7479 (train rows=896076)
+[   820.9s] min120: pooled ll=0.21849 mean-fold ll=0.21848
+[   839.2s] ff07 fold 2019: ll=0.21839 win=0.2842 top3=0.6030 roi=0.7742 (train rows=712478)
+[   858.9s] ff07 fold 2020: ll=0.21943 win=0.2780 top3=0.5911 roi=0.7651 (train rows=758113)
+[   879.6s] ff07 fold 2021: ll=0.21894 win=0.2695 top3=0.5783 roi=0.7435 (train rows=804512)
+[   902.2s] ff07 fold 2022: ll=0.21848 win=0.2867 top3=0.6034 roi=0.7761 (train rows=850557)
+[   925.9s] ff07 fold 2023: ll=0.21682 win=0.2824 top3=0.5909 roi=0.7546 (train rows=896076)
+[   925.9s] ff07: pooled ll=0.21841 mean-fold ll=0.21841
+[   941.0s] bf07 fold 2019: ll=0.21814 win=0.2815 top3=0.6006 roi=0.7774 (train rows=712478)
+[   956.6s] bf07 fold 2020: ll=0.21982 win=0.2771 top3=0.5893 roi=0.7736 (train rows=758113)
+[   976.7s] bf07 fold 2021: ll=0.21875 win=0.2782 top3=0.5879 roi=0.7681 (train rows=804512)
+[   994.8s] bf07 fold 2022: ll=0.21850 win=0.2861 top3=0.5989 roi=0.7832 (train rows=850557)
+[  1013.7s] bf07 fold 2023: ll=0.21685 win=0.2881 top3=0.5948 roi=0.8207 (train rows=896076)
+[  1013.7s] bf07: pooled ll=0.21841 mean-fold ll=0.21841
+[  1034.9s] l2_10 fold 2019: ll=0.21800 win=0.2845 top3=0.6039 roi=0.7918 (train rows=712478)
+[  1053.1s] l2_10 fold 2020: ll=0.21944 win=0.2807 top3=0.5842 roi=0.7752 (train rows=758113)
+[  1072.9s] l2_10 fold 2021: ll=0.21849 win=0.2719 top3=0.5777 roi=0.7525 (train rows=804512)
+[  1098.9s] l2_10 fold 2022: ll=0.21781 win=0.2912 top3=0.6031 roi=0.7877 (train rows=850557)
+[  1122.2s] l2_10 fold 2023: ll=0.21675 win=0.2827 top3=0.5918 roi=0.7533 (train rows=896076)
+[  1122.2s] l2_10: pooled ll=0.21810 mean-fold ll=0.21810
+[  1141.8s] combo_reg fold 2019: ll=0.21813 win=0.2839 top3=0.6006 roi=0.7857 (train rows=712478)
+[  1162.4s] combo_reg fold 2020: ll=0.21922 win=0.2822 top3=0.5866 roi=0.7881 (train rows=758113)
+[  1189.0s] combo_reg fold 2021: ll=0.21835 win=0.2752 top3=0.5755 roi=0.7765 (train rows=804512)
+[  1212.6s] combo_reg fold 2022: ll=0.21817 win=0.2870 top3=0.5971 roi=0.7850 (train rows=850557)
+[  1242.6s] combo_reg fold 2023: ll=0.21704 win=0.2866 top3=0.5939 roi=0.7819 (train rows=896076)
+[  1242.6s] combo_reg: pooled ll=0.21819 mean-fold ll=0.21818
+[  1272.0s] combo_slow fold 2019: ll=0.21813 win=0.2839 top3=0.6036 roi=0.7884 (train rows=712478)
+[  1306.3s] combo_slow fold 2020: ll=0.21975 win=0.2798 top3=0.5914 roi=0.7769 (train rows=758113)
+[  1342.8s] combo_slow fold 2021: ll=0.21865 win=0.2752 top3=0.5764 roi=0.7780 (train rows=804512)
+[  1383.0s] combo_slow fold 2022: ll=0.21839 win=0.2900 top3=0.6061 roi=0.7898 (train rows=850557)
+[  1424.9s] combo_slow fold 2023: ll=0.21712 win=0.2827 top3=0.5912 roi=0.7794 (train rows=896076)
+[  1424.9s] combo_slow: pooled ll=0.21841 mean-fold ll=0.21841
+[  1424.9s] SELECTED: l2_10 (pooled ll=0.21810); ranking=['l2_10', 'combo_reg', 'lr03', 'combo_slow', 'bf07', 'ff07', 'base', 'lr08', 'min20', 'min120', 'leaves15', 'leaves63']
+DONE wf10

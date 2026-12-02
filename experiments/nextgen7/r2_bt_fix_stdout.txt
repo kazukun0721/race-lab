@@ -1,0 +1,7 @@
+store loaded 1.1s, method=decay5
+WF 2019: diff|lr|bt ll=0.22459 diff|lr|copeland ll=0.22421 diff|lgbm|bt ll=0.22350 diff|lgbm|copeland ll=0.22315
+WF 2020: diff|lr|bt ll=0.22470 diff|lr|copeland ll=0.22462 diff|lgbm|bt ll=0.22349 diff|lgbm|copeland ll=0.22333
+WF 2021: diff|lr|bt ll=0.22601 diff|lr|copeland ll=0.22586 diff|lgbm|bt ll=0.22454 diff|lgbm|copeland ll=0.22439
+WF 2022: diff|lr|bt ll=0.22533 diff|lr|copeland ll=0.22486 diff|lgbm|bt ll=0.22428 diff|lgbm|copeland ll=0.22377
+WF 2023: diff|lr|bt ll=0.22457 diff|lr|copeland ll=0.22438 diff|lgbm|bt ll=0.22318 diff|lgbm|copeland ll=0.22293
+DONE r2_bt_fix

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>11月23日 当日試用 | RACE LAB</title>
+<style>
+body{font:16px/1.6 system-ui,sans-serif;max-width:54rem;margin:2rem auto;padding:0 1rem;color:#172b22}
+label{display:block;margin:1rem 0}select,textarea,button{font:inherit}textarea{display:block;width:min(100%,38rem)}
+th,td{border-bottom:1px solid #ccc;text-align:left;padding:.35rem .75rem}
+</style>
+<h1>RACE LAB　11月23日 当日試用</h1>
+<p>TARGET連携の保存済み速報とJRA公式出馬表を照合。発走前の受信時刻は未確認です。オッズ・AI予測は未提供です。</p>
+<label>レース <select id="race"></select></label>
+<h2 id="title"></h2>
+<p id="status"></p>
+<p><a id="official" hidden>JRA公式出馬表</a></p>
+<form id="form" hidden>
+  <table><thead><tr><th>馬番</th><th>馬名</th><th>予想印</th></tr></thead><tbody id="horses"></tbody></table>
+  <label for="tickets">買い目メモ（馬券種別・馬番・金額など）
+    <textarea id="tickets" maxlength="4000" rows="4"></textarea>
+  </label>
+  <button type="submit">このブラウザーに保存</button>
+  <output id="saveStatus" aria-live="polite"></output>
+</form>
+<p>保存先はこのブラウザーです。通常版の予想台帳や購入記録には登録されません。</p>
+<script>
+const cards = /* RACE_DATA */;
+const race = document.getElementById("race");
+const form = document.getElementById("form");
+const horses = document.getElementById("horses");
+const tickets = document.getElementById("tickets");
+const saveStatus = document.getElementById("saveStatus");
+const official = document.getElementById("official");
+
+function label(key) {
+  return (key.slice(8, 10) === "05" ? "東京" : "福島") + Number(key.slice(-2)) + "R";
+}
+const keys = Object.keys(cards).sort((a,b) => Number(!!cards[b].verified) - Number(!!cards[a].verified) || b.slice(8,10).localeCompare(a.slice(8,10)) || a.localeCompare(b));
+for (const key of keys) {
+  const card = cards[key];
+  race.add(new Option(label(key) + (card.verified ? "　公式照合済み" : "　出走馬未照合"), key));
+}
+const storageKey = () => "race-lab-nov23:" + race.value;
+function render() {
+  const card = cards[race.value];
+  document.getElementById("title").textContent = label(race.value) + (card.title ? "　" + card.title : "");
+  document.getElementById("status").textContent = card.verified
+    ? "レースID " + race.value + "。馬名 " + card.horses.length + " 頭が一致。馬番はJRA公式値（保存済み速報には未収録）。"
+    : "レースID " + race.value + "。出走馬は未照合のため、予想登録は未提供です。"
+      + (card.missing ? " 公式側のみ：" + card.missing.join("、") + "　保存側のみ：" + card.extra.join("、") : " 保存済み速報：" + card.count + "頭。");
+  form.hidden = !card.verified;
+  official.hidden = !card.url;
+  if (card.url) official.href = card.url;
+  horses.replaceChildren();
+  saveStatus.textContent = "";
+  let saved = {};
+  try { saved = JSON.parse(localStorage.getItem(storageKey()) || "{}") || {}; }
+  catch { saveStatus.textContent = "保存済みデータを読み込めません。"; }
+  tickets.value = saved.tickets || "";
+  for (const [number, name, id] of card.horses || []) {
+    const row = horses.insertRow();
+    row.insertCell().textContent = number;
+    const link = document.createElement("a");
+    link.href = "http://127.0.0.1:3047/horses?horse=" + id;
+    link.target = "_blank";
+    link.rel = "noopener";
+    link.textContent = name;
+    row.insertCell().append(link);
+    const mark = document.createElement("select");
+    mark.name = id;
+    mark.setAttribute("aria-label", name + "の予想印");
+    for (const option of ["", "◎", "○", "▲", "△", "☆", "消"]) mark.add(new Option(option || "なし", option));
+    mark.value = saved.marks?.[id] || "";
+    row.insertCell().append(mark);
+  }
+}
+race.addEventListener("change", render);
+form.addEventListener("submit", event => {
+  event.preventDefault();
+  if (!cards[race.value].verified) return;
+  try {
+    localStorage.setItem(storageKey(), JSON.stringify({marks: Object.fromEntries(new FormData(form)), tickets: tickets.value}));
+    saveStatus.textContent = "保存しました。";
+  } catch { saveStatus.textContent = "保存できませんでした。"; }
+});
+render();
+</script>
+</html>

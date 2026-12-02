@@ -1,0 +1,105 @@
+"use client";
+
+import { useCallback, useEffect, useState } from "react";
+import Link from "next/link";
+import { createClient } from "@/lib/supabase/client";
+
+type Bet = {
+  id: string; user_id: string; sport: string; race_date: string; venue: string;
+  race_number: number; bet_type: string; selection: string; stake: number;
+  odds: number | null; is_hit: boolean | null; payout: number | null;
+  settled_at: string | null;
+};
+
+export default function ReviewPage() {
+  const [supabase] = useState(() => createClient());
+  const [bets, setBets] = useState<Bet[]>([]);
+  const [loading, setLoading] = useState(true);
+  const [busyId, setBusyId] = useState<string | null>(null);
+  const [message, setMessage] = useState("");
+  const [amounts, setAmounts] = useState<Record<string, string>>({});
+
+  const reload = useCallback(async () => {
+    const { data: auth, error: authError } = await supabase.auth.getUser();
+    if (authError || !auth.user) {
+      window.location.assign("/login");
+      return;
+    }
+    const { data, error } = await supabase.from("predictions")
+      .select("id,user_id,sport,race_date,venue,race_number,bet_type,selection,stake,odds,is_hit,payout,settled_at")
+      .eq("user_id", auth.user.id)
+      .order("race_date", { ascending: false })
+      .limit(500);
+    if (error) setMessage(`取得失敗: ${error.message}`);
+    else setBets((data ?? []) as Bet[]);
+    setLoading(false);
+  }, [supabase]);
+
+  useEffect(() => { void reload(); }, [reload]);
+
+  async function settle(bet: Bet, hit: boolean) {
+    const payout = hit ? Number(amounts[bet.id]) : 0;
+    if (hit && (!Number.isInteger(payout) || payout <= 0)) {
+      setMessage("的中時は払戻金額（正の整数）を入力してください。");
+      return;
+    }
+    if (!window.confirm(`${bet.venue}${bet.race_number}Rの結果を${hit ? `的中・払戻${payout}円` : "不的中"}で確定しますか？`)) return;
+    setBusyId(bet.id);
+    setMessage("");
+    const { data: auth } = await supabase.auth.getUser();
+    if (!auth.user) { setMessage("再ログインしてください。"); setBusyId(null); return; }
+    const { data, error } = await supabase.from("predictions")
+      .update({ is_hit: hit, payout, settled_at: new Date().toISOString() })
+      .eq("id", bet.id).eq("user_id", auth.user.id)
+      .is("settled_at", null)
+      .select("id");
+    if (error) setMessage(`保存失敗: ${error.message}`);
+    else if (!data?.length) setMessage("更新されませんでした。既に確定済みか、更新権限がありません。");
+    else { setMessage("結果を保存しました。"); await reload(); }
+    setBusyId(null);
+  }
+
+  const settled = bets.filter(b => b.settled_at !== null && b.is_hit !== null && b.payout !== null);
+  const stake = settled.reduce((n, b) => n + b.stake, 0);
+  const payout = settled.reduce((n, b) => n + (b.payout ?? 0), 0);
+  const hits = settled.filter(b => b.is_hit).length;
+  const yen = (n: number) => `${n.toLocaleString("ja-JP")}円`;
+
+  return (
+    <main style={{ minHeight: "100vh", background: "#0b1220", color: "#f8fafc", padding: 24 }}>
+      <div style={{ maxWidth: 850, margin: "auto" }}>
+        <Link href="/predictions" style={{ color: "#93c5fd" }}>← 予想登録に戻る</Link>
+        <h1>📊 RACE LAB｜結果確定・事後分析</h1>
+        <p style={{ color: "#94a3b8" }}>本人の登録済み買い目を集計します。結果は手入力です。自動取得・AIによる原因分析はまだ行いません。</p>
+        {loading ? <p>読み込み中...</p> : <>
+          <section style={{ background: "#172338", padding: 20, borderRadius: 12, marginBottom: 24 }}>
+            <h2>確定済み {settled.length}件</h2>
+            <p>投資 {yen(stake)} ／ 払戻 {yen(payout)} ／ 収支 {yen(payout - stake)}</p>
+            <p>回収率 {stake ? (payout / stake * 100).toFixed(1) : "-"}% ／ 的中率 {settled.length ? (hits / settled.length * 100).toFixed(1) : "-"}%</p>
+            <small style={{ color: "#94a3b8" }}>確定済みの買い目単位で計算。未確定は分母に含めません。</small>
+          </section>
+          {message && <p role="status" style={{ color: "#fbbf24" }}>{message}</p>}
+          {bets.map(b => <section key={b.id} style={{ background: "#172338", padding: 20, borderRadius: 12, marginBottom: 12 }}>
+            <strong>{b.sport === "horse" ? "🐎" : "🚤"} {b.race_date} {b.venue} {b.race_number}R</strong>
+            <p>{b.bet_type} {b.selection} ／ 投資 {yen(b.stake)}{b.odds ? ` ／ 登録オッズ ${b.odds}倍` : ""}</p>
+            {b.settled_at !== null ? <>
+              <p>{b.is_hit ? "的中" : "不的中"} ／ 払戻 {yen(b.payout ?? 0)} ／ 収支 {yen((b.payout ?? 0) - b.stake)}</p>
+              <p style={{ color: "#94a3b8" }}>
+                {b.is_hit
+                  ? "事後検証：この買い目は的中しました。ただし、1回の的中だけでは予測精度を判断できません。"
+                  : "事後検証：この買い目は不的中でした。ただし、1回の不的中だけでは予測が誤っていたとは判断できません。"}
+              </p>
+            </> : <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: 10 }}>
+              <label>的中時の払戻額（円） <input type="number" min="1" step="1" value={amounts[b.id] ?? ""}
+                onChange={e => setAmounts(prev => ({ ...prev, [b.id]: e.target.value }))}
+                style={{ width: 120, padding: 8, background: "#0b1220", color: "white", border: "1px solid #64748b", borderRadius: 6 }} /></label>
+              <button disabled={busyId !== null} onClick={() => void settle(b, true)} style={{ padding: 10 }}>的中で確定</button>
+              <button disabled={busyId !== null} onClick={() => void settle(b, false)} style={{ padding: 10 }}>不的中で確定</button>
+            </div>}
+          </section>)}
+          {!bets.length && <p>登録済みの買い目がありません。</p>}
+        </>}
+      </div>
+    </main>
+  );
+}

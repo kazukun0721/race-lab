@@ -1,0 +1,8 @@
+store loaded 0.7s, method=decay5
+WF 2019: i_best ll=0.24962 ii_lr_d ll=0.23820 iii_lgbm_d ll=0.23233 iii_lgbm_a ll=0.24614
+WF 2020: i_best ll=0.24769 ii_lr_d ll=0.23710 iii_lgbm_d ll=0.23126 iii_lgbm_a ll=0.24386
+WF 2021: i_best ll=0.24837 ii_lr_d ll=0.23738 iii_lgbm_d ll=0.23201 iii_lgbm_a ll=0.24549
+WF 2022: i_best ll=0.24884 ii_lr_d ll=0.23794 iii_lgbm_d ll=0.23125 iii_lgbm_a ll=0.24573
+WF 2023: i_best ll=0.25073 ii_lr_d ll=0.23760 iii_lgbm_d ll=0.23158 iii_lgbm_a ll=0.24482
+DONE r1 core
+DONE r1 safeguards

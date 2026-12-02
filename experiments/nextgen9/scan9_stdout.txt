@@ -1,0 +1,28 @@
+[     0.0s] loading DC horse ids ...
+[     0.1s] DC horses: 215986
+[     5.2s] year 2003 done: total events so far 564541
+[    10.4s] year 2004 done: total events so far 1102924
+[    15.6s] year 2005 done: total events so far 1647481
+[    20.5s] year 2006 done: total events so far 2158721
+[    25.5s] year 2007 done: total events so far 2679679
+[    30.6s] year 2008 done: total events so far 3199944
+[    35.8s] year 2009 done: total events so far 3740474
+[    40.8s] year 2010 done: total events so far 4266283
+[    45.9s] year 2011 done: total events so far 4790289
+[    51.0s] year 2012 done: total events so far 5324448
+[    56.3s] year 2013 done: total events so far 5871373
+[    61.2s] year 2014 done: total events so far 6380358
+[    65.7s] year 2015 done: total events so far 6862386
+[    70.6s] year 2016 done: total events so far 7345485
+[    75.5s] year 2017 done: total events so far 7823921
+[    80.2s] year 2018 done: total events so far 8307626
+[    84.7s] year 2019 done: total events so far 8775076
+[    89.2s] year 2020 done: total events so far 9238284
+[    94.1s] year 2021 done: total events so far 9732667
+[   101.1s] year 2022 done: total events so far 10358764
+[   108.3s] year 2023 done: total events so far 10947535
+[   116.4s] year 2024 done: total events so far 11603382
+[   123.4s] year 2025 done: total events so far 12254857
+[   129.8s] year 2026 done: total events so far 12838911
+[   136.2s] WROTE scan9.json + events9.npz (12838911 events)
+DONE scan9

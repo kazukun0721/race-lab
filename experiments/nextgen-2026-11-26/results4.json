@@ -1,0 +1,500 @@
+{
+  "ev_retest": {
+    "protocol": "train 2018-2023 / test 2024-2025 (stage-2 protocol); model (d) uncalibrated softmax probabilities; bet every horse with p * final win odds >= threshold, 100 yen each",
+    "model_d_headline": {
+      "races": 6662,
+      "entries": 91597,
+      "top1_win_rate": 0.2779945962173521,
+      "top1_top3_rate": 0.5845091564094866,
+      "top1_win_return_rate": 0.7869258480936652,
+      "logloss": 0.2199441902303862,
+      "brier": 0.060842427379354434
+    },
+    "model_e_headline_place": {
+      "races": 6662,
+      "entries": 91597,
+      "top1_win_rate": 0.2752927048934254,
+      "top1_top3_rate": 0.5888622035424798,
+      "top1_win_return_rate": 0.7732062443710596,
+      "place_logloss": 0.44218868606675926,
+      "place_brier": 0.14275100948031436
+    },
+    "ev_thresholds": [
+      1.0,
+      1.1,
+      1.2,
+      1.3,
+      1.5
+    ],
+    "ev_d_win": {
+      "1.0": {
+        "all": {
+          "bets": 51973,
+          "return_rate": 0.67258576568603,
+          "entry_coverage": 0.5674094129720406,
+          "races_with_bet": 6658,
+          "race_coverage": 0.9993995797057941
+        },
+        "2024": {
+          "bets": 25961,
+          "return_rate": 0.6546165401949076,
+          "entry_coverage": 0.571362545942734,
+          "races_with_bet": 3325,
+          "race_coverage": 0.9993988578298768
+        },
+        "2025": {
+          "bets": 26012,
+          "return_rate": 0.6905197601107195,
+          "entry_coverage": 0.5635181975736568,
+          "races_with_bet": 3333,
+          "race_coverage": 0.999400299850075
+        }
+      },
+      "1.1": {
+        "all": {
+          "bets": 47845,
+          "return_rate": 0.6647340369944624,
+          "entry_coverage": 0.5223424347958995,
+          "races_with_bet": 6652,
+          "race_coverage": 0.9984989492644851
+        },
+        "2024": {
+          "bets": 23945,
+          "return_rate": 0.6543537272917104,
+          "entry_coverage": 0.5269934194599115,
+          "races_with_bet": 3322,
+          "race_coverage": 0.998497144574692
+        },
+        "2025": {
+          "bets": 23900,
+          "return_rate": 0.6751338912133898,
+          "entry_coverage": 0.5177642980935875,
+          "races_with_bet": 3330,
+          "race_coverage": 0.9985007496251874
+        }
+      },
+      "1.2": {
+        "all": {
+          "bets": 44068,
+          "return_rate": 0.6732822002359998,
+          "entry_coverage": 0.48110745985130515,
+          "races_with_bet": 6648,
+          "race_coverage": 0.9978985289702792
+        },
+        "2024": {
+          "bets": 22106,
+          "return_rate": 0.6584230525649143,
+          "entry_coverage": 0.48651979664150363,
+          "races_with_bet": 3319,
+          "race_coverage": 0.997595431319507
+        },
+        "2025": {
+          "bets": 21962,
+          "return_rate": 0.6882387760677539,
+          "entry_coverage": 0.47577989601386483,
+          "races_with_bet": 3329,
+          "race_coverage": 0.9982008995502248
+        }
+      },
+      "1.3": {
+        "all": {
+          "bets": 40623,
+          "return_rate": 0.6637372916820529,
+          "entry_coverage": 0.4434970577639006,
+          "races_with_bet": 6631,
+          "race_coverage": 0.995346742719904
+        },
+        "2024": {
+          "bets": 20434,
+          "return_rate": 0.6582754233140841,
+          "entry_coverage": 0.4497215925347184,
+          "races_with_bet": 3313,
+          "race_coverage": 0.9957920048091373
+        },
+        "2025": {
+          "bets": 20189,
+          "return_rate": 0.6692654415770962,
+          "entry_coverage": 0.43737001733102254,
+          "races_with_bet": 3318,
+          "race_coverage": 0.9949025487256372
+        }
+      },
+      "1.5": {
+        "all": {
+          "bets": 34657,
+          "return_rate": 0.6569351069048105,
+          "entry_coverage": 0.37836392021572757,
+          "races_with_bet": 6584,
+          "race_coverage": 0.9882918042629841
+        },
+        "2024": {
+          "bets": 17532,
+          "return_rate": 0.6501311886835499,
+          "entry_coverage": 0.38585293923454456,
+          "races_with_bet": 3294,
+          "race_coverage": 0.9900811541929666
+        },
+        "2025": {
+          "bets": 17125,
+          "return_rate": 0.6639007299270072,
+          "entry_coverage": 0.37099220103986136,
+          "races_with_bet": 3290,
+          "race_coverage": 0.9865067466266867
+        }
+      }
+    },
+    "references": {
+      "A_top1_win_return_rate": 0.7959171419993986,
+      "d_top1_win_return_rate": 0.7869258480936652,
+      "stage2_best_ev": {
+        "threshold": 1.2,
+        "return_rate": 0.6997,
+        "note": "stage-2: C calibrated (isotonic), 42,303 bets"
+      }
+    },
+    "place_ev": {
+      "possible": false,
+      "reason": "archive entries raw_json contains no place-odds or payout keys (verified over sampled entries) and the archive has no payout table; place returns cannot be reconstructed without approximation, so place EV is not testable. Conclusions rest on win EV only.",
+      "place_key_hits": [],
+      "raw_json_keys_sample": [
+        "Ave-3F",
+        "PCI",
+        "タイム",
+        "ブリンカー",
+        "上り3F",
+        "人気",
+        "付加タイム",
+        "体重",
+        "単勝オッズ",
+        "増減",
+        "多頭出し",
+        "年齢",
+        "性別",
+        "所属",
+        "斤量",
+        "枠番",
+        "異常コード",
+        "着差",
+        "確定着順",
+        "補正タイム",
+        "調教師",
+        "賞金",
+        "通過1",
+        "通過2",
+        "通過3",
+        "通過4",
+        "馬印1",
+        "馬印2",
+        "馬印3",
+        "馬印4",
+        "馬名",
+        "馬番",
+        "馬記号",
+        "騎手",
+        "Ｃ"
+      ],
+      "entries_sampled": 8000
+    },
+    "reproduction_check": {
+      "stage3_d": {
+        "top1_win_rate": 0.2779945962173521,
+        "top1_top3_rate": 0.5845091564094866,
+        "top1_win_return_rate": 0.7869258480936652,
+        "logloss": 0.2199441902303862
+      },
+      "stage4_d": {
+        "top1_win_rate": 0.2779945962173521,
+        "top1_top3_rate": 0.5845091564094866,
+        "top1_win_return_rate": 0.7869258480936652,
+        "logloss": 0.2199441902303862
+      },
+      "stage3_e_place_logloss": 0.44218868606675926,
+      "stage4_e_place_logloss": 0.44218868606675926
+    }
+  },
+  "shadow_validation": {
+    "target_day": "2026-11-23",
+    "train_before": "2026-11-21 (matches stage-3 November check)",
+    "trainpath_1123_metrics_d": {
+      "races": 23,
+      "entries": 344,
+      "top1_win_rate": 0.30434782608695654,
+      "top1_top3_rate": 0.6956521739130435,
+      "top1_win_return_rate": 1.1913043478260867,
+      "logloss": 0.21471458861134632,
+      "brier": 0.05769802783789531
+    },
+    "stage3_nov_check_d_reference": {
+      "races": 69,
+      "top1_win_rate": 0.2899,
+      "top1_top3_rate": 0.6667,
+      "top1_win_return_rate": 0.9072,
+      "logloss": 0.21775,
+      "note": "stage-3 November check covered 11/21-23 (69 flat races); validation here covers only 11/23 (24 races), so numbers are not directly comparable"
+    },
+    "features_mode_a_no_going": {
+      "horses_compared": 344,
+      "horses_missing_in_training_rows": [
+        "2026112303030601#2"
+      ],
+      "total_cells": 20640,
+      "matched_cells": 18178,
+      "match_rate": 0.880717054263566,
+      "mismatches_by_feature": {
+        "weight_change": {
+          "shadow_value_train_nan": 0,
+          "shadow_nan_train_value": 301,
+          "value_diff": 0
+        },
+        "today_wet": {
+          "shadow_value_train_nan": 0,
+          "shadow_nan_train_value": 344,
+          "value_diff": 0
+        },
+        "sire_cond_win": {
+          "shadow_value_train_nan": 0,
+          "shadow_nan_train_value": 344,
+          "value_diff": 0
+        },
+        "sire_cond_top3": {
+          "shadow_value_train_nan": 0,
+          "shadow_nan_train_value": 344,
+          "value_diff": 0
+        },
+        "sire_cond_n": {
+          "shadow_value_train_nan": 0,
+          "shadow_nan_train_value": 0,
+          "value_diff": 344
+        },
+        "h_going_win": {
+          "shadow_value_train_nan": 0,
+          "shadow_nan_train_value": 271,
+          "value_diff": 0
+        },
+        "h_going_top3": {
+          "shadow_value_train_nan": 0,
+          "shadow_nan_train_value": 271,
+          "value_diff": 0
+        },
+        "carried": {
+          "shadow_value_train_nan": 58,
+          "shadow_nan_train_value": 0,
+          "value_diff": 0
+        },
+        "carried_delta": {
+          "shadow_value_train_nan": 24,
+          "shadow_nan_train_value": 0,
+          "value_diff": 0
+        },
+        "t_win_1y": {
+          "shadow_value_train_nan": 0,
+          "shadow_nan_train_value": 43,
+          "value_diff": 7
+        },
+        "t_top3_1y": {
+          "shadow_value_train_nan": 0,
+          "shadow_nan_train_value": 43,
+          "value_diff": 7
+        },
+        "t_starts_1y": {
+          "shadow_value_train_nan": 0,
+          "shadow_nan_train_value": 0,
+          "value_diff": 50
+        },
+        "j_win_1y": {
+          "shadow_value_train_nan": 0,
+          "shadow_nan_train_value": 0,
+          "value_diff": 2
+        },
+        "j_top3_1y": {
+          "shadow_value_train_nan": 0,
+          "shadow_nan_train_value": 0,
+          "value_diff": 2
+        },
+        "j_starts_1y": {
+          "shadow_value_train_nan": 0,
+          "shadow_nan_train_value": 0,
+          "value_diff": 2
+        },
+        "j_course_win_1y": {
+          "shadow_value_train_nan": 0,
+          "shadow_nan_train_value": 0,
+          "value_diff": 2
+        },
+        "jh_starts": {
+          "shadow_value_train_nan": 0,
+          "shadow_nan_train_value": 0,
+          "value_diff": 1
+        },
+        "jh_win_rate": {
+          "shadow_value_train_nan": 1,
+          "shadow_nan_train_value": 0,
+          "value_diff": 0
+        },
+        "jh_top3_rate": {
+          "shadow_value_train_nan": 1,
+          "shadow_nan_train_value": 0,
+          "value_diff": 0
+        }
+      }
+    },
+    "features_mode_b_going_given": {
+      "horses_compared": 344,
+      "horses_missing_in_training_rows": [
+        "2026112303030601#2"
+      ],
+      "total_cells": 20640,
+      "matched_cells": 20096,
+      "match_rate": 0.9736434108527132,
+      "mismatches_by_feature": {
+        "weight_change": {
+          "shadow_value_train_nan": 0,
+          "shadow_nan_train_value": 301,
+          "value_diff": 0
+        },
+        "carried": {
+          "shadow_value_train_nan": 58,
+          "shadow_nan_train_value": 0,
+          "value_diff": 0
+        },
+        "carried_delta": {
+          "shadow_value_train_nan": 24,
+          "shadow_nan_train_value": 0,
+          "value_diff": 0
+        },
+        "t_win_1y": {
+          "shadow_value_train_nan": 0,
+          "shadow_nan_train_value": 43,
+          "value_diff": 7
+        },
+        "t_top3_1y": {
+          "shadow_value_train_nan": 0,
+          "shadow_nan_train_value": 43,
+          "value_diff": 7
+        },
+        "t_starts_1y": {
+          "shadow_value_train_nan": 0,
+          "shadow_nan_train_value": 0,
+          "value_diff": 50
+        },
+        "j_win_1y": {
+          "shadow_value_train_nan": 0,
+          "shadow_nan_train_value": 0,
+          "value_diff": 2
+        },
+        "j_top3_1y": {
+          "shadow_value_train_nan": 0,
+          "shadow_nan_train_value": 0,
+          "value_diff": 2
+        },
+        "j_starts_1y": {
+          "shadow_value_train_nan": 0,
+          "shadow_nan_train_value": 0,
+          "value_diff": 2
+        },
+        "j_course_win_1y": {
+          "shadow_value_train_nan": 0,
+          "shadow_nan_train_value": 0,
+          "value_diff": 2
+        },
+        "jh_starts": {
+          "shadow_value_train_nan": 0,
+          "shadow_nan_train_value": 0,
+          "value_diff": 1
+        },
+        "jh_win_rate": {
+          "shadow_value_train_nan": 1,
+          "shadow_nan_train_value": 0,
+          "value_diff": 0
+        },
+        "jh_top3_rate": {
+          "shadow_value_train_nan": 1,
+          "shadow_nan_train_value": 0,
+          "value_diff": 0
+        }
+      },
+      "n_shadow_keys": 345,
+      "n_trainpath_keys": 344,
+      "only_in_shadow": [
+        [
+          "2026112303030601",
+          2
+        ]
+      ],
+      "only_in_trainpath": []
+    },
+    "attribution_mode_b": {
+      "weight_change_shadow_nan": 301,
+      "carried_shadow_value_train_nan_apprentice_mark": 82,
+      "carried_other": 0,
+      "trainer_lookup_match": 294,
+      "trainer_lookup_changed": 7,
+      "trainer_lookup_no_history": 43,
+      "jockey_context_match": 342,
+      "jockey_context_diff": 2
+    },
+    "ra_grade_byte_check": {
+      "agree": 24,
+      "disagree": 0,
+      "details": []
+    },
+    "shadow_metrics_mode_a": {
+      "missing_entries": 0,
+      "metrics": {
+        "races": 23,
+        "entries": 344,
+        "top1_win_rate": 0.17391304347826086,
+        "top1_top3_rate": 0.6086956521739131,
+        "top1_win_return_rate": 0.42608695652173917,
+        "logloss": 0.21472092920591074,
+        "brier": 0.05759273659761308
+      },
+      "prob_diff_vs_trainpath": {
+        "max_abs": 0.10967736398537281,
+        "mean_abs": 0.007476007663596496,
+        "n": 344
+      }
+    },
+    "shadow_metrics_mode_b": {
+      "missing_entries": 0,
+      "metrics": {
+        "races": 23,
+        "entries": 344,
+        "top1_win_rate": 0.21739130434782608,
+        "top1_top3_rate": 0.6956521739130435,
+        "top1_win_return_rate": 0.8391304347826086,
+        "logloss": 0.21596261149669557,
+        "brier": 0.05783499258474489
+      },
+      "prob_diff_vs_trainpath": {
+        "max_abs": 0.12394156810055973,
+        "mean_abs": 0.005777358926517901,
+        "n": 344
+      }
+    },
+    "shadow_meta_a": {
+      "tool": "shadow_issue.py (next-gen stage 4, isolated)",
+      "model": "D (60 features) x LambdaRank - stage-3 variant (d) specification, retrained on the rows below",
+      "manifest": "C:\\keiba-ai\\experiments\\weekend-load\\manifest-20261123.json",
+      "train_rows": 408508,
+      "train_window": "2018-01-01 .. 2026-11-21 (exclusive)",
+      "history_sources": "history archive + DATA CENTER (through 2026-11-23)",
+      "going_known": false,
+      "jump_races_skipped": 1,
+      "warnings": [],
+      "generated_at": "2026-11-26T20:28:26+09:00"
+    },
+    "shadow_meta_b": {
+      "tool": "shadow_issue.py (next-gen stage 4, isolated)",
+      "model": "D (60 features) x LambdaRank - stage-3 variant (d) specification, retrained on the rows below",
+      "manifest": "C:\\keiba-ai\\experiments\\weekend-load\\manifest-20261123.json",
+      "train_rows": 408508,
+      "train_window": "2018-01-01 .. 2026-11-21 (exclusive)",
+      "history_sources": "history archive + DATA CENTER (through 2026-11-23)",
+      "going_known": true,
+      "jump_races_skipped": 1,
+      "warnings": [],
+      "generated_at": "2026-11-26T20:29:40+09:00"
+    }
+  }
+}

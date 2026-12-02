@@ -1,0 +1,122 @@
+[     0.0s] loading pedigree + DC grade map ...
+[     0.4s] pedigree rows: 215986, DC races: 140469
+[     0.4s] loading archive races/entries 2014..2026-11-23 (flat only) ...
+[     0.8s] flat races: 42971, with unified class: 42971
+[    10.4s] entries loaded: 605689
+[    11.0s] entries with last-3F rank: 601619
+[    11.0s] race days: 1403
+[    11.0s] building features day by day ...
+[    11.0s] day 0/1403 rows=0
+[    13.0s] day 100/1403 rows=0
+[    15.5s] day 200/1403 rows=0
+[    10.5s] entries loaded: 605689
+[    11.0s] entries with last-3F rank: 601619
+[    11.0s] race days: 1403
+[    11.0s] building features day by day ...
+[    11.0s] day 0/1403 rows=0
+[    12.9s] day 100/1403 rows=0
+[    18.1s] day 300/1403 rows=0
+[    15.3s] day 200/1403 rows=0
+[    21.0s] day 400/1403 rows=0
+[    18.0s] day 300/1403 rows=0
+[    20.7s] day 400/1403 rows=0
+[    27.2s] day 500/1403 rows=27566
+[    26.9s] day 500/1403 rows=27566
+[    34.9s] day 600/1403 rows=69251
+[    34.9s] day 600/1403 rows=69251
+[    43.0s] day 700/1403 rows=111028
+[    43.0s] day 700/1403 rows=111028
+[    51.5s] day 800/1403 rows=154309
+[    51.6s] day 800/1403 rows=154309
+[    59.4s] day 900/1403 rows=196758
+[    60.7s] day 900/1403 rows=196758
+[    69.3s] day 1000/1403 rows=239114
+[    69.2s] day 1000/1403 rows=239114
+[    77.2s] day 1100/1403 rows=281980
+[    77.1s] day 1100/1403 rows=281980
+[    85.6s] day 1200/1403 rows=324160
+[    85.5s] day 1200/1403 rows=324160
+[    93.4s] day 1300/1403 rows=367137
+[    93.5s] day 1300/1403 rows=367137
+[   101.4s] day 1400/1403 rows=408825
+[   101.5s] feature rows total: 409500
+[   101.8s] train 276221, test 91597, cal_train 230318, cal_fit 45903, nov_train 408508, nov_test 992
+[   101.9s] A favorite: {"races": 6662, "entries": 91597, "top1_win_rate": 0.33803662563794656, "top1_top3_rate": 0.6570099069348544, "top1_win_return_rate": 0.7959171419993986, "logloss": null, "brier": null}
+[   101.9s] STAGE 0: reproduce (f) ...
+[   102.2s] day 1400/1403 rows=408825
+[   102.4s] feature rows total: 409500
+[   102.8s] train 276221, test 91597, cal_train 230318, cal_fit 45903, nov_train 408508, nov_test 992
+[   103.0s] A favorite: {"races": 6662, "entries": 91597, "top1_win_rate": 0.33803662563794656, "top1_top3_rate": 0.6570099069348544, "top1_win_return_rate": 0.7959171419993986, "logloss": null, "brier": null}
+[   103.0s] STAGE 0: reproduce (f) ...
+[   110.4s] WROTE results6.json (interim)
+[   110.4s] stage0 deltas: {"top1_win_rate": 0.0, "top1_top3_rate": 0.0, "top1_win_return_rate": 0.0, "logloss": 0.0, "brier": 0.0}, reproduced=True
+[   110.4s] STAGE 1: class completion ...
+[   111.6s] WROTE results6.json (interim)
+[   111.6s] stage0 deltas: {"top1_win_rate": 0.0, "top1_top3_rate": 0.0, "top1_win_return_rate": 0.0, "logloss": 0.0, "brier": 0.0}, reproduced=True
+[   111.6s] STAGE 1: class completion ...
+[   119.6s] stage 1a_primary: ll=0.21914 win=0.2844 top3=0.5923 adopted=True (logloss improved, no yearly worsening)
+[   120.9s] stage 1a_primary: ll=0.21914 win=0.2844 top3=0.5923 adopted=True (logloss improved, no yearly worsening)
+[   129.9s] stage 1b_collapsed: ll=0.21931 win=0.2908 top3=0.5953 adopted=False (logloss not improved overall)
+[   129.9s] WROTE results6.json (interim)
+[   129.9s] STAGE 2: performance index ...
+[   131.0s] stage 1b_collapsed: ll=0.21931 win=0.2908 top3=0.5953 adopted=False (logloss not improved overall)
+[   131.0s] WROTE results6.json (interim)
+[   131.0s] STAGE 2: performance index ...
+[   138.6s] stage2: ll=0.21743 win=0.2819 top3=0.5988 adopted=False (2024 worsening beyond 0.2pt (win -0.63pt, top3 +0.39pt))
+[   138.6s] WROTE results6.json (interim)
+[   138.6s] STAGE 3: opponent relations (snapshot) ...
+[   140.8s] stage2: ll=0.21743 win=0.2819 top3=0.5988 adopted=False (2024 worsening beyond 0.2pt (win -0.63pt, top3 +0.39pt))
+[   140.8s] WROTE results6.json (interim)
+[   140.8s] STAGE 3: opponent relations (snapshot) ...
+[   148.2s] stage3: ll=0.21762 win=0.2950 top3=0.6027 adopted=True (logloss improved, no yearly worsening)
+[   148.2s] WROTE results6.json (interim)
+[   148.2s] STAGE 4: within-race relative features ...
+[   149.6s] stage3: ll=0.21762 win=0.2950 top3=0.6027 adopted=True (logloss improved, no yearly worsening)
+[   149.6s] WROTE results6.json (interim)
+[   149.6s] STAGE 4: within-race relative features ...
+[   172.6s] stage4: ll=0.21808 win=0.2881 top3=0.6025 adopted=False (logloss not improved overall)
+[   172.6s] WROTE results6.json (interim)
+[   172.6s] STAGE 5: conditional features ...
+[   174.8s] stage4: ll=0.21808 win=0.2881 top3=0.6025 adopted=False (logloss not improved overall)
+[   174.8s] WROTE results6.json (interim)
+[   174.8s] STAGE 5: conditional features ...
+[   183.6s] stage5: ll=0.21764 win=0.2923 top3=0.6055 adopted=False (logloss not improved overall)
+[   183.6s] WROTE results6.json (interim)
+[   183.6s] STAGE 6: hyperparameter grid + seed ensemble ...
+[   186.2s] stage5: ll=0.21764 win=0.2923 top3=0.6055 adopted=False (logloss not improved overall)
+[   186.2s] WROTE results6.json (interim)
+[   186.2s] STAGE 6: hyperparameter grid + seed ensemble ...
+[   194.8s] grid leaves63_min50_lr0.05_r400: ll=0.21877 win=0.2924 pass=False
+[   196.5s] grid leaves63_min50_lr0.05_r400: ll=0.21877 win=0.2924 pass=False
+[   203.8s] grid leaves31_min100_lr0.05_r400: ll=0.21743 win=0.2953 pass=False
+[   206.5s] grid leaves31_min100_lr0.05_r400: ll=0.21743 win=0.2953 pass=False
+[   215.1s] grid leaves63_min100_lr0.05_r400: ll=0.21832 win=0.2951 pass=False
+[   217.4s] grid leaves63_min100_lr0.05_r400: ll=0.21832 win=0.2951 pass=False
+[   229.3s] grid leaves31_min50_lr0.03_r700: ll=0.21759 win=0.2915 pass=False
+[   233.4s] grid leaves31_min50_lr0.03_r700: ll=0.21759 win=0.2915 pass=False
+[   248.2s] grid leaves63_min50_lr0.03_r700: ll=0.21857 win=0.2921 pass=False
+[   252.0s] grid leaves63_min50_lr0.03_r700: ll=0.21857 win=0.2921 pass=False
+[   263.4s] grid leaves31_min100_lr0.03_r700: ll=0.21736 win=0.2953 pass=False
+[   268.0s] grid leaves31_min100_lr0.03_r700: ll=0.21736 win=0.2953 pass=False
+[   281.5s] grid leaves63_min100_lr0.03_r700: ll=0.21836 win=0.2914 pass=False
+[   281.5s] stage6 grid: no combo passed the adoption rule
+[   286.3s] grid leaves63_min100_lr0.03_r700: ll=0.21836 win=0.2914 pass=False
+[   286.3s] stage6 grid: no combo passed the adoption rule
+[   327.0s] stage6 seed-ensemble: ll=0.21732 adopted=False (2025 worsening beyond 0.2pt (win -0.60pt, top3 +0.33pt))
+[   327.0s] WROTE results6.json (interim)
+[   327.0s] STAGE 7: final comparison (rank / clf / avg / rank+place) ...
+[   331.7s] stage6 seed-ensemble: ll=0.21732 adopted=False (2025 worsening beyond 0.2pt (win -0.60pt, top3 +0.33pt))
+[   331.7s] WROTE results6.json (interim)
+[   331.7s] STAGE 7: final comparison (rank / clf / avg / rank+place) ...
+[   351.9s] stage7: rank ll=0.21762 clf ll=0.21924 avg ll=0.21794 -> winner=rank
+[   356.8s] stage7: rank ll=0.21762 clf ll=0.21924 avg ll=0.21794 -> winner=rank
+[   366.9s] calibration: uncal ll=0.21801 iso ll=0.21791 platt ll=0.21734
+[   373.2s] calibration: uncal ll=0.21801 iso ll=0.21791 platt ll=0.21734
+[   392.8s] NOV winner: {"races": 69, "entries": 992, "top1_win_rate": 0.2608695652173913, "top1_top3_rate": 0.6086956521739131, "top1_win_return_rate": 0.7652173913043477, "logloss": 0.21759133502226177, "brier": 0.05933426108191292}
+[   392.9s] learning-path dump: 344 rows for 2026-11-23
+[   392.9s] WROTE results6.json (interim)
+[   392.9s] DONE upto=7. final cols=70
+[   397.9s] NOV winner: {"races": 69, "entries": 992, "top1_win_rate": 0.2608695652173913, "top1_top3_rate": 0.6086956521739131, "top1_win_return_rate": 0.7652173913043477, "logloss": 0.21759133502226177, "brier": 0.05933426108191292}
+[   398.0s] learning-path dump: 344 rows for 2026-11-23
+[   398.0s] WROTE results6.json (interim)
+[   398.0s] DONE upto=7. final cols=70

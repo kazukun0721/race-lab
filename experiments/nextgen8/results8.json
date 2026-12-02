@@ -1,0 +1,511 @@
+{
+  "meta": {
+    "experiment": "phase8 A: B-period vs B; B: +damown on A winner",
+    "protocol": "lib7 headline (LambdaRank 400 rounds, threads=4, softmax probs), test 2024-2025 flat only",
+    "b_cols": [
+      "b_starts",
+      "b_win_rate",
+      "b_top3_rate",
+      "b_avg_pct",
+      "b_last3_pct",
+      "b_last5_pct",
+      "b_days_since",
+      "b_last_dist",
+      "j_win_1y",
+      "j_top3_1y",
+      "j_starts_1y",
+      "j_course_win_1y",
+      "t_win_1y",
+      "t_top3_1y",
+      "t_starts_1y",
+      "sire_win_sb",
+      "sire_top3_sb",
+      "sire_starts_sb",
+      "dam_win_sb",
+      "dam_top3_sb",
+      "dam_starts_sb",
+      "h_course_win",
+      "h_course_top3",
+      "h_going_win",
+      "h_going_top3",
+      "dist_change",
+      "layoff_flag",
+      "style_early_pct",
+      "front_count",
+      "gate",
+      "field_size",
+      "carried",
+      "carried_delta",
+      "weight_change",
+      "age",
+      "sex_code",
+      "nige_count",
+      "solo_front",
+      "front_ratio",
+      "closer_pace",
+      "last_l3_pct",
+      "l3_pct_last5",
+      "last_pos_gain",
+      "last_unlucky",
+      "today_wet",
+      "h_wet_win",
+      "h_wet_top3",
+      "h_switch_win",
+      "h_switch_top3",
+      "sire_cond_win",
+      "sire_cond_top3",
+      "sire_cond_n",
+      "jh_starts",
+      "jh_win_rate",
+      "jh_top3_rate",
+      "jh_won_before",
+      "back_win_jockey",
+      "cls6_today",
+      "cls6_last",
+      "cls6_delta",
+      "max_win_cls6",
+      "won_ge_today",
+      "cls_drop",
+      "cls_rise",
+      "opp_win_last",
+      "opp_top3_last",
+      "opp_mw_last",
+      "bby_n_last",
+      "bby_win_last",
+      "opp_win_mean3"
+    ],
+    "damown_cols": [
+      "damown_win_sb",
+      "damown_top3_sb",
+      "damown_starts_sb"
+    ],
+    "note": "2024-2025 are selection-used years (not fresh tests). Stage-6 'dam_*' cols are damsire-keyed (proven exactly); purpose B tests the missing dam_id-keyed family."
+  },
+  "favorite": {
+    "races": 6662,
+    "top1_win_rate": 0.33803662563794656,
+    "top1_top3_rate": 0.6570099069348544,
+    "top1_win_return_rate": 0.7959171419993986
+  },
+  "purposeA": {
+    "baseline_B": {
+      "total": {
+        "races": 6662,
+        "entries": 91597,
+        "top1_win_rate": 0.29405583908736116,
+        "top1_top3_rate": 0.6088261783248273,
+        "top1_win_return_rate": 0.7982437706394467,
+        "logloss": 0.21763588543693438,
+        "brier": 0.06034572222084746
+      },
+      "2024": {
+        "races": 3327,
+        "entries": 45437,
+        "top1_win_rate": 0.29516080553050794,
+        "top1_top3_rate": 0.6200781484821161,
+        "top1_win_return_rate": 0.7958821761346561,
+        "logloss": 0.21826556731152782,
+        "brier": 0.0606490123368228
+      },
+      "2025": {
+        "races": 3335,
+        "entries": 46160,
+        "top1_win_rate": 0.2929535232383808,
+        "top1_top3_rate": 0.5976011994002999,
+        "top1_win_return_rate": 0.8005997001499253,
+        "logloss": 0.2170160662138862,
+        "brier": 0.06004718251115134
+      }
+    },
+    "candidate_Bperiod": {
+      "total": {
+        "races": 6662,
+        "entries": 91597,
+        "top1_win_rate": 0.2978084659261483,
+        "top1_top3_rate": 0.6115280696487542,
+        "top1_win_return_rate": 0.8107175022515757,
+        "logloss": 0.2165730256094529,
+        "brier": 0.06011980281347569
+      },
+      "2024": {
+        "races": 3327,
+        "entries": 45437,
+        "top1_win_rate": 0.29786594529606253,
+        "top1_top3_rate": 0.6188758641418696,
+        "top1_win_return_rate": 0.8033964532611958,
+        "logloss": 0.21721207454056143,
+        "brier": 0.06043504925121236
+      },
+      "2025": {
+        "races": 3335,
+        "entries": 46160,
+        "top1_win_rate": 0.2977511244377811,
+        "top1_top3_rate": 0.6041979010494752,
+        "top1_win_return_rate": 0.8180209895052474,
+        "logloss": 0.21594398604526802,
+        "brier": 0.05980949405282921
+      }
+    },
+    "bootstrap_cand_minus_base": {
+      "total": {
+        "win_diff_pt": 0.37587060942659867,
+        "win_ci95": [
+          -0.2405433803662607,
+          1.020714500150105
+        ],
+        "top3_diff_pt": 0.2668417892524767,
+        "top3_ci95": [
+          -0.4052836985890207,
+          0.9606724707295069
+        ],
+        "ll_diff": -0.0010652421704885565,
+        "ll_ci95": [
+          -0.0013804080635481484,
+          -0.0007386023083195852
+        ],
+        "n_races": 6662
+      },
+      "2024": {
+        "win_diff_pt": 0.2523594830177337,
+        "win_ci95": [
+          -0.6913134956417155,
+          1.1421701232341486
+        ],
+        "top3_diff_pt": -0.12006311992786306,
+        "top3_ci95": [
+          -1.0820559062218238,
+          0.8716561466786898
+        ],
+        "ll_diff": -0.00105615954732095,
+        "ll_ci95": [
+          -0.0014849769546721055,
+          -0.0006073476800410533
+        ],
+        "n_races": 3327
+      },
+      "2025": {
+        "win_diff_pt": 0.4815142428785607,
+        "win_ci95": [
+          -0.38980509745127345,
+          1.319340329835078
+        ],
+        "top3_diff_pt": 0.6587556221889056,
+        "top3_ci95": [
+          -0.23988005997001016,
+          1.5892053973013411
+        ],
+        "ll_diff": -0.0010714822861215118,
+        "ll_ci95": [
+          -0.0015231418134878535,
+          -0.0006237430528697791
+        ],
+        "n_races": 3335
+      }
+    },
+    "paired_ll": {
+      "mean_d": 0.0010976170571639816,
+      "median_d": 0.0014007047785082466,
+      "n_pos": 3621,
+      "n_neg": 3041,
+      "sign_p": 1.2644294819493679e-12,
+      "wilcoxon_p": 8.77963719470754e-13,
+      "n_races": 6662
+    },
+    "adopted": true,
+    "judge_detail": {
+      "ll_total_diff": -0.0010628598274814716,
+      "ll_diff_by_year": {
+        "2024": -0.001053492770966391,
+        "2025": -0.001072080168618178
+      },
+      "win_top3_diff_pt_by_year": {
+        "2024": {
+          "win_pt": 0.2705139765554587,
+          "top3_pt": -0.12022843402464956
+        },
+        "2025": {
+          "win_pt": 0.4797601199400314,
+          "top3_pt": 0.6596701649175363
+        }
+      },
+      "bad_years": [
+        "2024"
+      ],
+      "max_worsening_pt": 0.12022843402464956,
+      "ll_improves_both_years": true,
+      "reason": "single-year worsening <= 0.2pt and ll improves in both years (tolerance clause)"
+    }
+  },
+  "purposeB": {
+    "base_config": "B-period",
+    "winner_block": {
+      "total": {
+        "races": 6662,
+        "entries": 91597,
+        "top1_win_rate": 0.2978084659261483,
+        "top1_top3_rate": 0.6115280696487542,
+        "top1_win_return_rate": 0.8107175022515757,
+        "logloss": 0.2165730256094529,
+        "brier": 0.06011980281347569
+      },
+      "2024": {
+        "races": 3327,
+        "entries": 45437,
+        "top1_win_rate": 0.29786594529606253,
+        "top1_top3_rate": 0.6188758641418696,
+        "top1_win_return_rate": 0.8033964532611958,
+        "logloss": 0.21721207454056143,
+        "brier": 0.06043504925121236
+      },
+      "2025": {
+        "races": 3335,
+        "entries": 46160,
+        "top1_win_rate": 0.2977511244377811,
+        "top1_top3_rate": 0.6041979010494752,
+        "top1_win_return_rate": 0.8180209895052474,
+        "logloss": 0.21594398604526802,
+        "brier": 0.05980949405282921
+      }
+    },
+    "candidate_block": {
+      "total": {
+        "races": 6662,
+        "entries": 91597,
+        "top1_win_rate": 0.2916541579105374,
+        "top1_top3_rate": 0.6091263884719303,
+        "top1_win_return_rate": 0.788652056439507,
+        "logloss": 0.21665988691425134,
+        "brier": 0.06014668496660021
+      },
+      "2024": {
+        "races": 3327,
+        "entries": 45437,
+        "top1_win_rate": 0.2936579501051999,
+        "top1_top3_rate": 0.6194770063119928,
+        "top1_win_return_rate": 0.7809437932070931,
+        "logloss": 0.21724578318943644,
+        "brier": 0.06044889485332067
+      },
+      "2025": {
+        "races": 3335,
+        "entries": 46160,
+        "top1_win_rate": 0.2896551724137931,
+        "top1_top3_rate": 0.5988005997001499,
+        "top1_win_return_rate": 0.7963418290854575,
+        "logloss": 0.21608316748063816,
+        "brier": 0.05984920856662367
+      }
+    },
+    "bootstrap_cand_minus_base": {
+      "total": {
+        "win_diff_pt": -0.6134644250975682,
+        "win_ci95": [
+          -1.1862053437406221,
+          -0.06004202942059278
+        ],
+        "top3_diff_pt": -0.23254277994596215,
+        "top3_ci95": [
+          -0.8405884118883211,
+          0.3902731912338697
+        ],
+        "ll_diff": 8.689805900173929e-05,
+        "ll_ci95": [
+          -0.00016461451098525662,
+          0.00033699318094940255
+        ],
+        "n_races": 6662
+      },
+      "2024": {
+        "win_diff_pt": -0.4115269011121131,
+        "win_ci95": [
+          -1.1722272317403082,
+          0.3907424105800973
+        ],
+        "top3_diff_pt": 0.04538623384430413,
+        "top3_ci95": [
+          -0.8415990381725247,
+          0.901713255184855
+        ],
+        "ll_diff": 3.653134863085839e-05,
+        "ll_ci95": [
+          -0.00031802888645539524,
+          0.00038679693111523365
+        ],
+        "n_races": 3327
+      },
+      "2025": {
+        "win_diff_pt": -0.8224437781109446,
+        "win_ci95": [
+          -1.6191904047976047,
+          0.0
+        ],
+        "top3_diff_pt": -0.555367316341829,
+        "top3_ci95": [
+          -1.4092953523238363,
+          0.3598200899550208
+        ],
+        "ll_diff": 0.00014507998746609777,
+        "ll_ci95": [
+          -0.0002224913470702576,
+          0.00048816825051367207
+        ],
+        "n_races": 3335
+      }
+    },
+    "paired_ll": {
+      "mean_d": -0.00011109451609472807,
+      "median_d": -0.00018117654089939983,
+      "n_pos": 3284,
+      "n_neg": 3378,
+      "sign_p": 0.25452975114237736,
+      "wilcoxon_p": 0.30770368869031206,
+      "n_races": 6662
+    },
+    "adopted": false,
+    "judge_detail": {
+      "ll_total_diff": 8.686130479843013e-05,
+      "ll_diff_by_year": {
+        "2024": 3.370864887500269e-05,
+        "2025": 0.00013918143537014482
+      },
+      "win_top3_diff_pt_by_year": {
+        "2024": {
+          "win_pt": -0.42079951908626234,
+          "top3_pt": 0.06011421701231923
+        },
+        "2025": {
+          "win_pt": -0.8095952023987996,
+          "top3_pt": -0.5397301349325367
+        }
+      },
+      "bad_years": [
+        "2024",
+        "2025"
+      ],
+      "max_worsening_pt": 0.8095952023987996,
+      "ll_improves_both_years": false,
+      "reason": "log-loss (total) does not improve"
+    },
+    "top25_importance": [
+      {
+        "col": "b_last5_pct",
+        "gain": 49624.96831655502
+      },
+      {
+        "col": "b_last3_pct",
+        "gain": 47981.63581824303
+      },
+      {
+        "col": "bby_n_last",
+        "gain": 32440.84945344925
+      },
+      {
+        "col": "j_top3_1y",
+        "gain": 21328.042670726776
+      },
+      {
+        "col": "b_top3_rate",
+        "gain": 14186.019723415375
+      },
+      {
+        "col": "b_avg_pct",
+        "gain": 12844.425804376602
+      },
+      {
+        "col": "j_win_1y",
+        "gain": 10891.226783037186
+      },
+      {
+        "col": "cls6_delta",
+        "gain": 7972.812566041946
+      },
+      {
+        "col": "t_top3_1y",
+        "gain": 6035.91219162941
+      },
+      {
+        "col": "b_days_since",
+        "gain": 5904.994227647781
+      },
+      {
+        "col": "last_l3_pct",
+        "gain": 5245.361357688904
+      },
+      {
+        "col": "j_course_win_1y",
+        "gain": 5002.470019340515
+      },
+      {
+        "col": "opp_win_mean3",
+        "gain": 4726.822446107864
+      },
+      {
+        "col": "style_early_pct",
+        "gain": 4689.402678966522
+      },
+      {
+        "col": "b_starts",
+        "gain": 4585.999618291855
+      },
+      {
+        "col": "damown_top3_sb",
+        "gain": 4305.0508580207825
+      },
+      {
+        "col": "last_pos_gain",
+        "gain": 3893.7600710392
+      },
+      {
+        "col": "sire_top3_sb",
+        "gain": 3658.8684451580048
+      },
+      {
+        "col": "t_win_1y",
+        "gain": 3590.1837928295135
+      },
+      {
+        "col": "age",
+        "gain": 3248.0685617923737
+      },
+      {
+        "col": "l3_pct_last5",
+        "gain": 3132.1572852134705
+      },
+      {
+        "col": "opp_top3_last",
+        "gain": 2795.2005150318146
+      },
+      {
+        "col": "cls6_today",
+        "gain": 2569.7830765247345
+      },
+      {
+        "col": "dist_change",
+        "gain": 2511.4741730690002
+      },
+      {
+        "col": "won_ge_today",
+        "gain": 2286.841475248337
+      }
+    ],
+    "damown_importance": [
+      {
+        "col": "damown_top3_sb",
+        "gain": 4305.0508580207825,
+        "rank": 16
+      },
+      {
+        "col": "damown_win_sb",
+        "gain": 1321.183112859726,
+        "rank": 33
+      },
+      {
+        "col": "damown_starts_sb",
+        "gain": 717.8184385299683,
+        "rank": 50
+      }
+    ]
+  },
+  "final_candidate": "B-period",
+  "elapsed_sec": 53.50782370567322
+}

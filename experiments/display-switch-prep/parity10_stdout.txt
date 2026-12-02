@@ -1,0 +1,2 @@
+frozen=318 issued=318 missing=0 extra=0 diffs>0=10 max_abs_diff=5.551e-17
+PARITY_FAIL

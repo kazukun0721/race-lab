@@ -1,0 +1,8 @@
+Test-Path : Access is denied
+発生場所 C:\keiba-ai\experiments\phase39-perf\run.ps1:11 文字:7
++ if (!(Test-Path $credFile)) { throw 'Phase 28 credentials file not fo ...
++       ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\Develo...redentials.json:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 

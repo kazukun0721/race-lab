@@ -1,0 +1,494 @@
+"use client";
+
+import { useCallback, useEffect, useMemo, useState } from "react";
+import "./history.css";
+
+type Race = {
+  race_id: string;
+  race_date: string;
+  venue: string;
+  race_number: number;
+  race_name: string;
+  surface: string;
+  distance_m: number;
+  going: string;
+  declared_horses: number;
+};
+
+type Entry = {
+  horse_number: number;
+  horse_name: string;
+  finish_position: number | null;
+  jockey: string | null;
+  trainer: string | null;
+  win_odds: number | null;
+  horse_id: string | null;
+};
+
+type HorseHistory = {
+  race_id: string;
+  race_date: string;
+  venue: string;
+  race_name: string;
+  horse_number: number;
+  finish_position: number | null;
+  win_odds: number | null;
+};
+
+type HorseDetail = {
+  horse_id: string;
+  horse_name: string;
+  starts: number;
+  wins: number;
+  top3: number;
+  history: HorseHistory[];
+};
+
+type Stats = {
+  races: number;
+  entries: number;
+  linked_entries: number;
+  identified_horses: number;
+  link_rate: number;
+};
+
+const venueOrder = [
+  "札幌", "函館", "福島", "新潟", "東京",
+  "中山", "中京", "京都", "阪神", "小倉"
+];
+
+const pageSize = 200;
+
+async function api<T>(path: string): Promise<T> {
+  const response = await fetch(path, { cache: "no-store" });
+  const data = await response.json();
+
+  if (!response.ok) {
+    throw new Error(data.error || data.detail || `APIエラー ${response.status}`);
+  }
+
+  return data as T;
+}
+
+function fmt(n: number) {
+  return n.toLocaleString("ja-JP");
+}
+
+function gate(number: number) {
+  if (number <= 2) return 1;
+  if (number <= 4) return 2;
+  if (number <= 6) return 3;
+  if (number <= 8) return 4;
+  if (number <= 10) return 5;
+  if (number <= 12) return 6;
+  if (number <= 14) return 7;
+  return 8;
+}
+
+export default function HistoryPage() {
+  const [year, setYear] = useState("2026");
+  const [offset, setOffset] = useState(0);
+  const [races, setRaces] = useState<Race[]>([]);
+  const [date, setDate] = useState("");
+  const [venue, setVenue] = useState("");
+  const [raceId, setRaceId] = useState("");
+  const [entries, setEntries] = useState<Entry[]>([]);
+  const [horse, setHorse] = useState<HorseDetail | null>(null);
+  const [stats, setStats] = useState<Stats | null>(null);
+  const [loading, setLoading] = useState(false);
+  const [detailLoading, setDetailLoading] = useState(false);
+  const [error, setError] = useState("");
+
+  const load = useCallback(async (selectedYear: string, nextOffset: number) => {
+    setLoading(true);
+    setError("");
+    setHorse(null);
+    setEntries([]);
+    setRaceId("");
+
+    try {
+      const result = await api<{ items: Race[] }>(
+        `/api/history/races?year=${selectedYear}&limit=${pageSize}&offset=${nextOffset}`
+      );
+
+      setRaces(result.items);
+      setOffset(nextOffset);
+      setDate("");
+      setVenue("");
+    } catch (e) {
+      setError(e instanceof Error ? e.message : "レースを取得できません");
+      setRaces([]);
+    } finally {
+      setLoading(false);
+    }
+  }, []);
+
+  useEffect(() => {
+    void load("2026", 0);
+    void api<Stats>("/api/history/stats")
+      .then(setStats)
+      .catch(() => {});
+  }, [load]);
+
+  const dates = useMemo(
+    () => [...new Set(races.map(r => r.race_date))].sort().reverse(),
+    [races]
+  );
+
+  const selectedDate = dates.includes(date) ? date : (dates[0] || "");
+
+  const venues = useMemo(
+    () => [...new Set(
+      races.filter(r => r.race_date === selectedDate).map(r => r.venue)
+    )].sort(
+      (a, b) => venueOrder.indexOf(a) - venueOrder.indexOf(b)
+    ),
+    [races, selectedDate]
+  );
+
+  const selectedVenue = venues.includes(venue) ? venue : (venues[0] || "");
+
+  const availableRaces = useMemo(
+    () => races
+      .filter(r => r.race_date === selectedDate && r.venue === selectedVenue)
+      .sort((a, b) => a.race_number - b.race_number),
+    [races, selectedDate, selectedVenue]
+  );
+
+  const selectedRace = availableRaces.find(r => r.race_id === raceId)
+    || availableRaces[0]
+    || null;
+
+  useEffect(() => {
+    if (!selectedRace) {
+      setEntries([]);
+      return;
+    }
+
+    let cancelled = false;
+    setDetailLoading(true);
+    setHorse(null);
+    setEntries([]);
+
+    void api<{ entries: Entry[] }>(
+      `/api/history/races/${selectedRace.race_id}`
+    ).then(data => {
+      if (!cancelled) setEntries(data.entries);
+    }).catch(e => {
+      if (!cancelled) setError(e instanceof Error ? e.message : "出走馬の取得に失敗");
+    }).finally(() => {
+      if (!cancelled) setDetailLoading(false);
+    });
+
+    return () => { cancelled = true; };
+  }, [selectedRace?.race_id]);
+
+  async function openHorse(id: string) {
+    setDetailLoading(true);
+    setError("");
+
+    try {
+      const result = await api<HorseDetail>(`/api/history/horses/${id}`);
+      setHorse(result);
+    } catch (e) {
+      setError(e instanceof Error ? e.message : "馬の成績を取得できません");
+    } finally {
+      setDetailLoading(false);
+    }
+  }
+
+  return (
+    <main className="rh-root">
+      <header className="rh-topbar">
+        <span>WORKSPACE　 /　 RACE ARCHIVE</span>
+        <span>JRA HISTORICAL DATABASE</span>
+      </header>
+
+      <div className="rh-content">
+        <div className="rh-eyebrow">● RACE INTELLIGENCE / ARCHIVE</div>
+
+        <div className="rh-hero">
+          <div>
+            <h1>Race Archive<span>.</span></h1>
+            <p>中央競馬の過去レース・出走履歴を検索するデータワークスペース。</p>
+          </div>
+          <div className="rh-hero-mark">R<span>.</span></div>
+        </div>
+
+        {stats && (
+          <div className="rh-stats">
+            {[
+              ["TOTAL RACES", fmt(stats.races), "登録レース"],
+              ["HORSE ENTRIES", fmt(stats.entries), "出走履歴"],
+              ["IDENTIFIED HORSES", fmt(stats.identified_horses), "個体識別済み"],
+              ["ID COVERAGE", `${stats.link_rate}%`, "出走履歴の紐付け率"],
+            ].map(([label, value, sub]) => (
+              <div className="rh-stat" key={label}>
+                <div className="rh-stat-label">{label}</div>
+                <strong>{value}</strong>
+                <small>{sub}</small>
+              </div>
+            ))}
+          </div>
+        )}
+
+        <div className="rh-section-heading">
+          <h2><span>01</span> 開催条件を選択</h2>
+          <small>RACE SELECTOR</small>
+        </div>
+
+        <section className="rh-panel rh-filter">
+          <div className="rh-filter-top">
+            <label>
+              <span>対象年</span>
+              <select
+                value={year}
+                onChange={e => {
+                  const next = e.target.value;
+                  setYear(next);
+                  void load(next, 0);
+                }}
+              >
+                {Array.from({ length: 41 }, (_, i) => 2026 - i).map(y => (
+                  <option value={y} key={y}>{y}年</option>
+                ))}
+              </select>
+            </label>
+
+            <label>
+              <span>開催日</span>
+              <select
+                value={selectedDate}
+                onChange={e => {
+                  setDate(e.target.value);
+                  setVenue("");
+                  setRaceId("");
+                }}
+                disabled={!dates.length}
+              >
+                {dates.map(d => <option value={d} key={d}>{d}</option>)}
+              </select>
+            </label>
+
+            <div className="rh-page-controls">
+              <span>データ範囲</span>
+              <div>
+                <button
+                  disabled={loading || offset === 0}
+                  onClick={() => void load(year, Math.max(0, offset - pageSize))}
+                >
+                  ← 新しい開催
+                </button>
+                <button
+                  disabled={loading || races.length < pageSize}
+                  onClick={() => void load(year, offset + pageSize)}
+                >
+                  古い開催 →
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div className="rh-filter-label">競馬場</div>
+          <div className="rh-venues">
+            {venues.map(v => (
+              <button
+                key={v}
+                className={selectedVenue === v ? "selected" : ""}
+                onClick={() => {
+                  setVenue(v);
+                  setRaceId("");
+                }}
+              >
+                {v}
+              </button>
+            ))}
+          </div>
+        </section>
+
+        <div className="rh-section-heading">
+          <h2><span>02</span> レース選択</h2>
+          <small>{selectedDate || "NO DATE"}</small>
+        </div>
+
+        <section className="rh-panel rh-race-panel">
+          <div className="rh-race-buttons">
+            {Array.from({ length: 12 }, (_, i) => i + 1).map(n => {
+              const r = availableRaces.find(x => x.race_number === n);
+
+              return (
+                <button
+                  key={n}
+                  disabled={!r}
+                  className={selectedRace?.race_id === r?.race_id ? "selected" : ""}
+                  onClick={() => {
+                    if (r) {
+                      setRaceId(r.race_id);
+                      setHorse(null);
+                    }
+                  }}
+                >
+                  {n}R
+                </button>
+              );
+            })}
+          </div>
+        </section>
+
+        {error && <div className="rh-error" role="alert">{error}</div>}
+        {loading && <p className="rh-muted">レースデータを読み込み中...</p>}
+
+        {!loading && !races.length && !error && (
+          <div className="rh-panel rh-empty">この範囲のレースはありません。</div>
+        )}
+
+        {selectedRace && (
+          <>
+            <div className="rh-section-heading">
+              <h2><span>03</span> レース結果・出走馬</h2>
+              <small>RACE RESULTS</small>
+            </div>
+
+            <section className="rh-panel">
+              <div className="rh-race-summary">
+                <div>
+                  <div className="rh-eyebrow">
+                    {selectedRace.race_date} / {selectedRace.venue} {selectedRace.race_number}R
+                  </div>
+                  <h3>{selectedRace.race_name || "一般競走"}</h3>
+                  <p>
+                    {selectedRace.surface} {selectedRace.distance_m}m
+                    <span> / </span> 馬場 {selectedRace.going}
+                    <span> / </span> {selectedRace.declared_horses}頭
+                  </p>
+                </div>
+                <span className="rh-result-tag">RESULT</span>
+              </div>
+
+              <div className="rh-table-wrap">
+                <table className="rh-table">
+                  <thead>
+                    <tr>
+                      <th>着順</th>
+                      <th>馬番</th>
+                      <th>馬名</th>
+                      <th>騎手</th>
+                      <th>調教師</th>
+                      <th>単勝</th>
+                      <th>過去成績</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {entries.map(e => (
+                      <tr key={e.horse_number}>
+                        <td className="rh-finish">{e.finish_position ?? "－"}</td>
+                        <td>
+                          <span className={`rh-gate rh-gate-${gate(e.horse_number)}`}>
+                            {e.horse_number}
+                          </span>
+                        </td>
+                        <td className="rh-horse-name">
+                          {e.horse_id ? (
+                            <button onClick={() => void openHorse(e.horse_id!)}>
+                              {e.horse_name}
+                            </button>
+                          ) : e.horse_name}
+                        </td>
+                        <td>{e.jockey || "－"}</td>
+                        <td>{e.trainer || "－"}</td>
+                        <td>{e.win_odds ?? "－"}</td>
+                        <td>
+                          {e.horse_id
+                            ? <button className="rh-history-link" onClick={() => void openHorse(e.horse_id!)}>
+                                詳細 ↗
+                              </button>
+                            : <span className="rh-muted">未連携</span>}
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+
+              {detailLoading && !horse && (
+                <p className="rh-loading">詳細データを読み込み中...</p>
+              )}
+            </section>
+          </>
+        )}
+
+        {horse && (
+          <>
+            <div className="rh-section-heading">
+              <h2><span>04</span> 馬の個体別成績</h2>
+              <small>HORSE PERFORMANCE</small>
+            </div>
+
+            <section className="rh-panel">
+              <div className="rh-horse-heading">
+                <div>
+                  <div className="rh-eyebrow">HORSE PROFILE / VERIFIED ID</div>
+                  <h3>{horse.horse_name}</h3>
+                  <p>血統登録番号：{horse.horse_id}</p>
+                </div>
+                <button onClick={() => setHorse(null)}>閉じる ×</button>
+              </div>
+
+              <div className="rh-horse-stats">
+                <div><strong>{horse.starts}</strong><span>紐付け済み出走数</span></div>
+                <div><strong>{horse.wins}</strong><span>1着回数</span></div>
+                <div><strong>{horse.top3}</strong><span>3着以内</span></div>
+                <div>
+                  <strong>
+                    {horse.starts
+                      ? (horse.wins / horse.starts * 100).toFixed(1)
+                      : "0.0"}%
+                  </strong>
+                  <span>確認済み履歴の勝率</span>
+                </div>
+              </div>
+
+              <div className="rh-table-wrap">
+                <table className="rh-table">
+                  <thead>
+                    <tr>
+                      <th>開催日</th>
+                      <th>競馬場</th>
+                      <th>レース</th>
+                      <th>馬番</th>
+                      <th>着順</th>
+                      <th>単勝</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {horse.history.map(h => (
+                      <tr key={`${h.race_id}-${h.horse_number}`}>
+                        <td>{h.race_date}</td>
+                        <td>{h.venue}</td>
+                        <td>{h.race_name || "一般競走"}</td>
+                        <td>{h.horse_number}</td>
+                        <td>{h.finish_position ?? "－"}</td>
+                        <td>{h.win_odds ?? "－"}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+
+              <p className="rh-note">
+                ※血統登録番号と紐付いた履歴のみ集計しています。
+                未連携の過去出走は含まれません。
+              </p>
+            </section>
+          </>
+        )}
+
+        <footer className="rh-footer">
+          RACE LAB / HISTORICAL INTELLIGENCE DATABASE
+        </footer>
+      </div>
+    </main>
+  );
+}
+
+

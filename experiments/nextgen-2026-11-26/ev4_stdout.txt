@@ -1,0 +1,33 @@
+[     0.0s] loading pedigree + DC grade map ...
+[     0.4s] pedigree rows: 215986, DC races: 140469
+[     0.4s] loading archive races/entries 2014..2026-11-23 (flat only) ...
+[     0.6s] flat races 2014..2026-11-23: 42971
+[     8.9s] entries loaded: 605689
+[     9.5s] entries with last-3F rank: 601619
+[     9.5s] race days: 1403
+[     9.5s] building features day by day ...
+[     9.5s] day 0/1403 rows=0
+[     9.9s] day 100/1403 rows=0
+[    10.2s] day 200/1403 rows=0
+[    10.7s] day 300/1403 rows=0
+[    11.1s] day 400/1403 rows=0
+[    14.1s] day 500/1403 rows=27566
+[    18.3s] day 600/1403 rows=69251
+[    22.9s] day 700/1403 rows=111028
+[    27.5s] day 800/1403 rows=154309
+[    31.5s] day 900/1403 rows=196758
+[    36.0s] day 1000/1403 rows=239114
+[    40.5s] day 1100/1403 rows=281980
+[    44.2s] day 1200/1403 rows=324160
+[    48.9s] day 1300/1403 rows=367137
+[    53.1s] day 1400/1403 rows=408825
+[    53.1s] feature rows total: 409500
+[    53.5s] train_full 276221, test 91597, train_cal 230318, cal 45903, nov_train 408508, nov_test 992 (nov races 69)
+[    53.5s] STAGE4 EV retest: training (d) D x LambdaRank and (e) D x place ...
+[    63.8s] S4 (d) headline: {"races": 6662, "entries": 91597, "top1_win_rate": 0.2779945962173521, "top1_top3_rate": 0.5845091564094866, "top1_win_return_rate": 0.7869258480936652, "logloss": 0.2199441902303862, "brier": 0.060842427379354434}
+[    70.4s] S4 (e) headline: {"races": 6662, "entries": 91597, "top1_win_rate": 0.2752927048934254, "top1_top3_rate": 0.5888622035424798, "top1_win_return_rate": 0.7732062443710596, "place_logloss": 0.44218868606675926, "place_brier": 0.14275100948031436}
+[    70.8s] S4 EV (d): {"1.0": {"all": {"bets": 51973, "return_rate": 0.67258576568603, "entry_coverage": 0.5674094129720406, "races_with_bet": 6658, "race_coverage": 0.9993995797057941}, "2024": {"bets": 25961, "return_rate": 0.6546165401949076, "entry_coverage": 0.571362545942734, "races_with_bet": 3325, "race_coverage": 0.9993988578298768}, "2025": {"bets": 26012, "return_rate": 0.6905197601107195, "entry_coverage": 0.5635181975736568, "races_with_bet": 3333, "race_coverage": 0.999400299850075}}, "1.1": {"all": {"bets": 47845, "return_rate": 0.6647340369944624, "entry_coverage": 0.5223424347958995, "races_with_bet": 6652, "race_coverage": 0.9984989492644851}, "2024": {"bets": 23945, "return_rate": 0.6543537272917104, "entry_coverage": 0.5269934194599115, "races_with_bet": 3322, "race_coverage": 0.998497144574692}, "2025": {"bets": 23900, "return_rate": 0.6751338912133898, "entry_coverage": 0.5177642980935875, "races_with_bet": 3330, "race_coverage": 0.9985007496251874}}, "1.2": {"all": {"bets": 44068, "return_rate": 0.6732822002359998, "entry_coverage": 0.48110745985130515, "races_with_bet": 6648, "race_coverage": 0.9978985289702792}, "2024": {"bets": 22106, "return_rate": 0.6584230525649143, "entry_coverage": 0.48651979664150363, "races_with_bet": 3319, "race_coverage": 0.997595431319507}, "2025": {"bets": 21962, "return_rate": 0.6882387760677539, "entry_coverage": 0.47577989601386483, "races_with_bet": 3329, "race_coverage": 0.9982008995502248}}, "1.3": {"all": {"bets": 40623, "return_rate": 0.6637372916820529, "entry_coverage": 0.4434970577639006, "races_with_bet": 6631, "race_coverage": 0.995346742719904}, "2024": {"bets": 20434, "return_rate": 0.6582754233140841, "entry_coverage": 0.4497215925347184, "races_with_bet": 3313, "race_coverage": 0.9957920048091373}, "2025": {"bets": 20189, "return_rate": 0.6692654415770962, "entry_coverage": 0.43737001733102254, "races_with_bet": 3318, "race_coverage": 0.9949025487256372}}, "1.5": {"all": {"bets": 34657, "return_rate": 0.6569351069048105, "entry_coverage": 0.37836392021572757, "races_with_bet": 6584, "race_coverage": 0.9882918042629841}, "2024": {"bets": 17532, "return_rate": 0.6501311886835499, "entry_coverage": 0.38585293923454456, "races_with_bet": 3294, "race_coverage": 0.9900811541929666}, "2025": {"bets": 17125, "return_rate": 0.6639007299270072, "entry_coverage": 0.37099220103986136, "races_with_bet": 3290, "race_coverage": 0.9865067466266867}}}
+[    70.8s] S4 place-key check over 8000 entries: hits=[]
+[    70.8s] S4 reproduction: {"stage3_d": {"top1_win_rate": 0.2779945962173521, "top1_top3_rate": 0.5845091564094866, "top1_win_return_rate": 0.7869258480936652, "logloss": 0.2199441902303862}, "stage4_d": {"top1_win_rate": 0.2779945962173521, "top1_top3_rate": 0.5845091564094866, "top1_win_return_rate": 0.7869258480936652, "logloss": 0.2199441902303862}, "stage3_e_place_logloss": 0.44218868606675926, "stage4_e_place_logloss": 0.44218868606675926}
+[    70.9s] WROTE results4.json (ev_retest)
+EV4 DONE

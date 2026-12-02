@@ -1,0 +1,6 @@
+R1_iii_lgbm_d {"prob_corr_entries": 0.7222335744657953, "winner_logprob_corr": 0.6929000453490094, "disagreement": {"n": 9968, "cand_win": 1543, "B_win": 2386, "cand_top3": 4069, "B_top3": 5433}}
+R1_iii_lgbm_d oracle best 2.107343384770307 at w_B= 0.9
+R2_diff_lgbm_copeland {"prob_corr_entries": 0.9364744676473462, "winner_logprob_corr": 0.9294348367607024, "disagreement": {"n": 4524, "cand_win": 806, "B_win": 1076, "cand_top3": 2194, "B_top3": 2350}}
+R2_diff_lgbm_copeland oracle best 2.10982808710866 at w_B= 1.0
+three-way oracle ((0.9, 0.09999999999999998, 0.0), 2.107343384770307)
+DONE gates34

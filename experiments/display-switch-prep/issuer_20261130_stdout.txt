@@ -1,0 +1,44 @@
+[     0.0s] loading pedigree + DC grade map ...
+[     0.3s] pedigree rows: 215986, DC races: 140469
+[     0.3s] loading archive races/entries 2014..2026-11-23 (flat only) ...
+[     0.6s] flat races 2014..2026-11-23: 42971
+[     8.0s] entries loaded: 605689
+[     8.5s] entries with last-3F rank: 601619
+[     8.5s] race days: 1403
+[     8.5s] issue_production_s6: manifest=C:\keiba-ai\experiments\weekend-load\manifest-jv-20261130.json races=12 dates=['2026-11-30'] train_before=2026-11-29 going_map=0 races
+[     8.5s] building features day by day ...
+[     8.5s] day 0/1403 rows=0
+[     9.7s] day 100/1403 rows=0
+[    11.3s] day 200/1403 rows=0
+[    13.3s] day 300/1403 rows=0
+[    15.2s] day 400/1403 rows=0
+[    19.5s] day 500/1403 rows=27566
+[    24.7s] day 600/1403 rows=69251
+[    30.0s] day 700/1403 rows=111028
+[    35.7s] day 800/1403 rows=154309
+[    40.9s] day 900/1403 rows=196758
+[    46.6s] day 1000/1403 rows=239114
+[    51.9s] day 1100/1403 rows=281980
+[    57.7s] day 1200/1403 rows=324160
+[    62.9s] day 1300/1403 rows=367137
+[    68.0s] day 1400/1403 rows=408825
+[    68.1s] feature rows total: 409500
+[    68.1s] DE load error for 20261130: ValueError('RA: bad framing at 0')
+[    68.1s] target rows: 170 (jump races skipped: 1)
+[    68.1s] final config: kind=rank cols=70 rounds=400 seeds=[42]
+model_version=lightgbm-s6-lambdarank-sha256:ea06d1d400abf34a7dc496477005316242c6b73cd54b04cd3f4ea4402f5ad471
+2026113005050901 entries=16 top=#8 p=0.459
+2026113005050902 entries=16 top=#16 p=0.191
+2026113005050903 entries=16 top=#8 p=0.350
+2026113005050904 jump race: skipped (config B has no jump model)
+2026113005050905 entries=17 top=#9 p=0.083
+2026113005050906 entries=11 top=#6 p=0.121
+2026113005050907 entries=16 top=#8 p=0.115
+2026113005050908 entries=16 top=#16 p=0.237
+2026113005050909 entries=13 top=#11 p=0.184
+2026113005050910 entries=15 top=#1 p=0.159
+2026113005050911 entries=16 top=#3 p=0.096
+2026113005050912 entries=18 top=#2 p=0.195
+races=11 predictions=170 -> C:\keiba-ai\experiments\display-switch-prep\preds-s6-20261130.sql
+parity json -> C:\keiba-ai\experiments\display-switch-prep\parity-s6-20261130.json
+ISSUE_S6 DONE

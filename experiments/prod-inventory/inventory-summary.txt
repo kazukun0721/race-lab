@@ -1,0 +1,562 @@
+=== TABLES & COLUMNS ===
+[ai_predictions] id:uuid, race_id:uuid, horse_number:integer, prediction_mode:text, win_probability:numeric, odds_at_prediction:numeric, expected_return:numeric, recommendation:text, reason:text, model_version:text, created_at:timestamp with time zone
+[bet_ai_advice] id:uuid, prediction_id:uuid, user_id:uuid, advice_type:text, advice_text:text, model_version:text, created_at:timestamp with time zone
+[data_source_permissions] source_name:text, can_store:boolean, can_train_ai:boolean, can_display_private:boolean, can_redistribute:boolean, permission_status:text, notes:text, updated_at:timestamp with time zone
+[horse_ai_features] id:uuid, race_id:uuid, horse_number:integer, track_condition:text, horse_age:integer, carried_weight:numeric, horse_weight:numeric, previous_finish:integer, previous_time:numeric, previous_last3f:numeric, jockey_win_rate:numeric, created_at:timestamp with time zone
+[horse_entries] id:uuid, race_id:uuid, horse_number:integer, bracket_number:integer, horse_name:text, jockey_name:text, horse_age:integer, horse_sex:text, carried_weight:numeric, horse_weight:integer, horse_weight_change:integer, odds:numeric, popularity:integer, created_at:timestamp with time zone, entry_status:text, previous_jockey_name:text, updated_at:timestamp with time zone, horse_id:text
+[horse_odds] id:uuid, race_id:uuid, bet_type:text, selection:text, odds:numeric, fetched_at:timestamp with time zone, source_name:text, created_at:timestamp with time zone, odds_max:numeric, odds_status:text, source_permission:text
+[horse_races] id:uuid, race_date:date, venue:text, race_number:integer, race_name:text, distance:integer, surface:text, track_condition:text, weather:text, starts_at:timestamp with time zone, closes_at:timestamp with time zone, created_at:timestamp with time zone, is_test:boolean, data_source:text, fetched_at:timestamp with time zone, jv_race_key:text
+[predictions] id:uuid, user_id:uuid, sport:text, race_date:date, venue:text, race_number:integer, bet_type:text, selection:text, odds:numeric, stake:integer, created_at:timestamp with time zone, is_hit:boolean, payout:integer, settled_at:timestamp with time zone, race_id:uuid, referenced_ai_prediction_id:uuid, referenced_ai_model_version:text, referenced_ai_win_probability:numeric, referenced_ai_expected_return:numeric, referenced_ai_created_at:timestamp with time zone
+[race_payouts] id:uuid, sport:text, race_date:date, venue:text, race_number:integer, bet_type:text, selection:text, payout_per_100:integer, created_at:timestamp with time zone
+[race_results] id:uuid, sport:text, race_date:date, venue:text, race_number:integer, result_order:text, created_at:timestamp with time zone, payouts_confirmed:boolean
+[race_schedule] id:uuid, sport:text, race_date:date, venue:text, race_number:integer, closes_at:timestamp with time zone, created_at:timestamp with time zone
+
+=== RLS ENABLED ===
+ai_predictions: rls=True
+bet_ai_advice: rls=True
+data_source_permissions: rls=True
+horse_ai_features: rls=True
+horse_entries: rls=True
+horse_odds: rls=True
+horse_races: rls=True
+predictions: rls=True
+race_payouts: rls=True
+race_results: rls=True
+race_schedule: rls=True
+
+=== POLICIES ===
+[ai_predictions] Read synthetic AI predictions cmd=SELECT roles=['authenticated']
+    using: (EXISTS ( SELECT 1
+   FROM horse_races r
+  WHERE ((r.id = ai_predictions.race_id) AND (r.is_test = true) AND (r.data_source = 'synthetic'::text))))
+    check: None
+[bet_ai_advice] Insert own bet advice cmd=INSERT roles=['authenticated']
+    using: None
+    check: ((auth.uid() = user_id) AND (EXISTS ( SELECT 1
+   FROM predictions p
+  WHERE ((p.id = bet_ai_advice.prediction_id) AND (p.user_id = auth.uid())))))
+[bet_ai_advice] Read own bet advice cmd=SELECT roles=['authenticated']
+    using: (auth.uid() = user_id)
+    check: None
+[horse_entries] Read authenticated entries cmd=SELECT roles=['authenticated']
+    using: true
+    check: None
+[horse_entries] Read synthetic entries cmd=SELECT roles=['authenticated']
+    using: (EXISTS ( SELECT 1
+   FROM horse_races r
+  WHERE ((r.id = horse_entries.race_id) AND (r.is_test = true) AND (r.data_source = 'synthetic'::text))))
+    check: None
+[horse_odds] Read authenticated odds cmd=SELECT roles=['authenticated']
+    using: true
+    check: None
+[horse_odds] Read synthetic odds cmd=SELECT roles=['authenticated']
+    using: (EXISTS ( SELECT 1
+   FROM horse_races r
+  WHERE ((r.id = horse_odds.race_id) AND (r.is_test = true) AND (r.data_source = 'synthetic'::text))))
+    check: None
+[horse_races] Read authenticated races cmd=SELECT roles=['authenticated']
+    using: true
+    check: None
+[horse_races] Read synthetic races cmd=SELECT roles=['authenticated']
+    using: ((is_test = true) AND (data_source = 'synthetic'::text))
+    check: None
+[predictions] Users can insert own predictions cmd=INSERT roles=['authenticated']
+    using: None
+    check: (( SELECT auth.uid() AS uid) = user_id)
+[predictions] Users can read own predictions cmd=SELECT roles=['authenticated']
+    using: (( SELECT auth.uid() AS uid) = user_id)
+    check: None
+[predictions] step277_update_own_predictions cmd=UPDATE roles=['authenticated']
+    using: (( SELECT auth.uid() AS uid) = user_id)
+    check: (( SELECT auth.uid() AS uid) = user_id)
+[race_payouts] Authenticated users can read payouts cmd=SELECT roles=['authenticated']
+    using: true
+    check: None
+[race_results] Authenticated users can read race results cmd=SELECT roles=['authenticated']
+    using: true
+    check: None
+[race_schedule] Authenticated users can read race schedule cmd=SELECT roles=['authenticated']
+    using: true
+    check: None
+
+=== FUNCTIONS ===
+--- check_prediction_deadline (625 chars) ---
+CREATE OR REPLACE FUNCTION public.check_prediction_deadline()
+ RETURNS trigger
+ LANGUAGE plpgsql
+ SET search_path TO ''
+AS $function$
+declare
+  deadline timestamptz;
+begin
+  select rs.closes_at
+    into deadline
+  from public.race_schedule rs
+  where rs.sport = new.sport
+    and rs.race_date = new.race_date
+    and rs.venue = new.venue
+    and rs.race_number = new.race_number;
+
+  if deadline is null then
+    raise exception
+      'このレースの締切時刻が未登録のため、予想を登録できません。';
+  end if;
+
+  if clock_timestamp() >= deadline then
+    raise exception
+      'このレースは締切済みです。';
+  end if;
+
+  return new;
+end;
+$function$
+--- get_ranking (991 chars) ---
+CREATE OR REPLACE FUNCTION public.get_ranking()
+ RETURNS TABLE(user_id uuid, total_predictions bigint, total_stake bigint, total_payout bigint, hits bigint, hit_rate numeric, return_rate numeric, profit bigint)
+ LANGUAGE sql
+ SECURITY DEFINER
+ SET search_path TO ''
+AS $function$
+  select
+    p.user_id,
+    count(*)::bigint as total_predictions,
+    coalesce(sum(p.stake), 0)::bigint as total_stake,
+    coalesce(sum(p.payout), 0)::bigint as total_payout,
+    count(*) filter (where p.is_hit = true)::bigint as hits,
+    round(
+      count(*) filter (where p.is_hit = true)::numeric
+      / nullif(count(*), 0) * 100,
+      2
+    ) as hit_rate,
+    round(
+      coalesce(sum(p.payout), 0)::numeric
+      / nullif(sum(p.stake), 0) * 100,
+      2
+    ) as return_rate,
+    (
+      coalesce(sum(p.payout), 0) - sum(p.stake)
+    )::bigint as profit
+  from public.predictions p
+  where p.settled_at is not null
+  group by p.user_id
+  order by return_rate desc;
+$function$
+--- race_lab_model_metrics (4495 chars) ---
+CREATE OR REPLACE FUNCTION public.race_lab_model_metrics()
+ RETURNS TABLE(data_group text, race_date date, venue text, race_number integer, model_version text, prediction_mode text, result_order text, payouts_confirmed boolean, predicted_horses bigint, valid_probabilities bigint, probability_sum numeric, buy_horses bigint, buy_winners bigint, brier_score numeric, winner_predicted_pct numeric, evaluation_status text)
+ LANGUAGE plpgsql
+ STABLE SECURITY DEFINER
+ SET search_path TO ''
+AS $function$
+BEGIN
+  IF auth.uid() IS NULL THEN
+    RAISE EXCEPTION 'Authentication required' USING ERRCODE = '28000';
+  END IF;
+  RETURN QUERY
+  WITH results_one AS (
+    SELECT rr.race_date, rr.venue, rr.race_number,
+           min(rr.result_order) AS result_order,
+           bool_and(rr.payouts_confirmed) AS payouts_confirmed,
+           count(*) AS result_rows
+    FROM public.race_results rr WHERE rr.sport = 'horse'
+    GROUP BY rr.race_date, rr.venue, rr.race_number
+  ), base AS (
+    SELECT r.id AS race_id, r.race_date, r.venue, r.race_number,
+           CASE WHEN r.is_test IS TRUE OR r.data_source = 'synthetic' THEN 'TEST'
+                WHEN r.is_test IS FALSE AND r.data_source IS NOT NULL
+                 AND r.data_source NOT IN ('synthetic','unknown') THEN 'REAL_CANDIDATE'
+                ELSE 'UNKNOWN' END AS data_group,
+           rr.result_order, rr.payouts_confirmed, rr.result_rows,
+           CASE WHEN rr.result_order ~ '^[0-9]+-[0-9]+-[0-9]+$'
+                
+--- settle_race_predictions (1733 chars) ---
+CREATE OR REPLACE FUNCTION public.settle_race_predictions(p_sport text, p_race_date date, p_venue text, p_race_number integer)
+ RETURNS integer
+ LANGUAGE plpgsql
+ SECURITY DEFINER
+ SET search_path TO ''
+AS $function$
+DECLARE
+    confirmed boolean;
+    updated_count integer;
+BEGIN
+    SELECT rr.payouts_confirmed
+    INTO confirmed
+    FROM public.race_results rr
+    WHERE rr.sport = p_sport
+      AND rr.race_date = p_race_date
+      AND rr.venue = p_venue
+      AND rr.race_number = p_race_number;
+
+    IF confirmed IS DISTINCT FROM true THEN
+        RAISE EXCEPTION 'Payouts are not confirmed';
+    END IF;
+
+    UPDATE public.predictions p
+    SET
+        is_hit = (rp.id IS NOT NULL),
+        payout = CASE
+            WHEN rp.id IS NOT NULL
+            THEN (
+                p.stake * rp.payout_per_100 / 100
+            )::integer
+            ELSE 0
+        END,
+        settled_at = now()
+    FROM (
+        SELECT
+            p2.id AS prediction_id,
+            rp2.id,
+            rp2.payout_per_100
+        FROM public.predictions p2
+        LEFT JOIN public.race_payouts rp2
+          ON rp2.sport = p2.sport
+         AND rp2.race_date = p2.race_date
+         AND rp2.venue = p2.venue
+         AND rp2.race_number = p2.race_number
+         AND rp2.bet_type = p2.bet_type
+         AND rp2.selection = p2.selection
+        WHERE p2.sport = p_sport
+          AND p2.race_date = p_race_date
+          AND p2.venue = p_venue
+          AND p2.race_n
+--- update_horse_entry_timestamp (203 chars) ---
+CREATE OR REPLACE FUNCTION public.update_horse_entry_timestamp()
+ RETURNS trigger
+ LANGUAGE plpgsql
+ SET search_path TO ''
+AS $function$
+begin
+  new.updated_at = now();
+  return new;
+end;
+$function$
+--- validate_prediction_selection (1740 chars) ---
+CREATE OR REPLACE FUNCTION public.validate_prediction_selection()
+ RETURNS trigger
+ LANGUAGE plpgsql
+ SET search_path TO ''
+AS $function$
+declare
+  expected_count integer;
+  max_number integer;
+  numbers integer[];
+  normalized text;
+begin
+  expected_count := case new.bet_type
+    when '単勝' then 1
+    when '複勝' then 1
+    when '馬連' then 2
+    when '馬単' then 2
+    when 'ワイド' then 2
+    when '2連複' then 2
+    when '2連単' then 2
+    when '拡連複' then 2
+    when '3連複' then 3
+    when '3連単' then 3
+    else null
+  end;
+
+  if expected_count is null then
+    raise exception '未対応の券種です';
+  end if;
+
+  if (
+    new.sport = 'horse'
+    and new.bet_type in ('2連複', '2連単', '拡連複')
+  ) or (
+    new.sport = 'boat'
+    and new.bet_type in ('馬連', '馬単', 'ワイド')
+  ) then
+    raise exception '競技と券種の組み合わせが不正です';
+  end if;
+
+  normalized := new.selection;
+
+  if normalized !~ '^[0-9]+(-[0-9]+)*$' then
+    raise exception '買い目の形式が不正です';
+  end if;
+
+  numbers := string_to_array(normalized, '-')::integer[];
+
+  if array_length(numbers, 1) <> expected_count then
+    raise exception '買い目の番号数が不正です';
+  end if;
+
+  max_number := case
+    when new.sport = 'boat' then 6
+    else 18
+  end;
+
+  if exists (
+    select 1
+    from unnest(numbers) as n
+    where n < 1 or n > max_number
+  ) then
+    raise exception '番号が範囲外です';
+  end if;
+
+  if (
+    select count(distinct n)
+    from unnest(numbers) as n
+  ) <> expected_count then
+    raise exception '同じ番号は重複できません';
+
+
+=== GRANTS (non-standard roles) ===
+ai_predictions: anon DELETE
+ai_predictions: anon INSERT
+ai_predictions: anon REFERENCES
+ai_predictions: anon SELECT
+ai_predictions: anon TRIGGER
+ai_predictions: anon TRUNCATE
+ai_predictions: anon UPDATE
+ai_predictions: authenticated DELETE
+ai_predictions: authenticated INSERT
+ai_predictions: authenticated REFERENCES
+ai_predictions: authenticated SELECT
+ai_predictions: authenticated TRIGGER
+ai_predictions: authenticated TRUNCATE
+ai_predictions: authenticated UPDATE
+ai_predictions: service_role DELETE
+ai_predictions: service_role INSERT
+ai_predictions: service_role REFERENCES
+ai_predictions: service_role SELECT
+ai_predictions: service_role TRIGGER
+ai_predictions: service_role TRUNCATE
+ai_predictions: service_role UPDATE
+bet_ai_advice: anon DELETE
+bet_ai_advice: anon INSERT
+bet_ai_advice: anon REFERENCES
+bet_ai_advice: anon SELECT
+bet_ai_advice: anon TRIGGER
+bet_ai_advice: anon TRUNCATE
+bet_ai_advice: anon UPDATE
+bet_ai_advice: authenticated DELETE
+bet_ai_advice: authenticated INSERT
+bet_ai_advice: authenticated REFERENCES
+bet_ai_advice: authenticated SELECT
+bet_ai_advice: authenticated TRIGGER
+bet_ai_advice: authenticated TRUNCATE
+bet_ai_advice: authenticated UPDATE
+bet_ai_advice: service_role DELETE
+bet_ai_advice: service_role INSERT
+bet_ai_advice: service_role REFERENCES
+bet_ai_advice: service_role SELECT
+bet_ai_advice: service_role TRIGGER
+bet_ai_advice: service_role TRUNCATE
+bet_ai_advice: service_role UPDATE
+data_source_permissions: anon DELETE
+data_source_permissions: anon INSERT
+data_source_permissions: anon REFERENCES
+data_source_permissions: anon SELECT
+data_source_permissions: anon TRIGGER
+data_source_permissions: anon TRUNCATE
+data_source_permissions: anon UPDATE
+data_source_permissions: authenticated DELETE
+data_source_permissions: authenticated INSERT
+data_source_permissions: authenticated REFERENCES
+data_source_permissions: authenticated SELECT
+data_source_permissions: authenticated TRIGGER
+data_source_permissions: authenticated TRUNCATE
+data_source_permissions: authenticated UPDATE
+data_source_permissions: service_role DELETE
+data_source_permissions: service_role INSERT
+data_source_permissions: service_role REFERENCES
+data_source_permissions: service_role SELECT
+data_source_permissions: service_role TRIGGER
+data_source_permissions: service_role TRUNCATE
+data_source_permissions: service_role UPDATE
+horse_ai_features: anon DELETE
+horse_ai_features: anon INSERT
+horse_ai_features: anon REFERENCES
+horse_ai_features: anon SELECT
+horse_ai_features: anon TRIGGER
+horse_ai_features: anon TRUNCATE
+horse_ai_features: anon UPDATE
+horse_ai_features: authenticated DELETE
+horse_ai_features: authenticated INSERT
+horse_ai_features: authenticated REFERENCES
+horse_ai_features: authenticated SELECT
+horse_ai_features: authenticated TRIGGER
+horse_ai_features: authenticated TRUNCATE
+horse_ai_features: authenticated UPDATE
+horse_ai_features: service_role DELETE
+horse_ai_features: service_role INSERT
+horse_ai_features: service_role REFERENCES
+horse_ai_features: service_role SELECT
+horse_ai_features: service_role TRIGGER
+horse_ai_features: service_role TRUNCATE
+horse_ai_features: service_role UPDATE
+horse_entries: anon DELETE
+horse_entries: anon INSERT
+horse_entries: anon REFERENCES
+horse_entries: anon SELECT
+horse_entries: anon TRIGGER
+horse_entries: anon TRUNCATE
+horse_entries: anon UPDATE
+horse_entries: authenticated DELETE
+horse_entries: authenticated INSERT
+horse_entries: authenticated REFERENCES
+horse_entries: authenticated SELECT
+horse_entries: authenticated TRIGGER
+horse_entries: authenticated TRUNCATE
+horse_entries: authenticated UPDATE
+horse_entries: service_role DELETE
+horse_entries: service_role INSERT
+horse_entries: service_role REFERENCES
+horse_entries: service_role SELECT
+horse_entries: service_role TRIGGER
+horse_entries: service_role TRUNCATE
+horse_entries: service_role UPDATE
+horse_odds: anon DELETE
+horse_odds: anon INSERT
+horse_odds: anon REFERENCES
+horse_odds: anon SELECT
+horse_odds: anon TRIGGER
+horse_odds: anon TRUNCATE
+horse_odds: anon UPDATE
+horse_odds: authenticated DELETE
+horse_odds: authenticated INSERT
+horse_odds: authenticated REFERENCES
+horse_odds: authenticated SELECT
+horse_odds: authenticated TRIGGER
+horse_odds: authenticated TRUNCATE
+horse_odds: authenticated UPDATE
+horse_odds: service_role DELETE
+horse_odds: service_role INSERT
+horse_odds: service_role REFERENCES
+horse_odds: service_role SELECT
+horse_odds: service_role TRIGGER
+horse_odds: service_role TRUNCATE
+horse_odds: service_role UPDATE
+horse_races: anon DELETE
+horse_races: anon INSERT
+horse_races: anon REFERENCES
+horse_races: anon SELECT
+horse_races: anon TRIGGER
+horse_races: anon TRUNCATE
+horse_races: anon UPDATE
+horse_races: authenticated DELETE
+horse_races: authenticated INSERT
+horse_races: authenticated REFERENCES
+horse_races: authenticated SELECT
+horse_races: authenticated TRIGGER
+horse_races: authenticated TRUNCATE
+horse_races: authenticated UPDATE
+horse_races: service_role DELETE
+horse_races: service_role INSERT
+horse_races: service_role REFERENCES
+horse_races: service_role SELECT
+horse_races: service_role TRIGGER
+horse_races: service_role TRUNCATE
+horse_races: service_role UPDATE
+prediction_ai_review: anon DELETE
+prediction_ai_review: anon INSERT
+prediction_ai_review: anon REFERENCES
+prediction_ai_review: anon SELECT
+prediction_ai_review: anon TRIGGER
+prediction_ai_review: anon TRUNCATE
+prediction_ai_review: anon UPDATE
+prediction_ai_review: authenticated DELETE
+prediction_ai_review: authenticated INSERT
+prediction_ai_review: authenticated REFERENCES
+prediction_ai_review: authenticated SELECT
+prediction_ai_review: authenticated TRIGGER
+prediction_ai_review: authenticated TRUNCATE
+prediction_ai_review: authenticated UPDATE
+prediction_ai_review: service_role DELETE
+prediction_ai_review: service_role INSERT
+prediction_ai_review: service_role REFERENCES
+prediction_ai_review: service_role SELECT
+prediction_ai_review: service_role TRIGGER
+prediction_ai_review: service_role TRUNCATE
+prediction_ai_review: service_role UPDATE
+predictions: anon DELETE
+predictions: anon INSERT
+predictions: anon REFERENCES
+predictions: anon SELECT
+predictions: anon TRIGGER
+predictions: anon TRUNCATE
+predictions: anon UPDATE
+predictions: authenticated DELETE
+predictions: authenticated INSERT
+predictions: authenticated REFERENCES
+predictions: authenticated SELECT
+predictions: authenticated TRIGGER
+predictions: authenticated TRUNCATE
+predictions: authenticated UPDATE
+predictions: service_role DELETE
+predictions: service_role INSERT
+predictions: service_role REFERENCES
+predictions: service_role SELECT
+predictions: service_role TRIGGER
+predictions: service_role TRUNCATE
+predictions: service_role UPDATE
+race_payouts: anon DELETE
+race_payouts: anon INSERT
+race_payouts: anon REFERENCES
+race_payouts: anon SELECT
+race_payouts: anon TRIGGER
+race_payouts: anon TRUNCATE
+race_payouts: anon UPDATE
+race_payouts: authenticated DELETE
+race_payouts: authenticated INSERT
+race_payouts: authenticated REFERENCES
+race_payouts: authenticated SELECT
+race_payouts: authenticated TRIGGER
+race_payouts: authenticated TRUNCATE
+race_payouts: authenticated UPDATE
+race_payouts: service_role DELETE
+race_payouts: service_role INSERT
+race_payouts: service_role REFERENCES
+race_payouts: service_role SELECT
+race_payouts: service_role TRIGGER
+race_payouts: service_role TRUNCATE
+race_payouts: service_role UPDATE
+race_results: anon DELETE
+race_results: anon INSERT
+race_results: anon REFERENCES
+race_results: anon SELECT
+race_results: anon TRIGGER
+race_results: anon TRUNCATE
+race_results: anon UPDATE
+race_results: authenticated DELETE
+race_results: authenticated INSERT
+race_results: authenticated REFERENCES
+race_results: authenticated SELECT
+race_results: authenticated TRIGGER
+race_results: authenticated TRUNCATE
+race_results: authenticated UPDATE
+race_results: service_role DELETE
+race_results: service_role INSERT
+race_results: service_role REFERENCES
+race_results: service_role SELECT
+race_results: service_role TRIGGER
+race_results: service_role TRUNCATE
+race_results: service_role UPDATE
+race_schedule: anon DELETE
+race_schedule: anon INSERT
+race_schedule: anon REFERENCES
+race_schedule: anon SELECT
+race_schedule: anon TRIGGER
+race_schedule: anon TRUNCATE
+race_schedule: anon UPDATE
+race_schedule: authenticated DELETE
+race_schedule: authenticated INSERT
+race_schedule: authenticated REFERENCES
+race_schedule: authenticated SELECT
+race_schedule: authenticated TRIGGER
+race_schedule: authenticated TRUNCATE
+race_schedule: authenticated UPDATE
+race_schedule: service_role DELETE
+race_schedule: service_role INSERT
+race_schedule: service_role REFERENCES
+race_schedule: service_role SELECT
+race_schedule: service_role TRIGGER
+race_schedule: service_role TRUNCATE
+race_schedule: service_role UPDATE
+
+=== AUTH USERS ===
+count: 1
+bab74894-fec6-4df8-b2ef-42f809622840  kazukun0721@gmail.com  created 2026-11-15T01:48:57.439819+00:00

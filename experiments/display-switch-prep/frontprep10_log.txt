@@ -1,0 +1,46 @@
+﻿
+=== fetch 2026-12-02T02:40:16.7562509+09:00
+git : From https://github.com/kazukun0721/race-lab
+発生場所 C:\keiba-ai\experiments\display-switch-prep\job_frontprep10.ps1:19 文字:16
++ ... p 'fetch' { git -c safe.directory=C:/keiba-ai -C $repo fetch origin } ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (From https://gi...un0721/race-lab:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   30efe16..51035bd  main       -> origin/main
+--- fetch exit=0
+=== worktree 2026-12-02T02:40:17.4440693+09:00
+git : Preparing worktree (new branch 'prep/display-model-ens')
+発生場所 C:\keiba-ai\experiments\display-switch-prep\job_frontprep10.ps1:20 文字:19
++ ... worktree' { git -c safe.directory=C:/keiba-ai -C $repo worktree add $ ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Preparing workt...lay-model-ens'):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+branch 'prep/display-model-ens' set up to track 'origin/main'.
+HEAD is now at 51035bd Merge branch prep/display-model-chokyo
+--- worktree exit=0
+=== patch 2026-12-02T02:40:17.5885785+09:00
+[     0.0s] loading pedigree + DC grade map ...
+[     0.2s] pedigree rows: 215986, DC races: 140469
+[     0.3s] loading archive races/entries 2000..2026-11-23 (flat only) ...
+[     0.9s] flat races 2000..2026-11-23: 89445
+[    17.8s] entries loaded: 1268346
+[    18.9s] entries with last-3F rank: 1259322
+[    18.9s] race days: 2888
+patched lib/fixed-model.ts (bom=False, crlf=True)
+DISPLAY_MODEL_VERSION -> lightgbm-s10-ens-tuned-lambdarank-sha256:4bd19f4600f3b2b0639f79ea3c94de9508416a1f0e33272d8817e6c2610b1c00
+--- patch exit=0
+=== diff 2026-12-02T02:40:38.3498121+09:00
+ frontend/src/lib/fixed-model.ts | 8 ++++----
+ 1 file changed, 4 insertions(+), 4 deletions(-)
+ M frontend/src/lib/fixed-model.ts
+--- diff exit=0
+=== commit 2026-12-02T02:40:38.4848141+09:00
+[prep/display-model-ens 57842ee] Display model: switch to tuned + ensemble (phase 10)
+ 1 file changed, 4 insertions(+), 4 deletions(-)
+--- commit exit=0
+=== show 2026-12-02T02:40:38.5971712+09:00
+57842ee Display model: switch to tuned + ensemble (phase 10)
+51035bd Merge branch prep/display-model-chokyo
+--- show exit=0

@@ -1,0 +1,38 @@
+[     0.0s] loading pedigree + DC grade map ...
+[     0.4s] pedigree rows: 215986, DC races: 140469
+[     0.4s] loading archive races/entries 2014..2026-11-23 (flat only) ...
+[     0.8s] flat races: 42971, with unified class: 42971
+[    10.6s] entries loaded: 605689
+[    11.1s] entries with last-3F rank: 601619
+[    11.1s] race days: 1403
+[    11.1s] building features day by day ...
+[    11.1s] day 0/1403 rows=0
+[    13.0s] day 100/1403 rows=0
+[    15.4s] day 200/1403 rows=0
+[    18.0s] day 300/1403 rows=0
+[    20.8s] day 400/1403 rows=0
+[    26.7s] day 500/1403 rows=27566
+[    34.2s] day 600/1403 rows=69251
+[    42.3s] day 700/1403 rows=111028
+[    50.4s] day 800/1403 rows=154309
+[    58.2s] day 900/1403 rows=196758
+[    66.6s] day 1000/1403 rows=239114
+[    73.9s] day 1100/1403 rows=281980
+[    82.0s] day 1200/1403 rows=324160
+[    89.8s] day 1300/1403 rows=367137
+[    97.1s] day 1400/1403 rows=408825
+[    97.2s] feature rows total: 409500
+[    97.6s] train 276221, test 91597, cal_train 230318, cal_fit 45903, nov_train 408508, nov_test 992
+[    97.6s] ANA: stage-6 additional analysis start
+[   105.4s] ANA cfg f: ll=0.22011 win=0.2796 top3=0.5898 roi=0.7963 train=7.0s
+[   112.4s] ANA cfg s1: ll=0.21914 win=0.2844 top3=0.5923 roi=0.7946 train=6.6s
+[   121.4s] ANA cfg s2: ll=0.21743 win=0.2819 top3=0.5988 roi=0.7483 train=8.6s
+[   129.1s] ANA cfg fin: ll=0.21762 win=0.2950 top3=0.6027 roi=0.8229 train=7.3s
+[   129.5s] ANA a1 year 2024 done
+[   129.5s] ANA a1 year 2025 done
+[   130.3s] ANA a1 ll decomposition done
+[   130.5s] ANA a2 done
+[   131.2s] ANA p3 paired + bootstrap done
+[   139.7s] ANA wf fold: 8.4s ll=0.21949
+[   139.9s] ANA p5 done
+[   139.9s] ANA WROTE C:\keiba-ai\experiments\nextgen-2026-11-26\analysis6_results.json

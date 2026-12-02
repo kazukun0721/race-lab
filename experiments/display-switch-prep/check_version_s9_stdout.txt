@@ -1,0 +1,11 @@
+[     0.0s] loading pedigree + DC grade map ...
+[     0.3s] pedigree rows: 215986, DC races: 140469
+[     0.3s] loading archive races/entries 2000..2026-11-23 (flat only) ...
+[     0.9s] flat races 2000..2026-11-23: 89445
+[    17.2s] entries loaded: 1268346
+[    18.3s] entries with last-3F rank: 1259322
+[    18.3s] race days: 2888
+columns: 70 + ck = 80
+model_version: lightgbm-s9-chokyo-lambdarank-sha256:e8acf1f5569c3599b960d01ec746b5a5fd6717c4d455a765cfb98ad8cd9c7f75
+reason labels for ck: ['ck_days_since', 'ck_n30', 'ck_n60', 'ck_timed_n60', 'ck_last_type', 'ck_last_1f', 'ck_last_pace', 'ck_last_1f_pct', 'ck_last_pace_pct', 'ck_best_1f_pct_60']
+VERSION_CHECK_DONE

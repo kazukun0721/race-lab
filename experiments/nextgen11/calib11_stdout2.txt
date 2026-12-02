@@ -1,0 +1,38 @@
+[     1.1s] store rows=1033576 XD=(1033576, 80)
+[    24.3s] OOF fold 2019 seed 42 done
+[    46.1s] OOF fold 2019 seed 7 done
+[    68.2s] OOF fold 2019 seed 123 done
+[    87.8s] OOF fold 2019 seed 2024 done
+[   109.4s] OOF fold 2019 seed 555 done
+[   129.8s] OOF fold 2020 seed 42 done
+[   153.8s] OOF fold 2020 seed 7 done
+[   177.1s] OOF fold 2020 seed 123 done
+[   202.0s] OOF fold 2020 seed 2024 done
+[   226.2s] OOF fold 2020 seed 555 done
+[   252.3s] OOF fold 2021 seed 42 done
+[   277.4s] OOF fold 2021 seed 7 done
+[   303.9s] OOF fold 2021 seed 123 done
+[   326.0s] OOF fold 2021 seed 2024 done
+[   350.6s] OOF fold 2021 seed 555 done
+[   373.9s] OOF fold 2022 seed 42 done
+[   397.6s] OOF fold 2022 seed 7 done
+[   418.7s] OOF fold 2022 seed 123 done
+[   439.0s] OOF fold 2022 seed 2024 done
+[   459.3s] OOF fold 2022 seed 555 done
+[   485.5s] OOF fold 2023 seed 42 done
+[   507.2s] OOF fold 2023 seed 7 done
+[   528.3s] OOF fold 2023 seed 123 done
+[   555.1s] OOF fold 2023 seed 2024 done
+[   582.6s] OOF fold 2023 seed 555 done
+[   582.7s] OOF done rows=229501
+[   583.9s] frozen-model reproduction vs preds10 tuned_ensemble: max diff 0.000e+00
+[   586.2s] skew done: mean|dp|=0.00285 top1agree=0.9491 ll 0.21531->0.21562
+[   586.3s] Harville top3 OOF...
+[   603.4s] Harville top3 test...
+[   611.9s] temperature fitted on OOF: T=0.9228
+[   633.9s] test none: winLL=0.21531 top3LL=0.42364
+[   633.9s] test temperature: winLL=0.21491 top3LL=0.42490
+[   633.9s] test platt_win_and_top3: winLL=0.21495 top3LL=0.42358
+[   633.9s] test isotonic_win_and_top3: winLL=0.21484 top3LL=0.42346
+[   634.0s] DONE calib11
+DONE calib11

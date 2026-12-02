@@ -1,0 +1,878 @@
+{
+  "agg": {
+    "2003|0|0": {
+      "files": 312,
+      "records": 317285,
+      "untimed": 6795,
+      "timed": 310490,
+      "has_t3": 305687,
+      "has_last1f": 307379,
+      "horse_not_in_dc": 14,
+      "last1f_implausible": 4,
+      "sentinel": 22,
+      "pace_implausible": 1
+    },
+    "2003|0|1": {
+      "files": 307,
+      "records": 247256,
+      "timed": 244995,
+      "has_t4": 240981,
+      "has_t3": 237917,
+      "has_last1f": 240826,
+      "untimed": 2261,
+      "horse_not_in_dc": 8,
+      "sentinel": 4
+    },
+    "2004|0|0": {
+      "files": 259,
+      "records": 276174,
+      "timed": 270226,
+      "has_t3": 266622,
+      "has_last1f": 266996,
+      "untimed": 5948,
+      "horse_not_in_dc": 38,
+      "sentinel": 3,
+      "has_t4": 29179
+    },
+    "2004|0|1": {
+      "files": 315,
+      "records": 262209,
+      "timed": 259860,
+      "has_t4": 255530,
+      "has_t3": 253659,
+      "has_last1f": 254524,
+      "untimed": 2349,
+      "sentinel": 4,
+      "horse_not_in_dc": 7,
+      "last1f_implausible": 7
+    },
+    "2005|0|0": {
+      "files": 338,
+      "records": 280277,
+      "timed": 274469,
+      "has_t4": 270724,
+      "has_t3": 269583,
+      "has_last1f": 271279,
+      "untimed": 5808,
+      "sentinel": 11,
+      "horse_not_in_dc": 11,
+      "last1f_implausible": 1,
+      "pace_implausible": 1
+    },
+    "2005|0|1": {
+      "files": 329,
+      "records": 264280,
+      "timed": 261631,
+      "has_t4": 257262,
+      "has_t3": 255092,
+      "has_last1f": 256636,
+      "untimed": 2649,
+      "horse_not_in_dc": 1
+    },
+    "2006|0|0": {
+      "files": 341,
+      "records": 270106,
+      "timed": 264098,
+      "has_t4": 260559,
+      "has_t3": 259760,
+      "has_last1f": 261244,
+      "untimed": 6008,
+      "sentinel": 11,
+      "horse_not_in_dc": 10,
+      "pace_implausible": 1
+    },
+    "2006|0|1": {
+      "files": 300,
+      "records": 241134,
+      "timed": 238838,
+      "has_t4": 235544,
+      "has_t3": 233388,
+      "has_last1f": 234922,
+      "untimed": 2296,
+      "sentinel": 1,
+      "horse_not_in_dc": 1
+    },
+    "2007|0|0": {
+      "files": 338,
+      "records": 256472,
+      "timed": 251864,
+      "has_t4": 248365,
+      "has_t3": 247922,
+      "has_last1f": 248956,
+      "untimed": 4608,
+      "sentinel": 5,
+      "horse_not_in_dc": 10
+    },
+    "2007|0|1": {
+      "files": 324,
+      "records": 264486,
+      "untimed": 3007,
+      "timed": 261479,
+      "has_t4": 257943,
+      "has_t3": 257063,
+      "has_last1f": 256965,
+      "horse_not_in_dc": 1,
+      "sentinel": 1
+    },
+    "2008|0|0": {
+      "files": 343,
+      "records": 263247,
+      "timed": 258694,
+      "has_t4": 254742,
+      "has_t3": 254725,
+      "has_last1f": 256056,
+      "untimed": 4553,
+      "sentinel": 8,
+      "last1f_implausible": 1
+    },
+    "2008|0|1": {
+      "files": 326,
+      "records": 257018,
+      "timed": 254202,
+      "has_t4": 251104,
+      "has_t3": 250558,
+      "has_last1f": 249811,
+      "untimed": 2816,
+      "sentinel": 3,
+      "horse_not_in_dc": 8
+    },
+    "2009|0|0": {
+      "files": 340,
+      "records": 276841,
+      "timed": 271449,
+      "has_t4": 268263,
+      "has_t3": 267482,
+      "has_last1f": 269118,
+      "untimed": 5392,
+      "sentinel": 4
+    },
+    "2009|0|1": {
+      "files": 323,
+      "records": 263689,
+      "timed": 260924,
+      "has_t4": 257697,
+      "has_t3": 256846,
+      "has_last1f": 256143,
+      "untimed": 2765,
+      "sentinel": 3,
+      "horse_not_in_dc": 2
+    },
+    "2010|0|0": {
+      "files": 338,
+      "records": 264319,
+      "timed": 259182,
+      "has_t4": 256139,
+      "has_t3": 255062,
+      "has_last1f": 257066,
+      "untimed": 5137,
+      "sentinel": 3,
+      "horse_not_in_dc": 1
+    },
+    "2010|0|1": {
+      "files": 335,
+      "records": 261490,
+      "timed": 258278,
+      "has_t4": 254388,
+      "has_t3": 253934,
+      "has_last1f": 252548,
+      "untimed": 3212,
+      "last1f_implausible": 2,
+      "sentinel": 2
+    },
+    "2011|0|0": {
+      "files": 337,
+      "records": 252314,
+      "timed": 247170,
+      "has_t4": 244228,
+      "has_t3": 243330,
+      "has_last1f": 244913,
+      "untimed": 5144,
+      "pace_implausible": 1,
+      "sentinel": 1
+    },
+    "2011|0|1": {
+      "files": 334,
+      "records": 271692,
+      "timed": 267986,
+      "has_t4": 264580,
+      "has_t3": 263007,
+      "has_last1f": 262452,
+      "untimed": 3706,
+      "sentinel": 2,
+      "horse_not_in_dc": 1
+    },
+    "2012|0|0": {
+      "files": 333,
+      "records": 250684,
+      "timed": 250026,
+      "has_t4": 249933,
+      "has_t3": 249873,
+      "has_last1f": 249915,
+      "untimed": 658,
+      "sentinel": 7,
+      "horse_not_in_dc": 12
+    },
+    "2012|0|1": {
+      "files": 338,
+      "records": 283475,
+      "timed": 282013,
+      "has_t4": 280391,
+      "has_t3": 279801,
+      "has_last1f": 279852,
+      "untimed": 1462,
+      "sentinel": 2,
+      "last1f_implausible": 5
+    },
+    "2013|0|0": {
+      "files": 327,
+      "records": 251357,
+      "timed": 250957,
+      "has_t4": 250906,
+      "has_t3": 250870,
+      "has_last1f": 250876,
+      "untimed": 400,
+      "sentinel": 8,
+      "horse_not_in_dc": 3
+    },
+    "2013|0|1": {
+      "files": 328,
+      "records": 295568,
+      "timed": 295513,
+      "has_t4": 295463,
+      "has_t3": 295511,
+      "has_last1f": 295499,
+      "untimed": 55,
+      "sentinel": 2,
+      "horse_not_in_dc": 3
+    },
+    "2014|0|0": {
+      "files": 324,
+      "records": 213218,
+      "timed": 212888,
+      "has_t4": 212846,
+      "has_t3": 212676,
+      "has_last1f": 212827,
+      "untimed": 330,
+      "sentinel": 5
+    },
+    "2014|0|1": {
+      "files": 325,
+      "records": 295767,
+      "timed": 295676,
+      "has_t4": 295635,
+      "has_t3": 295668,
+      "has_last1f": 295656,
+      "untimed": 91,
+      "sentinel": 2,
+      "last1f_implausible": 1
+    },
+    "2015|0|0": {
+      "files": 326,
+      "records": 195169,
+      "timed": 195081,
+      "has_t4": 195034,
+      "has_t3": 195053,
+      "has_last1f": 194969,
+      "untimed": 88,
+      "horse_not_in_dc": 1
+    },
+    "2015|0|1": {
+      "files": 326,
+      "records": 286859,
+      "timed": 286706,
+      "has_t4": 286689,
+      "has_t3": 286691,
+      "has_last1f": 286697,
+      "untimed": 153,
+      "sentinel": 1,
+      "horse_not_in_dc": 10,
+      "last1f_implausible": 5
+    },
+    "2016|0|0": {
+      "files": 328,
+      "records": 207825,
+      "timed": 207749,
+      "has_t4": 207698,
+      "has_t3": 207731,
+      "has_last1f": 207722,
+      "untimed": 76,
+      "sentinel": 1,
+      "last1f_implausible": 1,
+      "horse_not_in_dc": 10
+    },
+    "2016|0|1": {
+      "files": 329,
+      "records": 275274,
+      "timed": 275178,
+      "has_t4": 275174,
+      "has_t3": 275162,
+      "has_last1f": 275175,
+      "untimed": 96,
+      "horse_not_in_dc": 1
+    },
+    "2017|0|0": {
+      "files": 326,
+      "records": 204764,
+      "timed": 204678,
+      "has_t4": 204624,
+      "has_t3": 204654,
+      "has_last1f": 204656,
+      "untimed": 86,
+      "sentinel": 2
+    },
+    "2017|0|1": {
+      "files": 328,
+      "records": 273672,
+      "timed": 273573,
+      "has_t4": 273569,
+      "has_t3": 273559,
+      "has_last1f": 273568,
+      "untimed": 99,
+      "sentinel": 2
+    },
+    "2018|0|0": {
+      "files": 327,
+      "records": 212463,
+      "timed": 212135,
+      "has_t4": 212006,
+      "has_t3": 212046,
+      "has_last1f": 211989,
+      "untimed": 328,
+      "last1f_implausible": 1,
+      "sentinel": 1,
+      "horse_not_in_dc": 13
+    },
+    "2018|0|1": {
+      "files": 330,
+      "records": 271242,
+      "timed": 271113,
+      "has_t4": 271093,
+      "has_t3": 271018,
+      "has_last1f": 270905,
+      "untimed": 129,
+      "last1f_implausible": 1,
+      "horse_not_in_dc": 5
+    },
+    "2019|0|0": {
+      "files": 327,
+      "records": 201479,
+      "timed": 201408,
+      "has_t4": 201387,
+      "has_t3": 201388,
+      "has_last1f": 201402,
+      "untimed": 71,
+      "horse_not_in_dc": 10,
+      "sentinel": 2
+    },
+    "2019|0|1": {
+      "files": 327,
+      "records": 265971,
+      "timed": 265961,
+      "has_t4": 265960,
+      "has_t3": 265960,
+      "has_last1f": 265961,
+      "untimed": 10
+    },
+    "2020|0|0": {
+      "files": 323,
+      "records": 201467,
+      "timed": 201369,
+      "has_t4": 201348,
+      "has_t3": 201352,
+      "has_last1f": 201364,
+      "untimed": 98,
+      "sentinel": 4,
+      "last1f_implausible": 1,
+      "horse_not_in_dc": 8
+    },
+    "2020|0|1": {
+      "files": 330,
+      "records": 261741,
+      "timed": 261730,
+      "has_t4": 261730,
+      "has_t3": 261729,
+      "has_last1f": 261730,
+      "untimed": 11,
+      "horse_not_in_dc": 11
+    },
+    "2021|0|0": {
+      "files": 324,
+      "records": 209194,
+      "timed": 209107,
+      "has_t4": 209093,
+      "has_t3": 209095,
+      "has_last1f": 209105,
+      "horse_not_in_dc": 5,
+      "untimed": 87,
+      "last1f_implausible": 2,
+      "sentinel": 2,
+      "pace_implausible": 1
+    },
+    "2021|0|1": {
+      "files": 333,
+      "records": 248137,
+      "timed": 248126,
+      "has_t4": 248124,
+      "has_t3": 248126,
+      "has_last1f": 248125,
+      "untimed": 11,
+      "horse_not_in_dc": 1,
+      "sentinel": 1
+    },
+    "2021|1|0": {
+      "files": 138,
+      "records": 30188,
+      "timed": 30135,
+      "has_t4": 30131,
+      "has_t3": 30131,
+      "has_last1f": 30134,
+      "sentinel": 44,
+      "untimed": 53,
+      "pace_implausible": 1,
+      "last1f_implausible": 1
+    },
+    "2021|1|1": {
+      "files": 22,
+      "records": 6864,
+      "timed": 6825,
+      "has_t4": 6824,
+      "has_t3": 6824,
+      "has_last1f": 6825,
+      "pace_implausible": 44,
+      "last1f_implausible": 34,
+      "sentinel": 36,
+      "untimed": 39
+    },
+    "2022|0|0": {
+      "files": 326,
+      "records": 216339,
+      "timed": 216264,
+      "has_t4": 216245,
+      "has_t3": 216247,
+      "has_last1f": 216257,
+      "untimed": 75,
+      "horse_not_in_dc": 6,
+      "last1f_implausible": 1,
+      "sentinel": 3
+    },
+    "2022|0|1": {
+      "files": 328,
+      "records": 255444,
+      "timed": 255415,
+      "has_t4": 255414,
+      "has_t3": 255414,
+      "has_last1f": 255414,
+      "last1f_implausible": 8,
+      "horse_not_in_dc": 4,
+      "untimed": 29,
+      "sentinel": 3
+    },
+    "2022|1|0": {
+      "files": 319,
+      "records": 73472,
+      "timed": 73368,
+      "has_t4": 73360,
+      "has_t3": 73363,
+      "has_last1f": 73363,
+      "sentinel": 88,
+      "untimed": 104,
+      "pace_implausible": 8,
+      "last1f_implausible": 7,
+      "horse_not_in_dc": 2
+    },
+    "2022|1|1": {
+      "files": 327,
+      "records": 80842,
+      "timed": 80242,
+      "has_t4": 80234,
+      "has_t3": 80234,
+      "has_last1f": 80238,
+      "sentinel": 567,
+      "untimed": 600,
+      "pace_implausible": 355,
+      "last1f_implausible": 279
+    },
+    "2023|0|0": {
+      "files": 215,
+      "records": 161270,
+      "timed": 161183,
+      "has_t4": 161162,
+      "has_t3": 161161,
+      "has_last1f": 161178,
+      "untimed": 87,
+      "sentinel": 1
+    },
+    "2023|0|1": {
+      "files": 332,
+      "records": 252017,
+      "timed": 251994,
+      "has_t4": 251986,
+      "has_t3": 251989,
+      "has_last1f": 251993,
+      "untimed": 23,
+      "horse_not_in_dc": 2,
+      "sentinel": 1
+    },
+    "2023|1|0": {
+      "files": 319,
+      "records": 100734,
+      "timed": 100479,
+      "has_t4": 100456,
+      "has_t3": 100463,
+      "has_last1f": 100466,
+      "sentinel": 240,
+      "untimed": 255,
+      "pace_implausible": 7,
+      "last1f_implausible": 5
+    },
+    "2023|1|1": {
+      "files": 323,
+      "records": 74750,
+      "timed": 74202,
+      "has_t4": 74197,
+      "has_t3": 74199,
+      "has_last1f": 74199,
+      "sentinel": 523,
+      "untimed": 548,
+      "pace_implausible": 552,
+      "last1f_implausible": 463
+    },
+    "2024|0|0": {
+      "files": 323,
+      "records": 251879,
+      "timed": 251732,
+      "has_t4": 251689,
+      "has_t3": 251703,
+      "has_last1f": 251723,
+      "untimed": 147,
+      "last1f_implausible": 3,
+      "sentinel": 1
+    },
+    "2024|0|1": {
+      "files": 333,
+      "records": 253144,
+      "timed": 253129,
+      "has_t4": 253125,
+      "has_t3": 253128,
+      "has_last1f": 253129,
+      "untimed": 15,
+      "horse_not_in_dc": 1
+    },
+    "2024|1|0": {
+      "files": 313,
+      "records": 76928,
+      "timed": 76755,
+      "has_t4": 76736,
+      "has_t3": 76743,
+      "has_last1f": 76748,
+      "sentinel": 162,
+      "untimed": 173,
+      "last1f_implausible": 6,
+      "pace_implausible": 16
+    },
+    "2024|1|1": {
+      "files": 325,
+      "records": 73896,
+      "timed": 73359,
+      "has_t4": 73355,
+      "has_t3": 73358,
+      "has_last1f": 73354,
+      "sentinel": 523,
+      "untimed": 537,
+      "pace_implausible": 331,
+      "last1f_implausible": 260
+    },
+    "2025|0|0": {
+      "files": 328,
+      "records": 244820,
+      "timed": 244678,
+      "has_t4": 244622,
+      "has_t3": 244629,
+      "has_last1f": 244669,
+      "untimed": 142,
+      "sentinel": 5,
+      "horse_not_in_dc": 3
+    },
+    "2025|0|1": {
+      "files": 328,
+      "records": 250540,
+      "timed": 250499,
+      "has_t4": 250498,
+      "has_t3": 250495,
+      "has_last1f": 250498,
+      "untimed": 41,
+      "sentinel": 1
+    },
+    "2025|1|0": {
+      "files": 311,
+      "records": 81518,
+      "timed": 81363,
+      "has_t4": 81329,
+      "has_t3": 81344,
+      "has_last1f": 81357,
+      "sentinel": 141,
+      "untimed": 155,
+      "pace_implausible": 9,
+      "last1f_implausible": 1
+    },
+    "2025|1|1": {
+      "files": 326,
+      "records": 74597,
+      "timed": 74084,
+      "has_t4": 74076,
+      "has_t3": 74080,
+      "has_last1f": 74078,
+      "pace_implausible": 759,
+      "sentinel": 491,
+      "untimed": 513,
+      "last1f_implausible": 582
+    },
+    "2026|0|0": {
+      "files": 293,
+      "records": 221457,
+      "timed": 221365,
+      "has_t4": 221353,
+      "has_t3": 221355,
+      "has_last1f": 221357,
+      "untimed": 92,
+      "sentinel": 5,
+      "pace_implausible": 1,
+      "last1f_implausible": 1,
+      "horse_not_in_dc": 332
+    },
+    "2026|0|1": {
+      "files": 303,
+      "records": 229168,
+      "timed": 229092,
+      "has_t4": 229061,
+      "has_t3": 229074,
+      "has_last1f": 229054,
+      "untimed": 76,
+      "last1f_implausible": 1,
+      "horse_not_in_dc": 272
+    },
+    "2026|1|0": {
+      "files": 279,
+      "records": 68163,
+      "timed": 68029,
+      "has_t4": 68024,
+      "has_t3": 68022,
+      "has_last1f": 68018,
+      "sentinel": 115,
+      "untimed": 134,
+      "pace_implausible": 16,
+      "last1f_implausible": 4,
+      "horse_not_in_dc": 19
+    },
+    "2026|1|1": {
+      "files": 295,
+      "records": 65266,
+      "timed": 64870,
+      "has_t4": 64861,
+      "has_t3": 64861,
+      "has_last1f": 64860,
+      "sentinel": 377,
+      "untimed": 396,
+      "last1f_implausible": 395,
+      "pace_implausible": 560,
+      "horse_not_in_dc": 5
+    }
+  },
+  "checks": {
+    "0|t2=lapc+lapd": {
+      "pass": 11799468,
+      "fail": 1
+    },
+    "0|t3=lapb+t2": {
+      "pass": 11781775
+    },
+    "0|chain3": {
+      "pass": 11781775
+    },
+    "0|t4=lapa+t3": {
+      "pass": 11271238
+    },
+    "0|chain4": {
+      "pass": 11271238
+    },
+    "1|t2=lapc+lapd": {
+      "pass": 806743,
+      "fail": 98
+    },
+    "1|t3=lapb+t2": {
+      "pass": 806713,
+      "fail": 127
+    },
+    "1|t4=lapa+t3": {
+      "pass": 806670,
+      "fail": 172
+    },
+    "1|chain4": {
+      "pass": 806670,
+      "fail": 172
+    },
+    "1|chain3": {
+      "pass": 806713,
+      "fail": 127
+    },
+    "1|chain6": {
+      "pass": 549648,
+      "fail": 689
+    },
+    "1|chain5": {
+      "pass": 609661,
+      "fail": 498
+    },
+    "1|chain10": {
+      "pass": 23188,
+      "fail": 382
+    },
+    "1|chain9": {
+      "pass": 237080,
+      "fail": 911
+    },
+    "1|chain8": {
+      "pass": 236520,
+      "fail": 796
+    },
+    "1|chain7": {
+      "pass": 236588,
+      "fail": 737
+    }
+  },
+  "course23": {
+    "2021|0": {
+      "3": 30188
+    },
+    "2021|1": {
+      "2": 6864
+    },
+    "2022|0": {
+      "3": 73472
+    },
+    "2022|1": {
+      "2": 80842
+    },
+    "2023|0": {
+      "3": 100734
+    },
+    "2023|1": {
+      "2": 74750
+    },
+    "2024|0": {
+      "3": 76928
+    },
+    "2024|1": {
+      "2": 73896
+    },
+    "2025|0": {
+      "3": 81518
+    },
+    "2025|1": {
+      "2": 74597
+    },
+    "2026|0": {
+      "3": 68163
+    },
+    "2026|1": {
+      "2": 65266
+    }
+  },
+  "f24": {
+    "2021|0": {
+      "0": 14664,
+      "1": 15524
+    },
+    "2021|1": {
+      "1": 2268,
+      "0": 4596
+    },
+    "2022|0": {
+      "0": 36580,
+      "1": 36892
+    },
+    "2022|1": {
+      "1": 28120,
+      "0": 52722
+    },
+    "2023|0": {
+      "0": 50469,
+      "1": 50265
+    },
+    "2023|1": {
+      "1": 26014,
+      "0": 48736
+    },
+    "2024|0": {
+      "0": 38374,
+      "1": 38554
+    },
+    "2024|1": {
+      "1": 25881,
+      "0": 48015
+    },
+    "2025|0": {
+      "0": 40258,
+      "1": 41260
+    },
+    "2025|1": {
+      "0": 49365,
+      "1": 25232
+    },
+    "2026|0": {
+      "0": 31953,
+      "1": 36210
+    },
+    "2026|1": {
+      "0": 43437,
+      "1": 21829
+    }
+  },
+  "lapA_mean": 173.75148349990468,
+  "lapD_mean": 161.39330589680742,
+  "lapA_gt_lapD_rate": 0.8012901057270883,
+  "unknown_horses_distinct": 175,
+  "unknown_horses_top": [
+    [
+      "2001101340",
+      22
+    ],
+    [
+      "2024105678",
+      17
+    ],
+    [
+      "2024108392",
+      14
+    ],
+    [
+      "2024105947",
+      12
+    ],
+    [
+      "2010202001",
+      11
+    ],
+    [
+      "2024100817",
+      11
+    ],
+    [
+      "2024107055",
+      11
+    ],
+    [
+      "2024101498",
+      11
+    ],
+    [
+      "2024100417",
+      11
+    ],
+    [
+      "2024106668",
+      11
+    ]
+  ],
+  "elapsed_sec": 130.9316873550415
+}

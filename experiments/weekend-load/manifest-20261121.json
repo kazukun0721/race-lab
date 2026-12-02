@@ -1,0 +1,1606 @@
+[
+ {
+  "race_key": "2026112103030501",
+  "race_id": "f3545864-c075-568c-8e3a-6ae3d4d2a09d",
+  "race_date": "2026-11-21",
+  "distance_m": 1700,
+  "surface": "dirt",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2024106357"
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2024101332"
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2024105328"
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2024100222"
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2024106829"
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2024106936"
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2024101205"
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2024103032"
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2024107117"
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2024105431"
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2024102935"
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2024102220"
+   },
+   {
+    "horse_number": 13,
+    "horse_id": "2024104637"
+   },
+   {
+    "horse_number": 14,
+    "horse_id": "2024104575"
+   },
+   {
+    "horse_number": 15,
+    "horse_id": "2024101605"
+   }
+  ]
+ },
+ {
+  "race_key": "2026112103030502",
+  "race_id": "d1208601-f673-5fb4-82a6-5671a3743f12",
+  "race_date": "2026-11-21",
+  "distance_m": 1150,
+  "surface": "dirt",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2023106053"
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2022101781"
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2023103320"
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2022101462"
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2022103306"
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2021109016"
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2022104411"
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2022103482"
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2023107394"
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2023103231"
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2023102674"
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2022100872"
+   },
+   {
+    "horse_number": 13,
+    "horse_id": "2023103862"
+   },
+   {
+    "horse_number": 14,
+    "horse_id": "2021101624"
+   },
+   {
+    "horse_number": 15,
+    "horse_id": "2023101827"
+   },
+   {
+    "horse_number": 16,
+    "horse_id": "2023101660"
+   }
+  ]
+ },
+ {
+  "race_key": "2026112103030503",
+  "race_id": "6e38ae68-3828-5b89-97cb-65443a44efd9",
+  "race_date": "2026-11-21",
+  "distance_m": 1700,
+  "surface": "dirt",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2024106024"
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2024100130"
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2024106158"
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2024101091"
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2024106804"
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2024100622"
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2024100519"
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2024107182"
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2024103705"
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2024106074"
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2024106464"
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2024106239"
+   },
+   {
+    "horse_number": 13,
+    "horse_id": "2024100472"
+   },
+   {
+    "horse_number": 14,
+    "horse_id": "2024103168"
+   },
+   {
+    "horse_number": 15,
+    "horse_id": "2024100190"
+   }
+  ]
+ },
+ {
+  "race_key": "2026112103030504",
+  "race_id": "e267ed25-e096-52d7-aae5-5ef96f3d5a7f",
+  "race_date": "2026-11-21",
+  "distance_m": 2770,
+  "surface": "jump",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2023106911"
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2023106904"
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2022103517"
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2022104992"
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2022102387"
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2021104832"
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2019104915"
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2018101615"
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2020105031"
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2019101847"
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2018105047"
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2022106116"
+   },
+   {
+    "horse_number": 13,
+    "horse_id": "2021104105"
+   }
+  ]
+ },
+ {
+  "race_key": "2026112103030505",
+  "race_id": "774c7ffa-f308-5278-bda1-0e0f54d39258",
+  "race_date": "2026-11-21",
+  "distance_m": 3380,
+  "surface": "jump",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2022100481"
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2018102196"
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2020103537"
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2022104000"
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2021100557"
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2020102955"
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2022106684"
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2018103590"
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2020103193"
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2020100948"
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2021102973"
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2020104328"
+   },
+   {
+    "horse_number": 13,
+    "horse_id": "2020102864"
+   }
+  ]
+ },
+ {
+  "race_key": "2026112103030506",
+  "race_id": "0b6c65ef-1ca0-5089-8703-a73889dfabce",
+  "race_date": "2026-11-21",
+  "distance_m": 1700,
+  "surface": "dirt",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2023104603"
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2022103236"
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2021104945"
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2023107086"
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2022106259"
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2023103441"
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2023102574"
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2022104847"
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2023104001"
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2023104066"
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2022103249"
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2023103626"
+   },
+   {
+    "horse_number": 13,
+    "horse_id": "2023103547"
+   },
+   {
+    "horse_number": 14,
+    "horse_id": "2020103389"
+   },
+   {
+    "horse_number": 15,
+    "horse_id": "2023105963"
+   }
+  ]
+ },
+ {
+  "race_key": "2026112103030507",
+  "race_id": "d48a8f04-310f-548b-aea9-be0599734609",
+  "race_date": "2026-11-21",
+  "distance_m": 1800,
+  "surface": "turf",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2024104692"
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2024102852"
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2024101397"
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2024107079"
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2024103640"
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2024107012"
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2024102908"
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2024107005"
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2024103438"
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2024101058"
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2024102065"
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2024101005"
+   },
+   {
+    "horse_number": 13,
+    "horse_id": "2024100722"
+   },
+   {
+    "horse_number": 14,
+    "horse_id": "2024103610"
+   },
+   {
+    "horse_number": 15,
+    "horse_id": "2024107014"
+   },
+   {
+    "horse_number": 16,
+    "horse_id": "2024108019"
+   }
+  ]
+ },
+ {
+  "race_key": "2026112103030508",
+  "race_id": "582318fd-2b6a-5e25-9f26-c5760a2cf1de",
+  "race_date": "2026-11-21",
+  "distance_m": 2000,
+  "surface": "turf",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2023102125"
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2023107007"
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2023105288"
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2022106761"
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2023102669"
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2023101362"
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2023103730"
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2021105739"
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2022105525"
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2022105532"
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2023105808"
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2023100503"
+   },
+   {
+    "horse_number": 13,
+    "horse_id": "2023100930"
+   },
+   {
+    "horse_number": 14,
+    "horse_id": "2023101820"
+   },
+   {
+    "horse_number": 15,
+    "horse_id": "2023105006"
+   },
+   {
+    "horse_number": 16,
+    "horse_id": "2022104187"
+   }
+  ]
+ },
+ {
+  "race_key": "2026112103030509",
+  "race_id": "83383cb9-da1a-5daf-8583-ac52b7161124",
+  "race_date": "2026-11-21",
+  "distance_m": 1800,
+  "surface": "turf",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2021102708"
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2023103452"
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2023102083"
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2023105257"
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2021105168"
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2021103236"
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2022103855"
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2023102354"
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2023102178"
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2021107253"
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2023107194"
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2023105783"
+   },
+   {
+    "horse_number": 13,
+    "horse_id": "2023106380"
+   },
+   {
+    "horse_number": 14,
+    "horse_id": "2021101464"
+   },
+   {
+    "horse_number": 15,
+    "horse_id": "2023101120"
+   },
+   {
+    "horse_number": 16,
+    "horse_id": "2022105182"
+   }
+  ]
+ },
+ {
+  "race_key": "2026112103030510",
+  "race_id": "867992f9-4824-5d87-ace3-56cfb22ccee3",
+  "race_date": "2026-11-21",
+  "distance_m": 1150,
+  "surface": "dirt",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2023100955"
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2022103924"
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2022100729"
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2022103440"
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2022102220"
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2023104596"
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2023105729"
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2021102562"
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2022102103"
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2022104479"
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2021102371"
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2022104216"
+   },
+   {
+    "horse_number": 13,
+    "horse_id": "2021100683"
+   },
+   {
+    "horse_number": 14,
+    "horse_id": "2023102007"
+   },
+   {
+    "horse_number": 15,
+    "horse_id": "2023103717"
+   },
+   {
+    "horse_number": 16,
+    "horse_id": "2022103078"
+   }
+  ]
+ },
+ {
+  "race_key": "2026112103030511",
+  "race_id": "104e4655-65ec-56ee-9dff-f1a8821ad45e",
+  "race_date": "2026-11-21",
+  "distance_m": 2000,
+  "surface": "turf",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2022104896"
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2021105459"
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2022106306"
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2019104658"
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2022105175"
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2022106633"
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2021104094"
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2022105166"
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2019104850"
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2021101485"
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2023107345"
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2017104756"
+   },
+   {
+    "horse_number": 13,
+    "horse_id": "2022105064"
+   },
+   {
+    "horse_number": 14,
+    "horse_id": "2020100734"
+   },
+   {
+    "horse_number": 15,
+    "horse_id": "2021102800"
+   },
+   {
+    "horse_number": 16,
+    "horse_id": "2022104750"
+   }
+  ]
+ },
+ {
+  "race_key": "2026112103030512",
+  "race_id": "0dd0fab0-a7e8-5699-aea8-71e6fcb24a19",
+  "race_date": "2026-11-21",
+  "distance_m": 1200,
+  "surface": "turf",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2023101910"
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2023107231"
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2021105491"
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2023104358"
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2022101520"
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2023103388"
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2022105996"
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2020101781"
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2022103899"
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2023104875"
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2022106796"
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2021102641"
+   },
+   {
+    "horse_number": 13,
+    "horse_id": "2023103680"
+   },
+   {
+    "horse_number": 14,
+    "horse_id": "2022101445"
+   },
+   {
+    "horse_number": 15,
+    "horse_id": "2020100084"
+   },
+   {
+    "horse_number": 16,
+    "horse_id": "2021103535"
+   }
+  ]
+ },
+ {
+  "race_key": "2026112108050501",
+  "race_id": "b124e3b2-71a9-5477-afac-3567cdc815c7",
+  "race_date": "2026-11-21",
+  "distance_m": 1400,
+  "surface": "dirt",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2024104786"
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2024102756"
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2024105282"
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2024106219"
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2024101688"
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2024104647"
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2024101002"
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2024107422"
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2024104713"
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2024102464"
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2024104733"
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2024102661"
+   },
+   {
+    "horse_number": 13,
+    "horse_id": "2024104655"
+   },
+   {
+    "horse_number": 14,
+    "horse_id": "2024107146"
+   },
+   {
+    "horse_number": 15,
+    "horse_id": "2024101370"
+   }
+  ]
+ },
+ {
+  "race_key": "2026112108050502",
+  "race_id": "1f5b5278-c907-5061-8102-5a3f8e03413e",
+  "race_date": "2026-11-21",
+  "distance_m": 1800,
+  "surface": "dirt",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2024105045"
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2024100587"
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2024105958"
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2024104857"
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2024108311"
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2024104894"
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2024105326"
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2024104493"
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2024106622"
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2024104565"
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2024103383"
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2024106185"
+   },
+   {
+    "horse_number": 13,
+    "horse_id": "2024104237"
+   }
+  ]
+ },
+ {
+  "race_key": "2026112108050503",
+  "race_id": "0772391c-8825-57c7-afb4-091249559849",
+  "race_date": "2026-11-21",
+  "distance_m": 1200,
+  "surface": "turf",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2024103425"
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2024107426"
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2024104705"
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2024100590"
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2024101319"
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2024103394"
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2024102041"
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2024100255"
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2024103670"
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2024103462"
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2024108326"
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2024103484"
+   },
+   {
+    "horse_number": 13,
+    "horse_id": "2024100007"
+   },
+   {
+    "horse_number": 14,
+    "horse_id": "2024102300"
+   },
+   {
+    "horse_number": 15,
+    "horse_id": "2024100673"
+   },
+   {
+    "horse_number": 16,
+    "horse_id": "2024108275"
+   },
+   {
+    "horse_number": 17,
+    "horse_id": "2024101744"
+   },
+   {
+    "horse_number": 18,
+    "horse_id": "2024108324"
+   }
+  ]
+ },
+ {
+  "race_key": "2026112108050504",
+  "race_id": "f263557d-06cf-5830-92b3-5d14dd4302f6",
+  "race_date": "2026-11-21",
+  "distance_m": 1800,
+  "surface": "turf",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2024100866"
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2024106624"
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2024106550"
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2024105274"
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2024105446"
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2024103447"
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2024106019"
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2024100089"
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2024106639"
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2024104309"
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2024105755"
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2024103990"
+   }
+  ]
+ },
+ {
+  "race_key": "2026112108050505",
+  "race_id": "ae242610-b81d-5663-9235-29314f04093d",
+  "race_date": "2026-11-21",
+  "distance_m": 1600,
+  "surface": "turf",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2024105345"
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2024103671"
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2024107340"
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2024104497"
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2024101531"
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2024103379"
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2024105899"
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2024100275"
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2024100514"
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2024106488"
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2024108149"
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2024106032"
+   },
+   {
+    "horse_number": 13,
+    "horse_id": "2024100738"
+   },
+   {
+    "horse_number": 14,
+    "horse_id": "2024103185"
+   },
+   {
+    "horse_number": 15,
+    "horse_id": "2024106306"
+   },
+   {
+    "horse_number": 16,
+    "horse_id": "2024102233"
+   }
+  ]
+ },
+ {
+  "race_key": "2026112108050506",
+  "race_id": "8fc77065-7610-5ed8-8820-814aa25329d8",
+  "race_date": "2026-11-21",
+  "distance_m": 1200,
+  "surface": "dirt",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2024101119"
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2024104740"
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2024104802"
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2024103215"
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2024100470"
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2024101170"
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2024102198"
+   }
+  ]
+ },
+ {
+  "race_key": "2026112108050507",
+  "race_id": "6e4661a8-9a25-5b3a-bf72-1130af4ebe6d",
+  "race_date": "2026-11-21",
+  "distance_m": 1800,
+  "surface": "dirt",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2022105006"
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2021101557"
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2022101417"
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2023110073"
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2023104682"
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2023105762"
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2023105272"
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2023100899"
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2022107299"
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2022101608"
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2023102580"
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2023110079"
+   },
+   {
+    "horse_number": 13,
+    "horse_id": "2020106922"
+   },
+   {
+    "horse_number": 14,
+    "horse_id": "2021106180"
+   },
+   {
+    "horse_number": 15,
+    "horse_id": "2022110125"
+   },
+   {
+    "horse_number": 16,
+    "horse_id": "2023100475"
+   }
+  ]
+ },
+ {
+  "race_key": "2026112108050508",
+  "race_id": "6ed4a68a-5d9b-53a9-9bd9-273e556ef376",
+  "race_date": "2026-11-21",
+  "distance_m": 1400,
+  "surface": "dirt",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2020102687"
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2022104010"
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2021100652"
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2022104801"
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2023104752"
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2023102208"
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2023101003"
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2022102739"
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2021103842"
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2022110152"
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2022102929"
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2022102127"
+   },
+   {
+    "horse_number": 13,
+    "horse_id": "2022105963"
+   },
+   {
+    "horse_number": 14,
+    "horse_id": "2023101161"
+   },
+   {
+    "horse_number": 15,
+    "horse_id": "2021103708"
+   }
+  ]
+ },
+ {
+  "race_key": "2026112108050509",
+  "race_id": "cc5afad9-f7d2-5de1-80fd-f5572b1ad67f",
+  "race_date": "2026-11-21",
+  "distance_m": 1400,
+  "surface": "turf",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2024104759"
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2024101174"
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2024106482"
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2024106654"
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2024103265"
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2024108337"
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2024105815"
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2024100532"
+   }
+  ]
+ },
+ {
+  "race_key": "2026112108050510",
+  "race_id": "0af757df-c4fd-520f-85b9-d944136f55aa",
+  "race_date": "2026-11-21",
+  "distance_m": 2400,
+  "surface": "turf",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2020101323"
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2022104907"
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2020106667"
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2021102510"
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2021104976"
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2022100619"
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2023105818"
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2019103885"
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2021105247"
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2020104297"
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2021104948"
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2022110040"
+   },
+   {
+    "horse_number": 13,
+    "horse_id": "2021106194"
+   },
+   {
+    "horse_number": 14,
+    "horse_id": "2021105438"
+   },
+   {
+    "horse_number": 15,
+    "horse_id": "2021105503"
+   }
+  ]
+ },
+ {
+  "race_key": "2026112108050511",
+  "race_id": "dc7f4a79-4265-5ac6-90fe-a829bd0760ea",
+  "race_date": "2026-11-21",
+  "distance_m": 1900,
+  "surface": "dirt",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2022103614"
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2020104760"
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2022100394"
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2021104873"
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2022101648"
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2022106611"
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2020103666"
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2021104824"
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2020101579"
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2022102228"
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2021109070"
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2023105303"
+   },
+   {
+    "horse_number": 13,
+    "horse_id": "2020103082"
+   },
+   {
+    "horse_number": 14,
+    "horse_id": "2023104387"
+   },
+   {
+    "horse_number": 15,
+    "horse_id": "2020105633"
+   },
+   {
+    "horse_number": 16,
+    "horse_id": "2022102223"
+   }
+  ]
+ },
+ {
+  "race_key": "2026112108050512",
+  "race_id": "51a6ac5a-d81d-5da1-8c0e-8578f0032513",
+  "race_date": "2026-11-21",
+  "distance_m": 2000,
+  "surface": "turf",
+  "entries": [
+   {
+    "horse_number": 1,
+    "horse_id": "2019100606"
+   },
+   {
+    "horse_number": 2,
+    "horse_id": "2023101405"
+   },
+   {
+    "horse_number": 3,
+    "horse_id": "2023103423"
+   },
+   {
+    "horse_number": 4,
+    "horse_id": "2022104719"
+   },
+   {
+    "horse_number": 5,
+    "horse_id": "2022105590"
+   },
+   {
+    "horse_number": 6,
+    "horse_id": "2022105018"
+   },
+   {
+    "horse_number": 7,
+    "horse_id": "2022103278"
+   },
+   {
+    "horse_number": 8,
+    "horse_id": "2022102573"
+   },
+   {
+    "horse_number": 9,
+    "horse_id": "2022100794"
+   },
+   {
+    "horse_number": 10,
+    "horse_id": "2022106626"
+   },
+   {
+    "horse_number": 11,
+    "horse_id": "2021110078"
+   },
+   {
+    "horse_number": 12,
+    "horse_id": "2022104914"
+   },
+   {
+    "horse_number": 13,
+    "horse_id": "2022106224"
+   }
+  ]
+ }
+]

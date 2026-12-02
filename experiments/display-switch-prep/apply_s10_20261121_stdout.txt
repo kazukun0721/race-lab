@@ -1,0 +1,6 @@
+parsed ai_predictions: 321 versions=['lightgbm-s10-ens-tuned-lambdarank-sha256:4bd19f4600f3b2b0639f79ea3c94de9508416a1f0e33272d8817e6c2610b1c00']
+races in file: 22
+connected (credentials not shown)
+before: rows with this version for these races = 0
+after: 321 (file rows: 321)
+APPLY_OK

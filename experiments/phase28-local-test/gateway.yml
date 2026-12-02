@@ -1,0 +1,19 @@
+_format_version: "2.1"
+services:
+  - name: auth
+    url: http://auth:9999/
+    routes:
+      - paths: [/auth/v1/]
+        strip_path: true
+  - name: rest
+    url: http://rest:3000/
+    routes:
+      - paths: [/rest/v1/]
+        strip_path: true
+plugins:
+  - name: cors
+    config:
+      origins: ["http://127.0.0.1:3042", "http://127.0.0.1:3043", "http://127.0.0.1:3044", "http://127.0.0.1:3045", "http://127.0.0.1:3046", "http://127.0.0.1:3047"]
+      methods: [GET, HEAD, POST, PATCH, OPTIONS]
+      headers: [Authorization, apikey, X-Client-Info, Content-Type, Prefer, Range, Accept-Profile, Content-Profile, X-Supabase-Api-Version]
+      exposed_headers: [Content-Range]

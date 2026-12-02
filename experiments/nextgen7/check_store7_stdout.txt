@@ -1,0 +1,4 @@
+store loaded 0.7411372661590576
+headline_B {"races": 6662, "entries": 91597, "top1_win_rate": 0.29405583908736116, "top1_top3_rate": 0.6088261783248273, "top1_win_return_rate": 0.7982437706394467, "logloss": 0.21763588543693438, "brier": 0.06034572222084746}
+wf2023_6y {"races": 3329, "entries": 45903, "top1_win_rate": 0.2763592670471613, "top1_top3_rate": 0.5893661760288375, "top1_win_return_rate": 0.7711024331631129, "logloss": 0.2190576311187558, "brier": 0.06072555258529572}
+DONE check

@@ -1,0 +1,57 @@
+[     0.0s] loading pedigree + DC grade map ...
+[     0.3s] pedigree rows: 215986, DC races: 140469
+[     0.3s] loading archive races/entries 2014..2026-11-23 (flat only) ...
+[     0.6s] flat races 2014..2026-11-23: 42971
+[     8.3s] entries loaded: 605689
+[     8.8s] entries with last-3F rank: 601619
+[     8.8s] race days: 1403
+[     8.8s] issue_production_s6: manifest=C:\keiba-ai\experiments\weekend-load\manifest-jv-20261129.json races=24 dates=['2026-11-29'] train_before=2026-11-28 going_map=0 races
+[     8.8s] building features day by day ...
+[     8.8s] day 0/1403 rows=0
+[    10.2s] day 100/1403 rows=0
+[    11.8s] day 200/1403 rows=0
+[    13.8s] day 300/1403 rows=0
+[    15.8s] day 400/1403 rows=0
+[    20.4s] day 500/1403 rows=27566
+[    26.0s] day 600/1403 rows=69251
+[    31.9s] day 700/1403 rows=111028
+[    38.2s] day 800/1403 rows=154309
+[    43.7s] day 900/1403 rows=196758
+[    49.8s] day 1000/1403 rows=239114
+[    55.5s] day 1100/1403 rows=281980
+[    61.7s] day 1200/1403 rows=324160
+[    67.3s] day 1300/1403 rows=367137
+[    73.2s] day 1400/1403 rows=408825
+[    73.3s] feature rows total: 409500
+[    73.3s] DE load error for 20261129: ValueError('RA: bad framing at 0')
+[    73.3s] target rows: 318 (jump races skipped: 1)
+[    73.3s] final config: kind=rank cols=70 rounds=400 seeds=[42]
+model_version=lightgbm-s6-lambdarank-sha256:ea06d1d400abf34a7dc496477005316242c6b73cd54b04cd3f4ea4402f5ad471
+2026112905050801 entries=16 top=#8 p=0.346
+2026112905050802 entries=15 top=#1 p=0.238
+2026112905050803 entries=13 top=#12 p=0.193
+2026112905050804 entries=18 top=#9 p=0.133
+2026112905050805 entries=11 top=#8 p=0.134
+2026112905050806 entries=11 top=#3 p=0.125
+2026112905050807 entries=16 top=#10 p=0.190
+2026112905050808 entries=13 top=#3 p=0.211
+2026112905050809 entries=16 top=#6 p=0.143
+2026112905050810 entries=16 top=#4 p=0.205
+2026112905050811 entries=13 top=#6 p=0.207
+2026112905050812 entries=18 top=#16 p=0.152
+2026112908050801 entries=12 top=#6 p=0.339
+2026112908050802 entries=10 top=#4 p=0.416
+2026112908050803 entries=13 top=#12 p=0.094
+2026112908050804 entries=14 top=#11 p=0.236
+2026112908050805 jump race: skipped (config B has no jump model)
+2026112908050806 entries=14 top=#5 p=0.095
+2026112908050807 entries=15 top=#11 p=0.187
+2026112908050808 entries=13 top=#13 p=0.194
+2026112908050809 entries=8 top=#1 p=0.227
+2026112908050810 entries=13 top=#6 p=0.260
+2026112908050811 entries=12 top=#10 p=0.183
+2026112908050812 entries=18 top=#7 p=0.138
+races=23 predictions=318 -> C:\keiba-ai\experiments\display-switch-prep\preds-s6-20261129.sql
+parity json -> C:\keiba-ai\experiments\display-switch-prep\parity-s6-20261129.json
+samples -> C:\keiba-ai\experiments\display-switch-prep\reason-samples-20261129.txt
+ISSUE_S6 DONE

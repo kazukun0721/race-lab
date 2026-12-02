@@ -1,0 +1,9 @@
+JC race_id=0d452d9d-eec9-579f-bd10-2d6e9ac9ee18 segments=18
+---- first segment ----
+走は未反映）。', 'lightgbm-history-sha256:6567407f21de549e6d7f4cc38ad4bdf8e3803323702056b8ad70f8b033f38736', '2026-11-29T02:54:52.670812+00:00') on conflict (id) do nothing;
+insert into public.ai_predictions (id, race_id, horse_number, prediction_mode, win_probability, odds_at_prediction, expected_return, recommendation, reason, model_version, created_at) values ('3861e224-6627-5cc6-830f-d66abae1eb42', '0d452d9d-eec9-579f-bd10-2d6e9ac9ee18', 1, 'production', 0.09037066990631035, null, null, null, '【根拠】モデル判断への寄与が大きい順に、過去3着以内率 +0.356、直近3走の着順比 +0.314、平均着順比 +0.271。
+【実測】通算12戦6勝（3着以内8回）。類似条件（東京・芝・距離±200m）は2戦1勝（勝率50%）。同距離帯（長距離）は7戦3勝。東京では4戦2勝。重賞では7戦2勝。
+【反証】目立った反証は見当たらない。
+【不確実性】類似条件の観測が2件と少ない。過去走での騎手変更は未確認。
+注記｜アプリ表示用の予測。成績履歴は2026-11-23時点のデータで計算（それ以降の出走は未反映）。', 'lightgbm-history-sha256:6567407f21de549e6d7f4cc38ad4bdf8e3803323702056b8ad70f8b033f38736', '2026-11-29T02:54:52.670812+00:00') on conflict (id) do nothing;
+insert into public.ai_predictions (id, race_id, horse_number, prediction_mode, win_probability, odds_at_prediction, expected_return, recommendation, reason, model_version, created_at) values ('237a46c2-57ee-5185-a7ca-53944d0b3b23', '0d452d9d-eec9-579f-bd10-2d6e9ac9ee18', 2, 'production', 0.021407393818703685, null, null, null, '【根拠】モデル判断への寄与が大きい順に、過去走数 -0.284、過去3着以内率 +0.113、直近5走の着順比 +0

@@ -1,0 +1,172 @@
+{
+  "missing_horse_rows": 0,
+  "coverage_by_year": {
+    "2004": {
+      "rows": 45687,
+      "n60_gt0_rate": 0.6968503075273054,
+      "timed_before_rate": 0.8760260030205529,
+      "last1f_pct_rate": 0.859675618885022,
+      "days_since_nan_rate": 0.12318602665966248
+    },
+    "2005": {
+      "rows": 46101,
+      "n60_gt0_rate": 0.7369905208129975,
+      "timed_before_rate": 0.920413873885599,
+      "last1f_pct_rate": 0.9045356933689074,
+      "days_since_nan_rate": 0.07854493394937204
+    },
+    "2006": {
+      "rows": 47045,
+      "n60_gt0_rate": 0.7353385056860453,
+      "timed_before_rate": 0.9330003188436603,
+      "last1f_pct_rate": 0.9193750664257626,
+      "days_since_nan_rate": 0.0649165692422149
+    },
+    "2007": {
+      "rows": 46878,
+      "n60_gt0_rate": 0.76223388369811,
+      "timed_before_rate": 0.9492299159520458,
+      "last1f_pct_rate": 0.9339562268014847,
+      "days_since_nan_rate": 0.0497674815478476
+    },
+    "2008": {
+      "rows": 48274,
+      "n60_gt0_rate": 0.7791771968347351,
+      "timed_before_rate": 0.9580519534324895,
+      "last1f_pct_rate": 0.9424120644653436,
+      "days_since_nan_rate": 0.04153374487301653
+    },
+    "2009": {
+      "rows": 48387,
+      "n60_gt0_rate": 0.7973629280591894,
+      "timed_before_rate": 0.9608985884638436,
+      "last1f_pct_rate": 0.945481224295782,
+      "days_since_nan_rate": 0.03858474383615434
+    },
+    "2010": {
+      "rows": 47973,
+      "n60_gt0_rate": 0.8024722239593104,
+      "timed_before_rate": 0.9631459362558106,
+      "last1f_pct_rate": 0.9445521439142851,
+      "days_since_nan_rate": 0.03647885268797032
+    },
+    "2011": {
+      "rows": 47259,
+      "n60_gt0_rate": 0.8116549228718339,
+      "timed_before_rate": 0.9695930933790389,
+      "last1f_pct_rate": 0.9513320214139106,
+      "days_since_nan_rate": 0.03000486679785861
+    },
+    "2012": {
+      "rows": 47914,
+      "n60_gt0_rate": 0.8393162749926952,
+      "timed_before_rate": 0.9740994281420879,
+      "last1f_pct_rate": 0.9672538297783528,
+      "days_since_nan_rate": 0.025608381683850233
+    },
+    "2013": {
+      "rows": 48116,
+      "n60_gt0_rate": 0.8596101089034832,
+      "timed_before_rate": 0.9834150802227949,
+      "last1f_pct_rate": 0.982521406600715,
+      "days_since_nan_rate": 0.01658491977720509
+    },
+    "2014": {
+      "rows": 48400,
+      "n60_gt0_rate": 0.8561157024793389,
+      "timed_before_rate": 0.9796487603305785,
+      "last1f_pct_rate": 0.9792148760330579,
+      "days_since_nan_rate": 0.020330578512396693
+    },
+    "2015": {
+      "rows": 48105,
+      "n60_gt0_rate": 0.85444340505145,
+      "timed_before_rate": 0.9796694730277518,
+      "last1f_pct_rate": 0.9794200187090739,
+      "days_since_nan_rate": 0.020330526972248207
+    },
+    "2016": {
+      "rows": 48183,
+      "n60_gt0_rate": 0.8708258099329639,
+      "timed_before_rate": 0.981902330697549,
+      "last1f_pct_rate": 0.9817570512421393,
+      "days_since_nan_rate": 0.01809766930245107
+    },
+    "2017": {
+      "rows": 47436,
+      "n60_gt0_rate": 0.8710473058436631,
+      "timed_before_rate": 0.9838730078421452,
+      "last1f_pct_rate": 0.9837043595581415,
+      "days_since_nan_rate": 0.016126992157854795
+    },
+    "2018": {
+      "rows": 46720,
+      "n60_gt0_rate": 0.8839469178082192,
+      "timed_before_rate": 0.9853167808219178,
+      "last1f_pct_rate": 0.9845462328767123,
+      "days_since_nan_rate": 0.014683219178082192
+    },
+    "2019": {
+      "rows": 45635,
+      "n60_gt0_rate": 0.8890106278076038,
+      "timed_before_rate": 0.9873342828968993,
+      "last1f_pct_rate": 0.9872685438807932,
+      "days_since_nan_rate": 0.012665717103100691
+    },
+    "2020": {
+      "rows": 46399,
+      "n60_gt0_rate": 0.8961400030173065,
+      "timed_before_rate": 0.9870902390137718,
+      "last1f_pct_rate": 0.9870471346365224,
+      "days_since_nan_rate": 0.012909760986228152
+    },
+    "2021": {
+      "rows": 46045,
+      "n60_gt0_rate": 0.9075686828102942,
+      "timed_before_rate": 0.9904006949723096,
+      "last1f_pct_rate": 0.9904006949723096,
+      "days_since_nan_rate": 0.009599305027690302
+    },
+    "2022": {
+      "rows": 45519,
+      "n60_gt0_rate": 0.9574463410883367,
+      "timed_before_rate": 0.995232759946396,
+      "last1f_pct_rate": 0.9951668534018762,
+      "days_since_nan_rate": 0.004767240053603989
+    },
+    "2023": {
+      "rows": 45903,
+      "n60_gt0_rate": 0.961244363113522,
+      "timed_before_rate": 0.9959915473934166,
+      "last1f_pct_rate": 0.9959697623249025,
+      "days_since_nan_rate": 0.0040084526065834476
+    },
+    "2024": {
+      "rows": 45437,
+      "n60_gt0_rate": 0.9678455883971213,
+      "timed_before_rate": 0.9955322754583269,
+      "last1f_pct_rate": 0.9954882584677686,
+      "days_since_nan_rate": 0.004467724541673086
+    },
+    "2025": {
+      "rows": 46160,
+      "n60_gt0_rate": 0.9699090121317158,
+      "timed_before_rate": 0.9958405545927209,
+      "last1f_pct_rate": 0.9957972270363952,
+      "days_since_nan_rate": 0.004159445407279029
+    }
+  },
+  "feature_nan_rate_total": {
+    "ck_days_since": 0.029413415172178922,
+    "ck_n30": 0.0,
+    "ck_n60": 0.0,
+    "ck_timed_n60": 0.0,
+    "ck_last_type": 0.029728824972716086,
+    "ck_last_1f": 0.03607572157248233,
+    "ck_last_pace": 0.029728824972716086,
+    "ck_last_1f_pct": 0.03607572157248233,
+    "ck_last_pace_pct": 0.029728824972716086,
+    "ck_best_1f_pct_60": 0.1511016122665387
+  },
+  "elapsed_sec": 39.342166900634766
+}

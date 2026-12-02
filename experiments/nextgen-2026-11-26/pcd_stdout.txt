@@ -1,0 +1,4 @@
+('2026112303030602', 15) archive_raw= 53™ archive_parsed= 53.0 shadow_carried= 51.0 context= {'jockey': '˜a“c—zŠó', 'trainer': '™R°‹I', 'gate': 8, 'carried': 51.0, 'going': 'âc', 'de_ok': True}
+('2026112303030612', 12) archive_raw= 56¢ archive_parsed= 56.0 shadow_carried= 58.0 context= {'jockey': '¬—Ñ—½‘å', 'trainer': '˜a“c—Y“ñ', 'gate': 6, 'carried': 58.0, 'going': '—Ç', 'de_ok': True}
+carried diffs: 2
+DIFF PROBE DONE

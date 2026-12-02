@@ -1,0 +1,46 @@
+▲ Next.js 16.4.6 (webpack)
+✓ Running next.config.ts took 26ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 5.0s
+  Running TypeScript ...
+  Finished TypeScript in 3.4s ...
+  Collecting page data using 15 workers ...
+  Generating static pages using 15 workers (0/25) ...
+  Generating static pages using 15 workers (6/25) 
+  Generating static pages using 15 workers (12/25) 
+  Generating static pages using 15 workers (18/25) 
+✓ Generating static pages using 15 workers (25/25) in 680ms
+  Finalizing page optimization ...
+  Collecting build traces ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ƒ /api/ai-predictions
+├ ƒ /api/bet-advice
+├ ƒ /api/history/[...path]
+├ ƒ /api/races
+├ ƒ /api/workspace-card
+├ ƒ /api/workspace-horse
+├ ƒ /api/workspace-target
+├ ƒ /auth/confirm
+├ ƒ /auth/confirm/callback
+├ ○ /history
+├ ƒ /horses
+├ ○ /login
+├ ○ /mypage
+├ ○ /predictions
+├ ○ /races/auto
+├ ƒ /races/data-center
+├ ƒ /races/horse
+├ ○ /ranking
+├ ○ /real-bets
+├ ○ /review
+├ ○ /setup-password
+└ ƒ /workspace
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+

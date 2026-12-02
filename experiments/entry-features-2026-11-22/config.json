@@ -1,0 +1,12 @@
+{
+  "train_years": [2006, 2022],
+  "validation_year": 2023,
+  "test_years": [2024, 2025],
+  "holdout_year": 2026,
+  "expected_test_races": 6909,
+  "minimum_entry_coverage": 0.95,
+  "bootstrap_replicates": 1000,
+  "bootstrap_seed": 42,
+  "admitted_entry_features": [],
+  "entry_training_status": "blocked_no_verified_features"
+}

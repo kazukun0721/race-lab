@@ -1,0 +1,18 @@
+[ck_events] parsed 12838911 events in 65.5s
+[ck_events] percentiles done (85.8s)
+[    87.0s] events context ready: 12838911 events
+[    88.7s] archive (rid,num)->horse: 1076216
+[    89.4s] rows=1033576 missing_horse=0
+[    99.7s] features computed
+[   101.7s] ck_days_since: ref_nan=30401 got_nan=30401 nan_mismatch=0 value_mismatch=0 max_abs_diff=0.000e+00 OK
+[   101.7s] ck_n30: ref_nan=0 got_nan=0 nan_mismatch=0 value_mismatch=0 max_abs_diff=0.000e+00 OK
+[   101.7s] ck_n60: ref_nan=0 got_nan=0 nan_mismatch=0 value_mismatch=0 max_abs_diff=0.000e+00 OK
+[   101.7s] ck_timed_n60: ref_nan=0 got_nan=0 nan_mismatch=0 value_mismatch=0 max_abs_diff=0.000e+00 OK
+[   101.8s] ck_last_type: ref_nan=30727 got_nan=30727 nan_mismatch=0 value_mismatch=0 max_abs_diff=0.000e+00 OK
+[   101.8s] ck_last_1f: ref_nan=37287 got_nan=37287 nan_mismatch=0 value_mismatch=0 max_abs_diff=0.000e+00 OK
+[   101.8s] ck_last_pace: ref_nan=30727 got_nan=30727 nan_mismatch=0 value_mismatch=0 max_abs_diff=0.000e+00 OK
+[   101.8s] ck_last_1f_pct: ref_nan=37287 got_nan=37287 nan_mismatch=0 value_mismatch=0 max_abs_diff=0.000e+00 OK
+[   101.8s] ck_last_pace_pct: ref_nan=30727 got_nan=30727 nan_mismatch=0 value_mismatch=0 max_abs_diff=0.000e+00 OK
+[   101.8s] ck_best_1f_pct_60: ref_nan=156175 got_nan=156175 nan_mismatch=0 value_mismatch=0 max_abs_diff=0.000e+00 OK
+FEATURES_MATCH
+DONE validate_chokyo_features

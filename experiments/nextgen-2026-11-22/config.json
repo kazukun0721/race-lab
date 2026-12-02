@@ -1,0 +1,1 @@
+{"train_until":2022,"validation":2023,"test":[2024,2025],"bootstrap":1000,"seed":42,"prior_strength":30,"minimum_group_runs":30,"time_decay":[0.25,0.5,1.0],"early_stopping_rounds":45}
