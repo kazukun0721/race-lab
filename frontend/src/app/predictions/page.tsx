@@ -4,6 +4,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { createClient } from "@/lib/supabase/client";
 import { DISPLAY_MODEL_VERSION, FIXED_MODEL_VERSION } from "@/lib/fixed-model";
+import { BET_COUNTS, ORDERED_BETS, UNORDERED_BETS, expandBetSelections } from "@/lib/bet-expand";
 
 type RaceSummary = {
   id: string;
@@ -76,11 +77,6 @@ type Prediction = {
 
 const venueOrder = ["東京", "中山", "京都", "阪神", "中京", "新潟", "福島", "小倉", "札幌", "函館"];
 const BET_TYPES = ["単勝", "複勝", "馬連", "ワイド", "馬単", "3連複", "3連単"];
-const BET_COUNTS: Record<string, number> = {
-  単勝: 1, 複勝: 1, 馬連: 2, 馬単: 2, ワイド: 2, "3連複": 3, "3連単": 3,
-};
-const ORDERED_BETS = new Set(["馬単", "3連単"]);
-const UNORDERED_BETS = new Set(["馬連", "ワイド", "3連複"]);
 const STAKE_PRESETS = [100, 300, 500, 1000, 3000, 5000];
 
 function normalizeSelection(value: string, betType: string): { value?: string; error?: string } {
@@ -101,23 +97,6 @@ function normalizeSelection(value: string, betType: string): { value?: string; e
   if (new Set(parts).size !== parts.length) return { error: "同じ番号を重複して指定することはできません。" };
   if (UNORDERED_BETS.has(betType)) parts.sort((a, b) => a - b);
   return { value: parts.join("-") };
-}
-
-function combinationsOf(arr: number[], k: number): number[][] {
-  if (k === 0) return [[]];
-  if (arr.length < k) return [];
-  const [head, ...rest] = arr;
-  return [...combinationsOf(rest, k - 1).map(c => [head, ...c]), ...combinationsOf(rest, k)];
-}
-
-function permutationsOf(arr: number[], k: number): number[][] {
-  if (k === 0) return [[]];
-  const out: number[][] = [];
-  for (let i = 0; i < arr.length; i++) {
-    const rest = [...arr.slice(0, i), ...arr.slice(i + 1)];
-    for (const tail of permutationsOf(rest, k - 1)) out.push([arr[i], ...tail]);
-  }
-  return out;
 }
 
 export default function PredictionsPage() {
@@ -344,76 +323,12 @@ export default function PredictionsPage() {
 
   const maxAxis = betType === "3連複" || betType === "3連単" ? 2 : 1;
 
-  // 選択内容から買い目の組み合わせを全て生成する（JRA方式）。
-  const combos = useMemo<string[]>(() => {
-    let raw: number[][] = [];
-    if (mode === "通常") {
-      if (picks.length === needCount) {
-        raw = [UNORDERED_BETS.has(betType) ? [...picks].sort((a, b) => a - b) : [...picks]];
-      }
-    } else if (mode === "ボックス") {
-      if (boxPicks.length >= needCount) {
-        raw = UNORDERED_BETS.has(betType)
-          ? combinationsOf(boxPicks, needCount) : permutationsOf(boxPicks, needCount);
-      }
-    } else if (mode === "フォーメーション") {
-      const cols = formation.slice(0, needCount);
-      if (cols.every(c => c.length > 0)) {
-        let acc: number[][] = [[]];
-        for (const col of cols) {
-          acc = acc.flatMap(prefix => col.filter(n => !prefix.includes(n)).map(n => [...prefix, n]));
-        }
-        raw = UNORDERED_BETS.has(betType) ? acc.map(a => [...a].sort((a, b) => a - b)) : acc;
-      }
-    } else { // 流し
-      const A = axisPicks;
-      const P = partnerPicks;
-      if (betType === "馬連" || betType === "ワイド") {
-        if (A.length === 1) raw = P.map(p => [A[0], p].sort((a, b) => a - b));
-      } else if (betType === "3連複") {
-        if (A.length === 1) raw = combinationsOf(P, 2).map(c => [A[0], ...c].sort((a, b) => a - b));
-        else if (A.length === 2) raw = P.map(p => [A[0], A[1], p].sort((a, b) => a - b));
-      } else if (betType === "馬単") {
-        if (A.length === 1) {
-          raw = P.map(p => (axisPos === 1 ? [A[0], p] : [p, A[0]]));
-          if (multi) raw = [...raw, ...P.map(p => (axisPos === 1 ? [p, A[0]] : [A[0], p]))];
-        }
-      } else if (betType === "3連単") {
-        if (A.length === 1) {
-          const positions = multi ? [1, 2, 3] : [axisPos];
-          for (const pos of positions) {
-            for (const pair of permutationsOf(P, 2)) {
-              const arr = [...pair];
-              arr.splice(pos - 1, 0, A[0]);
-              raw.push(arr);
-            }
-          }
-        } else if (A.length === 2) {
-          if (multi) {
-            raw = P.flatMap(p => permutationsOf([A[0], A[1], p], 3));
-          } else {
-            const [p1, p2] = axisPosPair.split("-").map(Number);
-            const restPos = [1, 2, 3].find(x => x !== p1 && x !== p2)!;
-            raw = P.map(p => {
-              const arr = new Array<number>(3);
-              arr[p1 - 1] = A[0];
-              arr[p2 - 1] = A[1];
-              arr[restPos - 1] = p;
-              return arr;
-            });
-          }
-        }
-      }
-    }
-    const seen = new Set<string>();
-    const out: string[] = [];
-    for (const a of raw) {
-      const s = a.join("-");
-      if (!seen.has(s)) { seen.add(s); out.push(s); }
-    }
-    return out.slice(0, 1000);
-  }, [mode, betType, picks, boxPicks, axisPicks, partnerPicks, formation,
-    axisPos, axisPosPair, multi, needCount]);
+  // 選択内容から買い目の組み合わせを全て生成する（JRA方式。lib/bet-expand に集約）。
+  const combos = useMemo<string[]>(() => expandBetSelections({
+    mode, betType, picks, boxPicks, axisPicks, partnerPicks, formation,
+    axisPos, axisPosPair, multi,
+  }), [mode, betType, picks, boxPicks, axisPicks, partnerPicks, formation,
+    axisPos, axisPosPair, multi]);
 
   // 流し・ボックス・フォーメーションの全点数分のオッズをまとめて取得する。
   useEffect(() => {
