@@ -23,7 +23,7 @@ import {
   saveTicket,
   type RaceCandidate,
 } from "@/lib/ticket-store";
-import "../tickets.css";
+import "../../tickets.css";
 
 const WARNING_TEXT: Record<string, string> = {
   UNEXPECTED_FIXED_FIELD:
