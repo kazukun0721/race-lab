@@ -94,8 +94,12 @@ export default function TicketImportPage() {
   // --- レース特定 ---
   const [race, setRace] = useState<RaceCandidate | null>(null);
   const [raceState, setRaceState] = useState<"idle" | "searching" | "found" | "notfound">("idle");
-  const [fallbackDate, setFallbackDate] = useState(todayJst());
+  const [fallbackDate, setFallbackDate] = useState("");
   const [candidates, setCandidates] = useState<RaceCandidate[]>([]);
+
+  useEffect(() => {
+    setFallbackDate(todayJst());
+  }, []);
 
   // --- 保存 ---
   const [saving, setSaving] = useState(false);
@@ -301,7 +305,7 @@ export default function TicketImportPage() {
   };
 
   // --- 手入力 ---
-  const [manualDate, setManualDate] = useState(todayJst());
+  const [manualDate, setManualDate] = useState("");
   const [manualRaces, setManualRaces] = useState<RaceCandidate[]>([]);
   const [manualRaceId, setManualRaceId] = useState("");
   const [betType, setBetType] = useState("単勝");
@@ -317,6 +321,10 @@ export default function TicketImportPage() {
   const [stakePerPoint, setStakePerPoint] = useState("100");
   const [padTarget, setPadTarget] = useState<"axis" | "partner" | "col">("axis");
   const [formationCol, setFormationCol] = useState(0);
+
+  useEffect(() => {
+    setManualDate(todayJst());
+  }, []);
 
   useEffect(() => {
     if (tab !== "manual") return;

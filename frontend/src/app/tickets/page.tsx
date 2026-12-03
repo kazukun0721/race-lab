@@ -32,6 +32,15 @@ export default function TicketsPage() {
   const [error, setError] = useState("");
   const [confirmDeleteId, setConfirmDeleteId] = useState<string | null>(null);
 
+  const [monthKey, setMonthKey] = useState("");
+
+  useEffect(() => {
+    const now = new Date();
+    setMonthKey(
+      `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}`,
+    );
+  }, []);
+
   const load = useCallback(async () => {
     const rows = await loadMyTickets(supabase);
     setTickets(rows);
@@ -80,8 +89,6 @@ export default function TicketsPage() {
   }, [supabase, router, load]);
 
   const summary = useMemo(() => {
-    const now = new Date();
-    const monthKey = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}`;
     let stake = 0;
     let payout = 0;
     let monthStake = 0;
@@ -100,7 +107,7 @@ export default function TicketsPage() {
       }
     }
     return { stake, payout, monthStake, monthPayout, hits, settledCount };
-  }, [tickets]);
+  }, [tickets, monthKey]);
 
   const groups = useMemo(() => {
     const map = new Map<string, TicketWithLines[]>();
