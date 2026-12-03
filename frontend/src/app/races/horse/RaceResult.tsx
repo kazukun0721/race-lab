@@ -157,29 +157,70 @@ function formatDateTime(iso?: string): string {
   });
 }
 
-function RaceResultInner({ raceId }: { raceId: string }) {
+function RaceResultInner({ raceId, raceDate }: { raceId: string; raceDate?: string }) {
   const [payload, setPayload] = useState<Payload | null>(null);
 
   useEffect(() => {
     let cancelled = false;
+    let done = false;
     setPayload(null);
-    const load = async () => {
+    const load = async (): Promise<boolean> => {
       try {
         const res = await fetch(`/api/race-result?race_id=${encodeURIComponent(raceId)}`, {
           cache: "no-store",
         });
-        if (!res.ok) return;
+        if (!res.ok) return false;
         const body: unknown = await res.json();
-        if (!cancelled && isPayload(body)) setPayload(body);
+        if (!cancelled && isPayload(body)) {
+          setPayload(body);
+          return body.result !== null;
+        }
       } catch {
-        // No result yet or DC unreachable: render nothing.
+        // No result yet or DC unreachable: keep waiting quietly.
+      }
+      return false;
+    };
+    const kick = async () => {
+      // Ask the data center to generate today's result on demand. The
+      // data center gates this hard (today only, one attempt per race
+      // per 5 minutes, all JV access through its serialized gate), so
+      // repeated kicks from this poll stay cheap and safe.
+      const todayJst = new Date().toLocaleDateString("sv-SE", { timeZone: "Asia/Tokyo" });
+      if (!raceDate || raceDate !== todayJst) return;
+      try {
+        await fetch(`/api/ensure-result?race_id=${encodeURIComponent(raceId)}`, {
+          cache: "no-store",
+        });
+      } catch {
+        // Best effort only.
       }
     };
-    void load();
+    void (async () => {
+      if (await load()) {
+        done = true;
+        return;
+      }
+      void kick();
+    })();
+    const timer = window.setInterval(() => {
+      if (done) {
+        window.clearInterval(timer);
+        return;
+      }
+      void (async () => {
+        if (await load()) {
+          done = true;
+          window.clearInterval(timer);
+          return;
+        }
+        void kick();
+      })();
+    }, 60000);
     return () => {
       cancelled = true;
+      window.clearInterval(timer);
     };
-  }, [raceId]);
+  }, [raceId, raceDate]);
 
   if (!payload || !payload.result) return null;
   const result = payload.result;
@@ -302,7 +343,7 @@ function RaceResultInner({ raceId }: { raceId: string }) {
   );
 }
 
-export default function RaceResult(props: { raceId: string }) {
+export default function RaceResult(props: { raceId: string; raceDate?: string }) {
   return (
     <RaceResultBoundary>
       <RaceResultInner {...props} />

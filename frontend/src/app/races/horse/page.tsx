@@ -201,8 +201,31 @@ export default function HorseRacesPage() {
         }
       }
     }
+    async function refreshOdds() {
+      // Ask the data center to re-fetch this race's win/place odds.
+      // Its freshness gate answers "fresh" unless the stored odds are
+      // ~3 minutes old, so calling this on the 60s cycle never raises
+      // the JV-Link access rate (at most one JV fetch per ~3 minutes
+      // per race). Past races answer "past" without touching JV-Link;
+      // skip them here to avoid a pointless call every minute.
+      const todayJst = new Date().toLocaleDateString("sv-SE", { timeZone: "Asia/Tokyo" });
+      if (!selectedRace || selectedRace.race_date !== todayJst) return;
+      try {
+        const res = await fetch(`/api/refresh-odds?race_id=${encodeURIComponent(selectedRace.id)}`, { cache: "no-store" });
+        if (!active || !res.ok) return;
+        const data = (await res.json()) as { status?: unknown };
+        if (active && data?.status === "updated") {
+          void loadDetail(false);
+        }
+      } catch {
+        // Best effort only: the 60s reload keeps showing stored odds.
+      }
+    }
     void loadDetail(true);
-    const timer = window.setInterval(() => { void loadDetail(false); }, 60000);
+    const timer = window.setInterval(() => {
+      void loadDetail(false);
+      void refreshOdds();
+    }, 60000);
     return () => { active = false; window.clearInterval(timer); };
   }, [selectedRace?.id]);
 
@@ -659,7 +682,7 @@ export default function HorseRacesPage() {
               <RaceChat raceId={detail.id} context={chatContext} />
             </>}
             <OddsRefresher raceId={detail.id} />
-            <RaceResult raceId={detail.id} />
+            <RaceResult raceId={detail.id} raceDate={detail.race_date} />
             <div className="notice">データは表示中のレースについて60秒ごとに再取得します。市場推定勝率は同一時刻の単勝オッズが全出走馬で揃った場合に表示します。期待回収率は固定モデル勝率と取得オッズから求める推定値です。</div>
             {expandedHorse !== null && (() => {
               const mh = detail.horse_entries.find(e => e.horse_number === expandedHorse);
