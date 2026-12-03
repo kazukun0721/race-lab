@@ -178,6 +178,7 @@ export default function MyPage() {
           <div className="rl470-cards">
             <Link href="/predictions" className="rl470-card"><div className="rl470-cardicon">◎</div><strong>予想登録</strong><p>自分の買い目を登録する</p><span className="rl470-arrow">↗</span></Link>
             <Link href="/review" className="rl470-card"><div className="rl470-cardicon">▥</div><strong>予想レビュー</strong><p>購入履歴と成績を確認する</p><span className="rl470-arrow">↗</span></Link>
+            <Link href="/tickets" className="rl470-card"><div className="rl470-cardicon">券</div><strong>購入実績</strong><p>買った馬券と収支を確認する</p><span className="rl470-arrow">↗</span></Link>
             <Link href="/ranking" className="rl470-card"><div className="rl470-cardicon">▦</div><strong>ランキング</strong><p>メンバーとの成績を比較する</p><span className="rl470-arrow">↗</span></Link>
           </div>
 
