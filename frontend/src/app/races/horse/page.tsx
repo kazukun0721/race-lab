@@ -275,7 +275,7 @@ export default function HorseRacesPage() {
     fetch(`/api/yaccho-bets?race_id=${encodeURIComponent(detail.id)}`, { cache: "no-store" })
       .then(async res => { if (!res.ok) throw new Error("bets fetch failed"); return res.json(); })
       .then(body => { if (active && isYacchoBetsData(body)) setBetsJson(body); })
-      .catch(() => { /* 生成済み判定が無い・取得できない場合は機械式の要約を使う */ });
+      .catch(() => { /* 生成済み判定が無い・取得できない場合、要約は「判定：データなし」になる */ });
     return () => { active = false; };
   }, [detail?.id]);
 
@@ -462,11 +462,7 @@ export default function HorseRacesPage() {
       }
       return `判定：見送り。${head || "このレースは買い目なし"}`;
     }
-    if (!recResult) return "";
-    if (recPastPost) return "判定：見送り。発走済みのため機械式の予備買い目は表示なし。生成済み判定がある場合はそちらが正。";
-    if (recNoBasis) return "判定：見送り。根拠不足（AI予測確率が均等に近い）のため機械式の予備買い目は表示なし。生成済み判定がある場合はそちらが正。";
-    if (recHasLines) return `判定：買い（機械式の予備買い目）。\n${recResult.lines.map(l => `${l.type}：${l.combo}${l.oddsText ? `（${l.oddsText}）` : ""} ${l.why}`).join("\n")}${darkHorse ? `\n穴馬：${darkHorse.num}番 ${darkHorse.name}` : ""}`;
-    return "判定：見送り。予測勝率×単勝オッズが基準（1.00）に満たないため機械式の予備買い目は表示なし。生成済み判定がある場合はそちらが正。";
+    return "判定：データなし（公式の買い目を取得できませんでした）。機械式の簡易計算による代用の買い目は、公式のおすすめとして扱いません。";
   })();
   const chatContext = recResult && detail ? {
     race: `${detail.race_date} ${detail.venue} ${detail.race_number}R${detail.race_name ? ` ${detail.race_name}` : ""}`,
@@ -643,30 +639,15 @@ export default function HorseRacesPage() {
               })}
             </tbody></table>{detail.horse_entries.length === 0 && <div className="empty">出走馬はまだ登録されていません。</div>}</div>
             {(
-              <YacchoBets raceId={detail.id} fallback={recResult && !recNoBasis && !recPastPost && recHasLines ? <>
-                <div className="sectionhead"><b>05</b> AIお勧め買い目</div>
-                <section className="panel">
-                  <div className="recbet">
-                    <div className="recbethead"><span className="recbettype">判定：買い</span><span className="reccombo">機械式の予備買い目</span></div>
-                    <div className="recwhy">生成済みの買い目判定が取得できないため、簡易計算（単勝のみ・予測勝率×オッズが基準1.00以上）による予備買い目を表示しています。</div>
-                  </div>
-                  {recResult.lines.map((ln, i) => (
-                    <div className="recbet" key={i}>
-                      <div className="recbethead"><span className="recbettype">{ln.type}</span><span className="reccombo">{ln.combo}</span>{ln.oddsText && <span className="recodds">{ln.oddsText}</span>}</div>
-                      <div className="recwhy">{ln.why}</div>
-                    </div>
-                  ))}
-                  <p className="recnote">AI予測確率に基づく参考買い目です。回収率を保証するものではありません。</p>
-                </section>
-              </> : <>
+              <YacchoBets raceId={detail.id} fallback={<>
                 <div className="sectionhead"><b>05</b> AIお勧め買い目</div>
                 <section className="panel">
                   <div className="recbet">
                     <div className="recbethead">
-                      <span className="recbettype">{recNoBasis ? "判定：見送り（根拠不足）" : recPastPost ? "判定：見送り（発走済み）" : recResult ? "判定：見送り（EV条件なし）" : "未生成"}</span>
-                      <span className="reccombo">このレースは買い目なし</span>
+                      <span className="recbettype">判定：データなし</span>
+                      <span className="reccombo">公式の買い目を取得できませんでした</span>
                     </div>
-                    <div className="recwhy">{recNoBasis ? "AI予測確率が均等に近く、脚質・上り等の根拠データも不足しているため、機械式の予備買い目は表示しません。生成済み判定がある場合はそちらが正です。" : recPastPost ? "発走時刻を過ぎているため、機械式の予備買い目は表示しません。生成済み判定がある場合はそちらが正です。" : recResult ? "予測勝率×単勝オッズが基準（1.00）に満たないため、機械式の予備買い目（単勝のみ）は表示しません。生成済み判定がある場合はそちらが正です。" : "生成済みの買い目判定がまだありません。機械式の予備買い目は表示しません。"}</div>
+                    <div className="recwhy">生成済みの買い目判定（公式のおすすめ）に接続できないため、このレースの判定は表示できません。機械式の簡易計算で買い目を代用することはしません。</div>
                   </div>
                 </section>
               </>} />

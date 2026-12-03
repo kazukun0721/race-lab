@@ -10,6 +10,7 @@ export type YacchoBetsData = {
   generated_at?: string;
   verdict: "bet" | "no_bet";
   reason_text?: string;
+  calc?: unknown;
   pace_note?: string;
   bets: {
     win?: BetHorse;
@@ -131,6 +132,10 @@ function YacchoBetsInner({ raceId, fallback }: { raceId: string; fallback: React
   if (!data) return <>{fallback}</>;
 
   const lines: { type: string; combo: string }[] = [];
+  // Engine-generated records (betgen, 2026-12 onward) always carry a
+  // calc block; records without one are pre-engine legacy records and
+  // must not be mistaken for the current engine's judgment.
+  const isLegacy = data.calc === undefined || data.calc === null;
   const b = data.verdict === "bet" ? data.bets : null;
   const headlineReason =
     data.reason_text ?? (data.reasons && data.reasons.length > 0 ? data.reasons[0] : undefined);
@@ -218,6 +223,7 @@ function YacchoBetsInner({ raceId, fallback }: { raceId: string; fallback: React
         )}
         <p className="recnote">
           AI予測と脚質・展開データからAIが考えた参考買い目です。回収率を保証するものではありません。
+          {isLegacy ? "この買い目は買い目エンジン導入前の旧方式で生成された記録です（現在のエンジン判定ではありません）。" : ""}
           {generatedLabel ? `（生成：${generatedLabel}）` : ""}
         </p>
       </section>
