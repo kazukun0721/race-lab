@@ -3,7 +3,8 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { usePredictionMarks, MarkIcon, MARK_LABELS } from "@/components/RacePredictionMarks";
 import RaceChat from "./RaceChat";
-import YacchoBets from "./YacchoBets";
+import YacchoBets, { isYacchoBetsData } from "./YacchoBets";
+import type { YacchoBetsData } from "./YacchoBets";
 import RaceResult from "./RaceResult";
 import OddsRefresher from "./OddsRefresher";
 import { useRouter } from "next/navigation";
@@ -243,6 +244,18 @@ export default function HorseRacesPage() {
     return () => { active = false; };
   }, [detail?.id]);
 
+  const [betsJson, setBetsJson] = useState<YacchoBetsData | null>(null);
+  useEffect(() => {
+    setBetsJson(null);
+    if (!detail?.id) return;
+    let active = true;
+    fetch(`/api/yaccho-bets?race_id=${encodeURIComponent(detail.id)}`, { cache: "no-store" })
+      .then(async res => { if (!res.ok) throw new Error("bets fetch failed"); return res.json(); })
+      .then(body => { if (active && isYacchoBetsData(body)) setBetsJson(body); })
+      .catch(() => { /* 生成済み判定が無い・取得できない場合は機械式の要約を使う */ });
+    return () => { active = false; };
+  }, [detail?.id]);
+
   const [mobileNav, setMobileNav] = useState(false);
   const { marks, cycleMark, marksStatus, marksNote } = usePredictionMarks(detail?.id ?? null);
   const latestOddsTime = detail?.horse_odds.filter(o => o.bet_type === oddsType)
@@ -411,11 +424,32 @@ export default function HorseRacesPage() {
     }
   }
   const marksText = markedParts.length > 0 ? `ユーザーの印：${markedParts.join(" / ")}` : null;
+  const betsSummary = (() => {
+    if (betsJson) {
+      const head = betsJson.reason_text ?? (betsJson.reasons && betsJson.reasons.length > 0 ? betsJson.reasons[0] : "");
+      if (betsJson.verdict === "bet" && betsJson.bets) {
+        const bb = betsJson.bets;
+        const parts: string[] = [];
+        if (bb.win) parts.push(`単勝：${bb.win.num}番 ${bb.win.name}`);
+        if (bb.place) parts.push(`複勝：${bb.place.num}番 ${bb.place.name}`);
+        if (bb.umaren) parts.push(`馬連[流し]：${bb.umaren.axis} → ${bb.umaren.partners.join("・")}`);
+        if (bb.wide) parts.push(`ワイド[流し]：${bb.wide.axis} → ${bb.wide.partners.join("・")}`);
+        if (bb.sanrenpuku) parts.push(`3連複[流し]：${bb.sanrenpuku.axis} - ${bb.sanrenpuku.partners.join("・")}${bb.sanrenpuku.points ? `（${bb.sanrenpuku.points}点）` : ""}`);
+        return `判定：買い。${head}${parts.length > 0 ? `\n買い目：${parts.join(" / ")}` : ""}`;
+      }
+      return `判定：見送り。${head || "このレースは買い目なし"}`;
+    }
+    if (!recResult) return "";
+    if (recPastPost) return "判定：見送り。発走済みのため機械式の予備買い目は表示なし。生成済み判定がある場合はそちらが正。";
+    if (recNoBasis) return "判定：見送り。根拠不足（AI予測確率が均等に近い）のため機械式の予備買い目は表示なし。生成済み判定がある場合はそちらが正。";
+    if (recHasLines) return `判定：買い（機械式の予備買い目）。\n${recResult.lines.map(l => `${l.type}：${l.combo}${l.oddsText ? `（${l.oddsText}）` : ""} ${l.why}`).join("\n")}${darkHorse ? `\n穴馬：${darkHorse.num}番 ${darkHorse.name}` : ""}`;
+    return "判定：見送り。予測勝率×単勝オッズが基準（1.00）に満たないため機械式の予備買い目は表示なし。生成済み判定がある場合はそちらが正。";
+  })();
   const chatContext = recResult && detail ? {
     race: `${detail.race_date} ${detail.venue} ${detail.race_number}R${detail.race_name ? ` ${detail.race_name}` : ""}`,
     entries: activeEntries.filter(h => h.horse_number !== null).map(h => ({ num: h.horse_number as number, name: h.horse_name, jockey: h.jockey_name ?? "" })),
     top: [...recInput].sort((a, b) => (b.prob - a.prob) || (a.num - b.num)).slice(0, 8).map(h => ({ num: h.num, name: h.name, probPct: Math.round(h.prob * 1000) / 10 })),
-    recSummary: recPastPost ? "機械式の予備買い目は発走済みのため表示なし。生成済み判定がある場合はそちらが正。" : recNoBasis ? "機械式の予備買い目は根拠不足のため表示なし（AI予測確率が均等に近い）。生成済み判定がある場合はそちらが正。" : recResult.lines.map(l => `${l.type}：${l.combo}${l.oddsText ? `（${l.oddsText}）` : ""} ${l.why}`).join("\n") + (darkHorse ? `\n穴馬：${darkHorse.num}番 ${darkHorse.name}` : ""),
+    recSummary: betsSummary,
     ...(marksText ? { marks: marksText } : {}),
   } : null;
   const nav = [
@@ -589,6 +623,10 @@ export default function HorseRacesPage() {
               <YacchoBets raceId={detail.id} fallback={recResult && !recNoBasis && !recPastPost && recHasLines ? <>
                 <div className="sectionhead"><b>05</b> AIお勧め買い目</div>
                 <section className="panel">
+                  <div className="recbet">
+                    <div className="recbethead"><span className="recbettype">判定：買い</span><span className="reccombo">機械式の予備買い目</span></div>
+                    <div className="recwhy">生成済みの買い目判定が取得できないため、簡易計算（単勝のみ・予測勝率×オッズが基準1.00以上）による予備買い目を表示しています。</div>
+                  </div>
                   {recResult.lines.map((ln, i) => (
                     <div className="recbet" key={i}>
                       <div className="recbethead"><span className="recbettype">{ln.type}</span><span className="reccombo">{ln.combo}</span>{ln.oddsText && <span className="recodds">{ln.oddsText}</span>}</div>
@@ -602,7 +640,7 @@ export default function HorseRacesPage() {
                 <section className="panel">
                   <div className="recbet">
                     <div className="recbethead">
-                      <span className="recbettype">{recNoBasis ? "見送り（根拠不足）" : recPastPost ? "見送り（発走済み）" : recResult ? "見送り（EV条件なし）" : "未生成"}</span>
+                      <span className="recbettype">{recNoBasis ? "判定：見送り（根拠不足）" : recPastPost ? "判定：見送り（発走済み）" : recResult ? "判定：見送り（EV条件なし）" : "未生成"}</span>
                       <span className="reccombo">このレースは買い目なし</span>
                     </div>
                     <div className="recwhy">{recNoBasis ? "AI予測確率が均等に近く、脚質・上り等の根拠データも不足しているため、機械式の予備買い目は表示しません。生成済み判定がある場合はそちらが正です。" : recPastPost ? "発走時刻を過ぎているため、機械式の予備買い目は表示しません。生成済み判定がある場合はそちらが正です。" : recResult ? "予測勝率×単勝オッズが基準（1.00）に満たないため、機械式の予備買い目（単勝のみ）は表示しません。生成済み判定がある場合はそちらが正です。" : "生成済みの買い目判定がまだありません。機械式の予備買い目は表示しません。"}</div>

@@ -5,10 +5,11 @@ import type { ReactNode } from "react";
 
 type BetHorse = { num: number; name: string };
 type FlowBet = { axis: number; partners: number[]; points?: number };
-type YacchoBetsData = {
+export type YacchoBetsData = {
   race_id: string;
   generated_at?: string;
   verdict: "bet" | "no_bet";
+  reason_text?: string;
   pace_note?: string;
   bets: {
     win?: BetHorse;
@@ -43,10 +44,11 @@ function isStringList(v: unknown): v is string[] {
   return Array.isArray(v) && v.every(s => typeof s === "string");
 }
 
-function isYacchoBetsData(v: unknown): v is YacchoBetsData {
+export function isYacchoBetsData(v: unknown): v is YacchoBetsData {
   if (!v || typeof v !== "object" || Array.isArray(v)) return false;
   const d = v as Record<string, unknown>;
   if (d.verdict !== "bet" && d.verdict !== "no_bet") return false;
+  if (d.reason_text !== undefined && typeof d.reason_text !== "string") return false;
   if (d.pace_note !== undefined && typeof d.pace_note !== "string") return false;
   if (d.generated_at !== undefined && typeof d.generated_at !== "string") return false;
   if (d.reasons !== undefined && !isStringList(d.reasons)) return false;
@@ -130,6 +132,9 @@ function YacchoBetsInner({ raceId, fallback }: { raceId: string; fallback: React
 
   const lines: { type: string; combo: string }[] = [];
   const b = data.verdict === "bet" ? data.bets : null;
+  const headlineReason =
+    data.reason_text ?? (data.reasons && data.reasons.length > 0 ? data.reasons[0] : undefined);
+  const restReasons = (data.reasons ?? []).filter(r => r !== headlineReason);
   if (b) {
     if (b.win) lines.push({ type: "単勝", combo: `${b.win.num} ${b.win.name}` });
     if (b.place) lines.push({ type: "複勝", combo: `${b.place.num} ${b.place.name}` });
@@ -164,20 +169,19 @@ function YacchoBetsInner({ raceId, fallback }: { raceId: string; fallback: React
         <b>05</b> AIお勧め買い目
       </div>
       <section className="panel">
+        <div className="recbet">
+          <div className="recbethead">
+            <span className="recbettype">{data.verdict === "bet" ? "判定：買い" : "判定：見送り"}</span>
+            {data.verdict === "no_bet" && <span className="reccombo">このレースは買い目なし</span>}
+          </div>
+          {headlineReason && <div className="recwhy">{headlineReason}</div>}
+        </div>
         {data.pace_note && (
           <div className="recbet">
             <div className="recbethead">
               <span className="recbettype">展開メモ</span>
             </div>
             <div className="recwhy">{data.pace_note}</div>
-          </div>
-        )}
-        {data.verdict === "no_bet" && (
-          <div className="recbet">
-            <div className="recbethead">
-              <span className="recbettype">見送り</span>
-              <span className="reccombo">このレースは買い目なし</span>
-            </div>
           </div>
         )}
         {lines.map((ln, i) => (
@@ -188,12 +192,12 @@ function YacchoBetsInner({ raceId, fallback }: { raceId: string; fallback: React
             </div>
           </div>
         ))}
-        {data.reasons && data.reasons.length > 0 && (
+        {restReasons.length > 0 && (
           <div className="recbet">
             <div className="recbethead">
               <span className="recbettype">根拠</span>
             </div>
-            {data.reasons.map((r, i) => (
+            {restReasons.map((r, i) => (
               <div className="recwhy" key={i}>
                 ・{r}
               </div>
