@@ -8,6 +8,7 @@ type Sport = "horse" | "boat";
 const sections = [
   { href: "/races/auto", title: "レース一覧", description: "開催情報・出走表を確認", icon: "◫", tag: "RACES" },
   { href: "/predictions", title: "AI予測", description: "予測確率と推奨馬を確認", icon: "◎", tag: "PREDICT" },
+  { href: "/tickets/import", title: "馬券を取り込む", description: "紙馬券のQRを読み取って登録", icon: "券", tag: "TICKETS" },
   { href: "/review", title: "予測レビュー", description: "結果と予測の差を分析", icon: "▥", tag: "REVIEW" },
   { href: "/ranking", title: "ランキング", description: "メンバー別の成績を比較", icon: "▤", tag: "RANKING" },
   { href: "/mypage", title: "マイページ", description: "自分の予測履歴と成績", icon: "◇", tag: "ACCOUNT" },
@@ -33,6 +34,7 @@ export default function Home() {
             <Link href="/predictions" className="rl-nav-link"><span>◎</span> AI予測</Link>
             <Link href="/review" className="rl-nav-link"><span>▥</span> 予測レビュー</Link>
             <Link href="/ranking" className="rl-nav-link"><span>▤</span> ランキング</Link>
+            <Link href="/tickets/import" className="rl-nav-link"><span>券</span> 馬券を取り込む</Link>
             <Link href="/mypage" className="rl-nav-link"><span>◇</span> マイページ</Link>
           </nav>
           <div className="rl-side-bottom"><span className="rl-status-dot"/> PRIVATE WORKSPACE <small>RACE LAB / v0.1</small></div>
